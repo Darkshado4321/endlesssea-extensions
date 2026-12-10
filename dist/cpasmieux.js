@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":12,"versionName":"1.6.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
+// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":13,"versionName":"1.6.2","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -46,10 +46,13 @@ const ES = (function () {
      */
     async get(url, referer, extra) {
       const res = await this.getFull(url, referer, extra);
-      if (res.code && (res.code < 200 || res.code >= 300)) {
-        log("HTTP " + res.code + " sur " + url);
-      }
-      return res.body || "";
+      const body = res.body || "";
+      // Trace SYSTEMATIQUE : un 403 Cloudflare rend desormais un corps au lieu
+      // de lever, donc un catalogue vide ressemble a un succes. Sans le code
+      // et la taille recue, impossible de distinguer un blocage reseau d'un
+      // selecteur mort. console.log est route vers Diagnostics depuis 2.0.4.
+      log("GET " + (res.code || 0) + " " + body.length + "o " + url);
+      return body;
     },
 
     /** Reponse complete { code, finalUrl, headers, body }. */
@@ -486,6 +489,12 @@ async function getMainPage(page, category) {
 
   const body = await ES.http.get(url, BASE + "/");
   const items = parseCards(body, category === "series");
+  ES.log("catalogue " + category + " : " + items.length + " fiche(s) pour " + body.length + "o");
+  if (items.length === 0) {
+    // Echantillon du debut de page : distingue un ecran Cloudflare, une
+    // redirection de domaine et un changement de gabarit du site.
+    ES.log("page inattendue : " + body.slice(0, 180).replace(/\s+/g, " "));
+  }
   return { items: items, page: p, hasNextPage: items.length >= 12 };
 }
 
