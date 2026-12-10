@@ -165,7 +165,7 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cpasmieux.js",
-      "sha256": "3b437e3f1190c37f594ed3431fcafb01c74ee4f9234e13220537b22a71770c3e",
+      "sha256": "10157b52ec4f8aa0b7e1e51061e967f475fdaddc5114f5a4402b1a6fdc5abad0",
       "size": 27290,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png",
       "languages": [
@@ -801,7 +801,7 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "6bc18b02dedd290671c0ff814d046ee3c17d615846963e72b05b034a845b9b85",
+      "sha256": "cf82e8f31ee1d99ff4ca4c664a25d45f49e5891af145418275b7d51df8db9b56",
       "size": 28602,
       "languages": [
         "fr"
