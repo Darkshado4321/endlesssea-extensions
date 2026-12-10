@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 199,
+  "version": 200,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -159,14 +159,14 @@
     {
       "id": "dev.endlesssea.ext.cpasmieux",
       "name": "CpasMieux",
-      "version": 11,
-      "versionName": "1.6.0",
+      "version": 12,
+      "versionName": "1.6.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cpasmieux.js",
-      "sha256": "10157b52ec4f8aa0b7e1e51061e967f475fdaddc5114f5a4402b1a6fdc5abad0",
-      "size": 27290,
+      "sha256": "2fbc6c34da012b6a1f79c72b14d02c0cc231433b38bbf3aed7a41a2be4c3007b",
+      "size": 27854,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png",
       "languages": [
         "fr"
