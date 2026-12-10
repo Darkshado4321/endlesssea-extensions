@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":13,"versionName":"1.6.2","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
+// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":14,"versionName":"1.7.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -812,3 +812,24 @@ async function loadLinks(payloadJson) {
   // On marque la langue demandee sur chaque lien resolu.
   return links.map((l) => ({ ...l, audioLang: l.audioLang || audioLang }));
 }
+
+
+// =====================================================================
+// EXPORT GLOBAL EXPLICITE — ne pas retirer.
+//
+// Si le moteur evalue ce fichier comme un MODULE, les declarations de
+// haut niveau restent locales au module : `typeof getMainPage` vaut
+// alors "undefined" cote hote, et JsProviderEngine retombe
+// silencieusement sur son repli vide (succes, 0 resultat, aucune
+// erreur). Verifie dans un vrai QuickJS :
+//   global -> function   |   module -> undefined
+// Ces affectations rendent le script correct dans les DEUX modes.
+// =====================================================================
+try { globalThis.categories = categories; } catch (e) {}
+try { globalThis.getMainPage = getMainPage; } catch (e) {}
+try { globalThis.search = search; } catch (e) {}
+try { globalThis.load = load; } catch (e) {}
+try { globalThis.loadLinks = loadLinks; } catch (e) {}
+try { globalThis.settings = settings; } catch (e) {}
+try { globalThis.resolveExtractor = resolveExtractor; } catch (e) {}
+try { globalThis.ES = ES; } catch (e) {}
