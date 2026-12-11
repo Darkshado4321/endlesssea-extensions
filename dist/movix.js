@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.movix","name":"Movix","version":11,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB","en":"HD movies and series in French through the Movix API, TMDB catalogue"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png","sourceUrl":"https://movix.ninja"}
+// @manifest {"id":"dev.endlesssea.ext.movix","name":"Movix","version":12,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB","en":"HD movies and series in French through the Movix API, TMDB catalogue"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png","sourceUrl":"https://movix.ninja"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -243,7 +243,11 @@ const ES = (function () {
   }
 
   async function resolveAll(urls, referer) {
-    const uniq = [...new Set((urls || []).filter(Boolean))];
+    // Une chaine seule est acceptee autant qu'un tableau. Sans cela
+    // `resolveAll("https://…")` levait « .filter is not a function », erreur
+    // avalee par le `try/catch` des extensions : aucun serveur, aucun message.
+    const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+    const uniq = [...new Set(list.filter(Boolean))];
     const lists = await Promise.all(uniq.map((u) => resolveEmbed(u, referer)));
     const out = [];
     const seen = new Set();

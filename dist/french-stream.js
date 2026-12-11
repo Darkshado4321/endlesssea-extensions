@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.frenchstream","name":"French-Stream","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream","en":"Movies, series and anime in French from French-Stream"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png","sourceUrl":"https://fs3.site"}
+// @manifest {"id":"dev.endlesssea.ext.frenchstream","name":"French-Stream","version":11,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream","en":"Movies, series and anime in French from French-Stream"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png","sourceUrl":"https://fs3.site"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -243,7 +243,11 @@ const ES = (function () {
   }
 
   async function resolveAll(urls, referer) {
-    const uniq = [...new Set((urls || []).filter(Boolean))];
+    // Une chaine seule est acceptee autant qu'un tableau. Sans cela
+    // `resolveAll("https://…")` levait « .filter is not a function », erreur
+    // avalee par le `try/catch` des extensions : aucun serveur, aucun message.
+    const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+    const uniq = [...new Set(list.filter(Boolean))];
     const lists = await Promise.all(uniq.map((u) => resolveEmbed(u, referer)));
     const out = [];
     const seen = new Set();

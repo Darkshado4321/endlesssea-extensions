@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.hdss","name":"HDSS (French-Stream)","version":5,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc","en":"French movies and series from HDSS, hosters resolved through frvideosrc"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png","sourceUrl":"https://hdss.now"}
+// @manifest {"id":"dev.endlesssea.ext.hdss","name":"HDSS (French-Stream)","version":6,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc","en":"French movies and series from HDSS, hosters resolved through frvideosrc"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png","sourceUrl":"https://hdss.now"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -243,7 +243,11 @@ const ES = (function () {
   }
 
   async function resolveAll(urls, referer) {
-    const uniq = [...new Set((urls || []).filter(Boolean))];
+    // Une chaine seule est acceptee autant qu'un tableau. Sans cela
+    // `resolveAll("https://…")` levait « .filter is not a function », erreur
+    // avalee par le `try/catch` des extensions : aucun serveur, aucun message.
+    const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+    const uniq = [...new Set(list.filter(Boolean))];
     const lists = await Promise.all(uniq.map((u) => resolveEmbed(u, referer)));
     const out = [];
     const seen = new Set();
