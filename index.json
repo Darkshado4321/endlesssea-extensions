@@ -3,7 +3,7 @@
  "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
  "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
  "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
- "version": 205,
+ "version": 206,
  "extensions": [
   {
    "id": "dev.endlesssea.ext.adkami",
@@ -128,14 +128,14 @@
   {
    "id": "dev.endlesssea.ext.coflix",
    "name": "Coflix",
-   "version": 11,
-   "versionName": "1.5.6",
+   "version": 13,
+   "versionName": "2.0.0",
    "apiVersion": 1,
    "minAppVersion": 1,
-   "kind": "COMPILED",
-   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/coflix.esx",
-   "sha256": "5da416bb724c4cb1b68fea13a73313c751226e5c166ac6f746cd334844af1da5",
-   "size": 741327,
+   "kind": "JS",
+   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/coflix.js",
+   "sha256": "d30c26f00f06a2d0b03411b119b2563fb5d6a508d8171242886dd4a9f648e387",
+   "size": 30707,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png",
    "languages": [
     "fr"
@@ -432,14 +432,14 @@
   {
    "id": "dev.endlesssea.ext.movix",
    "name": "Movix",
-   "version": 10,
-   "versionName": "1.5.6",
+   "version": 11,
+   "versionName": "2.0.0",
    "apiVersion": 1,
    "minAppVersion": 1,
-   "kind": "COMPILED",
-   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movix.esx",
-   "sha256": "ca33f0d4f253bbcd5bd10b2b3ad846dec26b29fd72796dbb706cfad61fac632f",
-   "size": 742045,
+   "kind": "JS",
+   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movix.js",
+   "sha256": "259ea8f89ab16977972e36d023e4484967f06fd9676c57d47920f641661a785c",
+   "size": 27410,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png",
    "languages": [
     "fr"
