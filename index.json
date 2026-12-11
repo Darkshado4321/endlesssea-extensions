@@ -3,7 +3,7 @@
  "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
  "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
  "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
- "version": 206,
+ "version": 207,
  "extensions": [
   {
    "id": "dev.endlesssea.ext.adkami",
@@ -614,14 +614,14 @@
   {
    "id": "dev.endlesssea.ext.xalaflix",
    "name": "XalaFlix (Purstream)",
-   "version": 7,
-   "versionName": "1.5.6",
+   "version": 8,
+   "versionName": "2.0.0",
    "apiVersion": 1,
    "minAppVersion": 1,
-   "kind": "COMPILED",
-   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xalaflix.esx",
-   "sha256": "4938fae5c0f145701116c3ac20de27a2b402bb4da23a5d65d2af787050304cab",
-   "size": 745173,
+   "kind": "JS",
+   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xalaflix.js",
+   "sha256": "1b37376d5d17883bdd0239e6773b36e2d25e58f43b6cf3acc15b262a67d53579",
+   "size": 26539,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xalaflix.png",
    "languages": [
     "fr"
