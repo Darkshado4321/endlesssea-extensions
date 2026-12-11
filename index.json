@@ -3,7 +3,7 @@
  "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
  "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
  "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
- "version": 204,
+ "version": 205,
  "extensions": [
   {
    "id": "dev.endlesssea.ext.adkami",
@@ -584,14 +584,14 @@
   {
    "id": "dev.endlesssea.ext.wiflix",
    "name": "Wiflix (Flemmix)",
-   "version": 11,
-   "versionName": "1.5.6",
+   "version": 10,
+   "versionName": "2.0.0",
    "apiVersion": 1,
    "minAppVersion": 1,
-   "kind": "COMPILED",
-   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/wiflix.esx",
-   "sha256": "285cdc4d79dc8cc355c6acb60330edc0871170a2e4d49be9329bf2b0387c3384",
-   "size": 753092,
+   "kind": "JS",
+   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/wiflix.js",
+   "sha256": "75e50b6c8acbbc60d0206229a35f87cd36af8c71523470e2691a07c9a08e42d5",
+   "size": 32663,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/wiflix.png",
    "languages": [
     "fr"
