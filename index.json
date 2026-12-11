@@ -3,19 +3,19 @@
  "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
  "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
  "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
- "version": 208,
+ "version": 209,
  "extensions": [
   {
    "id": "dev.endlesssea.ext.adkami",
    "name": "ADKami",
-   "version": 9,
-   "versionName": "1.5.6",
+   "version": 10,
+   "versionName": "2.0.0",
    "apiVersion": 1,
    "minAppVersion": 1,
-   "kind": "COMPILED",
-   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.esx",
-   "sha256": "ab36e14c685e8460870e37c8554caf412aa6a9b6ff0e6373f6eed9b12a0dae55",
-   "size": 744930,
+   "kind": "JS",
+   "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.js",
+   "sha256": "8e102b3911f9ca8bee28c5c40792cc15998d181115afc9810a31aa6b956b1458",
+   "size": 28976,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png",
    "languages": [
     "fr"
@@ -288,8 +288,8 @@
    "minAppVersion": 1,
    "kind": "JS",
    "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdss.js",
-   "sha256": "db39b7ccbbe7e02c07754915eddd5b75d5e59fade2c546c6295a8fecfce64ed5",
-   "size": 29248,
+   "sha256": "bc4ae8837ac06f29eb34b9c3de587f9bc457cdc53dcb98c608384c0537f11178",
+   "size": 29186,
    "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png",
    "languages": [
     "fr"

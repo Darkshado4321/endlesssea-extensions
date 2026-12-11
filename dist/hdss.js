@@ -495,9 +495,9 @@ function parseCards(html) {
     const isSeries = /"serie":true/.test(rest) || m[1] !== "movie";
 
     out.push({
-      id: ES.absUrl ? ES.absUrl(href, baseUrl()) : baseUrl() + href,
+      id: ES.absUrl(baseUrl(), href),
       title: title,
-      url: ES.absUrl ? ES.absUrl(href, baseUrl()) : baseUrl() + href,
+      url: ES.absUrl(baseUrl(), href),
       posterUrl: grab("poster"),
       type: isSeries ? "SERIES" : "MOVIE",
       year: grabNum("anno"),
