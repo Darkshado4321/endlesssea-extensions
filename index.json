@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 213,
+  "version": 214,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -552,26 +552,25 @@
     },
     {
       "id": "dev.endlesssea.ext.watchhentai",
-      "name": "WatchHentai (NSFW)",
-      "version": 6,
-      "versionName": "1.5.6",
+      "name": "WatchHentai",
+      "version": 7,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/watchhentai.esx",
-      "sha256": "42b322716bf5b94526d8233ee96aea78054cbc5924919e5d3f6b18388aaf597c",
-      "size": 740477,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/watchhentai.js",
+      "sha256": "0a64583835b8234313cd777fad7e6000a8715a0b5d5cd799162764c0e074910d",
+      "size": 24541,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/watchhentai.png",
       "languages": [
-        "fr",
         "en"
       ],
       "types": [
         "ANIME"
       ],
       "description": {
-        "fr": "Catalogue complet de séries Hentai non-censurées, 3D et HD (1080p / 720p / 480p MP4 direct) depuis WatchHentai",
-        "en": "Complete catalog of Uncensored, 3D and HD Hentai series (1080p / 720p / 480p direct MP4) from WatchHentai"
+        "fr": "Hentai en VOSTEN depuis WatchHentai (18+)",
+        "en": "Hentai from WatchHentai (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -643,26 +642,25 @@
     },
     {
       "id": "dev.endlesssea.ext.xhamster",
-      "name": "xHamster (NSFW)",
-      "version": 3,
-      "versionName": "1.5.6",
+      "name": "xHamster",
+      "version": 4,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xhamster.esx",
-      "sha256": "4176604c66d1c9dfc32d44f8aba4077d09c43107a1058b35cda682880f60d562",
-      "size": 722908,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xhamster.js",
+      "sha256": "543961126377cc59e774950b2d990741ac4d9822d87e3b036e9d9e7fd4f45829",
+      "size": 23105,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png",
       "languages": [
-        "en",
-        "fr"
+        "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW xHamster : MP4 directs 720p/480p/240p et flux HLS, catégories, recherche et contenu français (18+)",
-        "en": "xHamster adult NSFW videos: direct 720p/480p/240p MP4 and HLS streams, categories, search and French content (18+)"
+        "fr": "Vidéos pour adultes depuis xHamster (18+)",
+        "en": "Adult videos from xHamster (18+)"
       },
       "author": {
         "name": "Darkshado4321",
