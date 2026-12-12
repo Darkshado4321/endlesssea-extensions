@@ -3,19 +3,19 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 216,
+  "version": 217,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
       "name": "ADKami",
-      "version": 11,
+      "version": 12,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.js",
-      "sha256": "e0f952077394a526812354ef63bb800b6aa262d203dd49815acb62f17b98f0f0",
-      "size": 29265,
+      "sha256": "33e04bd7f9c093d5981fe25118663e12c78285228c2f4cbff8998353be58b7b5",
+      "size": 32097,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png",
       "languages": [
         "fr"
@@ -36,46 +36,16 @@
       "sourceUrl": "https://www.adkami.com"
     },
     {
-      "id": "dev.endlesssea.ext.afterdark",
-      "name": "Afterdark",
-      "version": 9,
-      "versionName": "1.5.6",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/afterdark.esx",
-      "sha256": "22ee835e3715c586bf859a68f16319fcca16ca84ae0546aafe449fb11a20edf4",
-      "size": 741773,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/afterdark.png",
-      "languages": [
-        "fr"
-      ],
-      "types": [
-        "MOVIE",
-        "SERIES"
-      ],
-      "description": {
-        "fr": "Films et séries en VOSTFR depuis Afterdark : catalogue TMDB et lecteurs du site (videasy, frembed, peachify).",
-        "en": "Movies and series in VOSTFR from Afterdark: TMDB catalog and the site's own players (videasy, frembed, peachify)."
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://frembed.rest"
-    },
-    {
       "id": "dev.endlesssea.ext.animesama",
       "name": "Anime-Sama",
-      "version": 13,
+      "version": 14,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anime-sama.js",
-      "sha256": "0a506b51feede98e15a86dae371819590ad21e6a9dfd80761d122c80011e32b7",
-      "size": 50069,
+      "sha256": "27fcafc55809f7dbeb8b876133721bbb90b56fe67229d4bcb288e4f730492985",
+      "size": 53190,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png",
       "languages": [
         "fr"
@@ -98,14 +68,14 @@
     {
       "id": "dev.endlesssea.ext.animoflix",
       "name": "AnimoFlix",
-      "version": 11,
+      "version": 12,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
-      "sha256": "4ebb38dc335961aade44c61662d1d2bc498fae3e88c9b3be2011f5ba55650a9b",
-      "size": 26999,
+      "sha256": "bfa124a4881a38a59a53c83578335f5f91532f51fbf3caf331f55f91a0b4ce5d",
+      "size": 29831,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
       "languages": [
         "fr"
@@ -128,14 +98,14 @@
     {
       "id": "dev.endlesssea.ext.coflix",
       "name": "Coflix",
-      "version": 13,
+      "version": 14,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/coflix.js",
-      "sha256": "d30c26f00f06a2d0b03411b119b2563fb5d6a508d8171242886dd4a9f648e387",
-      "size": 30707,
+      "sha256": "f68d9e39104a748a528460dbddcc606edd66ff5b16a2ddb5b0860a0e5138109a",
+      "size": 34017,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png",
       "languages": [
         "fr"
@@ -159,14 +129,14 @@
     {
       "id": "dev.endlesssea.ext.cpasmieux",
       "name": "CpasMieux",
-      "version": 14,
+      "version": 15,
       "versionName": "1.7.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cpasmieux.js",
-      "sha256": "2b744e5fdaf662a479e754c665e063e048676bd336c7a7b7d2d7afc33d6b8f25",
-      "size": 29542,
+      "sha256": "4b63f3432947b34374385141065ed27ab9e02fa9b08bcdca1d566aac9ea14c04",
+      "size": 32663,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png",
       "languages": [
         "fr"
@@ -190,14 +160,14 @@
     {
       "id": "dev.endlesssea.ext.eporner",
       "name": "EPorner",
-      "version": 7,
+      "version": 8,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/eporner.js",
-      "sha256": "32787d42c155a3c424ec1b17c18469f973f9d2cfbef19d0d9923e63d6e9a2546",
-      "size": 23366,
+      "sha256": "79f1a1a99bbe0133644349d2a2ec09fb912294bc702e3a6c377e99fc44eaf002",
+      "size": 26198,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/eporner.png",
       "languages": [
         "en"
@@ -219,14 +189,14 @@
     {
       "id": "dev.endlesssea.ext.frembed",
       "name": "Frembed",
-      "version": 4,
+      "version": 5,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
-      "sha256": "72f75d384adb4824067d428f523119dcacd88b359ff59d770abc2438db2130a7",
-      "size": 29731,
+      "sha256": "e530022edc261f5e392af9efb5e19f526ad2dd8e0e321b89e4c6c3616e9625e5",
+      "size": 32563,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
       "languages": [
         "fr"
@@ -249,14 +219,14 @@
     {
       "id": "dev.endlesssea.ext.frenchstream",
       "name": "French-Stream",
-      "version": 11,
+      "version": 12,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/french-stream.js",
-      "sha256": "2432d2d2f1f8f4b987cd59d7a476d6164c83f11ed3964b3bee4883d948e4efe2",
-      "size": 42147,
+      "sha256": "7df1acadc9eb3ad3d41a5e21467a02fbf1197a9271d961d399e199cfd1f25413",
+      "size": 44979,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png",
       "languages": [
         "fr"
@@ -280,14 +250,14 @@
     {
       "id": "dev.endlesssea.ext.hdss",
       "name": "HDSS (French-Stream)",
-      "version": 6,
+      "version": 7,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdss.js",
-      "sha256": "f7703f611c1c8df960c9e3185789b86afeb1aa37e386207744faa189dd3da80f",
-      "size": 29475,
+      "sha256": "d92f8c9267500864eabcd91cb74f9c66280bcebef9c92d8c1e23f92c3febabbf",
+      "size": 32307,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png",
       "languages": [
         "fr"
@@ -310,14 +280,14 @@
     {
       "id": "dev.endlesssea.ext.hentaivostfr",
       "name": "Hentai VostFR",
-      "version": 7,
+      "version": 8,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hentaivostfr.js",
-      "sha256": "0d4532305fa1590224319b17e31a96af0d10317614a2b7eba674699ad15f0987",
-      "size": 23075,
+      "sha256": "22bfe54b79523f84a141fa4d6132a4ebce891432ea8b0efaaddfe106bf40bc68",
+      "size": 25907,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hentaivostfr.png",
       "languages": [
         "fr"
@@ -339,14 +309,14 @@
     {
       "id": "dev.endlesssea.ext.hqporner",
       "name": "HQPorner",
-      "version": 9,
+      "version": 10,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.js",
-      "sha256": "4a9e8722be0b8f9b2ee255b6c6e65003e48b8c7afc4df51259bb5b3dc04a2629",
-      "size": 27273,
+      "sha256": "a5807e37e2510a1870234413b82a65ac6d49939a85554062e74c4fc71f8c9cb5",
+      "size": 28356,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png",
       "languages": [
         "en",
@@ -369,14 +339,14 @@
     {
       "id": "dev.endlesssea.ext.missav",
       "name": "MissAV",
-      "version": 9,
+      "version": 10,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/missav.js",
-      "sha256": "7aed3e3116a8975a94a47ba343a9b6a71b02680eb0b5dd8fb78323acaf7ea2d2",
-      "size": 25101,
+      "sha256": "738d1e528459e725c6eea72c332d85e836aff4be301ed8674f32bf86842b5ee3",
+      "size": 27934,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/missav.png",
       "languages": [
         "ja",
@@ -397,47 +367,16 @@
       "sourceUrl": "https://missav.live"
     },
     {
-      "id": "dev.endlesssea.ext.moviebox",
-      "name": "MovieBox",
-      "version": 10,
-      "versionName": "1.5.6",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/moviebox.esx",
-      "sha256": "f7614205cc3ef74d691b5e24097be0e1658c9796c9b1dfb2e5d98dd50484e426",
-      "size": 740997,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/moviebox.png",
-      "languages": [
-        "fr"
-      ],
-      "types": [
-        "MOVIE",
-        "SERIES",
-        "ANIME"
-      ],
-      "description": {
-        "fr": "Films, séries, K-Dramas et animes en 1080p multi-sous-titres (VOSTFR / VO) depuis MovieBox",
-        "en": "1080p movies, TV series, K-Dramas and anime with multi-language subtitles from MovieBox"
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://themoviebox.site"
-    },
-    {
       "id": "dev.endlesssea.ext.movix",
       "name": "Movix",
-      "version": 12,
+      "version": 13,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movix.js",
-      "sha256": "a0385b72d80169c35884b9d9c8730d2fca41bdb678b36258159d0fd78861372b",
-      "size": 27699,
+      "sha256": "2be262b872c72f90e87e12641ca70fbe1a432ad89e41d544b0a916bef1931544",
+      "size": 30531,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png",
       "languages": [
         "fr"
@@ -461,14 +400,14 @@
     {
       "id": "dev.endlesssea.ext.muiflix",
       "name": "MuiFlix",
-      "version": 3,
+      "version": 4,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/muiflix.js",
-      "sha256": "3ceddc47a9207d151fe902e98aa2d60326555183c67eb210a8b0c65d5890c894",
-      "size": 26233,
+      "sha256": "f3284799f4fc5836f5a792a45d87c2ba285cda87311666ad313ff588a6bc0b7a",
+      "size": 29065,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/muiflix.png",
       "languages": [
         "fr"
@@ -492,14 +431,14 @@
     {
       "id": "dev.endlesssea.ext.noodlemagazine",
       "name": "Noodle Magazine",
-      "version": 9,
+      "version": 10,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/noodlemagazine.js",
-      "sha256": "43f6518cf6fdefd299cd16a59ad020a122f9aae75099c49ccf0d18cb29758feb",
-      "size": 25851,
+      "sha256": "28893653e1eed49dde703323cb89aeb985fe10401c152fd1ba7434f2d0a976d0",
+      "size": 26934,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/noodlemagazine.png",
       "languages": [
         "en"
@@ -521,14 +460,14 @@
     {
       "id": "dev.endlesssea.ext.vostfree",
       "name": "VostFree",
-      "version": 11,
+      "version": 12,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.js",
-      "sha256": "8b11d086560f22bef37535b5c93b9e1db7d49dfee89acf0463e0b633c25dceb1",
-      "size": 26928,
+      "sha256": "9589d27704543c6d2cbd3ca38eea755ef2dc4f5a34da61bf0680781cd46e4667",
+      "size": 29760,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png",
       "languages": [
         "fr"
@@ -552,14 +491,14 @@
     {
       "id": "dev.endlesssea.ext.watchhentai",
       "name": "WatchHentai",
-      "version": 7,
+      "version": 8,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/watchhentai.js",
-      "sha256": "0a64583835b8234313cd777fad7e6000a8715a0b5d5cd799162764c0e074910d",
-      "size": 24541,
+      "sha256": "4189f3545789731668e718591ed9415e8bf1debe7b41d1c98177e309fb9d9ad4",
+      "size": 27373,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/watchhentai.png",
       "languages": [
         "en"
@@ -581,14 +520,14 @@
     {
       "id": "dev.endlesssea.ext.wiflix",
       "name": "Wiflix (Flemmix)",
-      "version": 11,
+      "version": 12,
       "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/wiflix.js",
-      "sha256": "8585ce0cd4c3f5cff68345e917306ccd6d5b133b6d8dba1caedbf78a94540ca7",
-      "size": 32952,
+      "sha256": "b74428cebca4c69d8d79b771e83ea7969223039aa896c79af09cdf85a435a561",
+      "size": 35784,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/wiflix.png",
       "languages": [
         "fr"
@@ -611,14 +550,14 @@
     {
       "id": "dev.endlesssea.ext.xalaflix",
       "name": "XalaFlix (Purstream)",
-      "version": 8,
+      "version": 9,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xalaflix.js",
-      "sha256": "1b37376d5d17883bdd0239e6773b36e2d25e58f43b6cf3acc15b262a67d53579",
-      "size": 26539,
+      "sha256": "ac784ce0d0e37d3fabea7057195727aa0d0c049644043f3f834dd617ea3308ea",
+      "size": 29660,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xalaflix.png",
       "languages": [
         "fr"
@@ -642,14 +581,14 @@
     {
       "id": "dev.endlesssea.ext.xhamster",
       "name": "xHamster",
-      "version": 4,
+      "version": 5,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xhamster.js",
-      "sha256": "543961126377cc59e774950b2d990741ac4d9822d87e3b036e9d9e7fd4f45829",
-      "size": 23105,
+      "sha256": "1231d907ec69a4f48d248e0c145492900ac1bdee764716dff7f672f4df4c7cfa",
+      "size": 26623,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png",
       "languages": [
         "en"
@@ -671,14 +610,14 @@
     {
       "id": "dev.endlesssea.ext.xvideos",
       "name": "XVideos",
-      "version": 9,
+      "version": 10,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xvideos.js",
-      "sha256": "d34b3158db381b711f5cad4d8d7e37a3dd440c2a5e2d29559728e9dd2bf3beb8",
-      "size": 25825,
+      "sha256": "1af9c2125efbf93dc87c49eb5defb004b271bd31e97efb7d01db9ba4b41e97c5",
+      "size": 26908,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xvideos.png",
       "languages": [
         "en"
@@ -700,14 +639,14 @@
     {
       "id": "dev.endlesssea.ext.pornhub",
       "name": "Pornhub",
-      "version": 8,
+      "version": 9,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhub.js",
-      "sha256": "2b4391e52da8b1f00ade6a9f916639ea644ec1f10504dae07bd50c262b90d8e2",
-      "size": 24620,
+      "sha256": "e0df8e10815e303916ffb7202a3598a5885ef1715e258a2d5ed9ab997b7925dd",
+      "size": 27452,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png",
       "languages": [
         "en"
@@ -729,14 +668,14 @@
     {
       "id": "dev.endlesssea.ext.pornone",
       "name": "PornOne",
-      "version": 8,
+      "version": 9,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
-      "sha256": "9a720572b8aa6c835fdf327c07254a9f6f6c74c182b74023a8be4d0fcec25c0a",
-      "size": 26920,
+      "sha256": "680772404c2ed46d4f61cf32fdc863740628eeaad8ae970bdd25bad6e021be29",
+      "size": 28002,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
       "languages": [
         "en"
@@ -758,14 +697,14 @@
     {
       "id": "dev.endlesssea.ext.trendyporn",
       "name": "TrendyPorn",
-      "version": 8,
+      "version": 9,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.js",
-      "sha256": "dfe152cc7a46c9ba6369ae65fc98077c5cacd1a2bd3920c353484bac08ea682d",
-      "size": 26181,
+      "sha256": "ac46e80fda469cfddd2c579acfe32de0fba4708224229ebe21b04ae297b137ee",
+      "size": 27263,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png",
       "languages": [
         "en"

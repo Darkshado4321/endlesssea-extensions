@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":13,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
+// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":14,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -53,6 +53,46 @@ const ES = (function () {
       // selecteur mort. console.log est route vers Diagnostics depuis 2.0.4.
       log("GET " + (res.code || 0) + " " + body.length + "o " + url);
       return body;
+    },
+
+    /**
+     * Comme `get`, mais ARME le WebView anti-Cloudflare quand le site
+     * sert un defi.
+     *
+     * Pourquoi cette voie separee existe : `get` passe par `getFull`,
+     * qui rend le corps quel que soit le code. C'est volontaire (voir
+     * le commentaire ci-dessus), mais cela a un effet de bord : le pont
+     * natif ne leve plus `CaptchaRequired`, donc `withCaptchaRetry` ne
+     * se declenche jamais et l'ecran de resolution ne s'ouvre pas. Un
+     * site derriere « Just a moment… » rend alors un catalogue vide en
+     * silence.
+     *
+     * Ici on rend d'abord la main a `getFull` pour inspecter la reponse.
+     * Si elle ressemble a un defi Cloudflare, on REJOUE la requete par
+     * le pont brut `http.get`, qui lui leve bien l'exception attendue —
+     * l'application ouvre alors le WebView, l'utilisateur passe le defi,
+     * et le cookie obtenu sert aux appels suivants.
+     *
+     * A n'utiliser que sur les sites connus pour etre proteges : la
+     * requete est jouee deux fois dans le pire des cas.
+     */
+    async getOrChallenge(url, referer, extra) {
+      const res = await this.getFull(url, referer, extra);
+      const body = res.body || "";
+      const code = res.code || 0;
+      log("GET " + code + " " + body.length + "o " + url);
+
+      const challenged =
+        (code === 403 || code === 503) &&
+        /just a moment|cf-browser-verification|__cf_chl|challenge-platform|cf-mitigated/i.test(
+          body
+        );
+
+      if (!challenged) return body;
+
+      log("défi Cloudflare détecté sur " + url + " — passage par le WebView");
+      // Le pont brut leve CaptchaRequired sur 403/503+cloudflare.
+      return await http.get(url, JSON.stringify(headers(referer, extra)));
     },
 
     /** Reponse complete { code, finalUrl, headers, body }. */
@@ -243,7 +283,11 @@ const ES = (function () {
   }
 
   async function resolveAll(urls, referer) {
-    const uniq = [...new Set((urls || []).filter(Boolean))];
+    // Une chaine seule est acceptee autant qu'un tableau. Sans cela
+    // `resolveAll("https://…")` levait « .filter is not a function », erreur
+    // avalee par le `try/catch` des extensions : aucun serveur, aucun message.
+    const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+    const uniq = [...new Set(list.filter(Boolean))];
     const lists = await Promise.all(uniq.map((u) => resolveEmbed(u, referer)));
     const out = [];
     const seen = new Set();
@@ -361,15 +405,45 @@ const ES = (function () {
 
   const QUALITIES = ["Q360", "Q480", "Q720", "Q1080", "Q1440", "Q4K", "UNKNOWN"];
 
+  // Hauteurs de l'enum Kotlin `Quality` (Dtos.kt:13). On ne peut PAS y
+  // ajouter Q240 ou Q144 : le nom serait inconnu cote natif.
+  const QUALITY_PIXELS = {
+    Q360: 360, Q480: 480, Q720: 720, Q1440: 1440, Q1080: 1080, Q4K: 2160,
+  };
+
+  /**
+   * Reproduit `Quality.fromLabel` : on retient la valeur la PLUS PROCHE
+   * en nombre de lignes, au lieu de n'accepter que des correspondances
+   * exactes.
+   *
+   * L'ancienne version rendait UNKNOWN des que le libelle sortait de la
+   * liste — un flux 240p ou 144p devenait donc « ? ». Trier les serveurs
+   * sur ce libelle placait alors le 240p devant le 1080p.
+   */
   function quality(label) {
     const s = String(label ?? "");
     if (/2160|4k/i.test(s)) return "Q4K";
-    if (/1440/.test(s)) return "Q1440";
-    if (/1080/.test(s)) return "Q1080";
-    if (/720/.test(s)) return "Q720";
-    if (/480/.test(s)) return "Q480";
-    if (/360/.test(s)) return "Q360";
-    return "UNKNOWN";
+
+    // On vise une hauteur de video : 3 ou 4 chiffres suivis d'un « p »,
+    // sinon le premier nombre plausible. Sans cette precaution, un
+    // horodatage ou un identifiant dans l'adresse serait pris pour une
+    // definition.
+    const m = s.match(/(\d{3,4})\s*p\b/i) || s.match(/\b(\d{3,4})\b/);
+    if (!m) return "UNKNOWN";
+
+    const px = parseInt(m[1], 10);
+    if (!Number.isFinite(px) || px < 100 || px > 4320) return "UNKNOWN";
+
+    let best = "UNKNOWN";
+    let gap = Infinity;
+    for (const k in QUALITY_PIXELS) {
+      const d = Math.abs(QUALITY_PIXELS[k] - px);
+      if (d < gap) {
+        gap = d;
+        best = k;
+      }
+    }
+    return best;
   }
 
   function log(msg) {
@@ -474,7 +548,9 @@ async function getMainPage(page, category) {
   if (page > 1) return { items: [], page: page, hasNextPage: false };
 
   const path = CATEGORY_PATHS[category] || "/films";
-  const body = await ES.http.get(baseUrl + path, baseUrl + "/");
+  // getOrChallenge, pas get : coflix est derriere Cloudflare et un 403
+  // rendu en silence donnait un catalogue vide sans le moindre message.
+  const body = await ES.http.getOrChallenge(baseUrl + path, baseUrl + "/");
   return { items: parseCards(body), page: 1, hasNextPage: false };
 }
 
@@ -624,7 +700,7 @@ async function load(url) {
   const isSeries = cleanUrl.indexOf("/series/") >= 0;
   const slug = cleanUrl.replace(/\/+$/, "").split("/").pop();
 
-  const body = await ES.http.get(cleanUrl, baseUrl + "/");
+  const body = await ES.http.getOrChallenge(cleanUrl, baseUrl + "/");
   const d = ES.doc(body, baseUrl);
 
   let title = (d.first("h1")?.text || "").trim();
@@ -711,7 +787,7 @@ async function load(url) {
     const fetched = await Promise.all(
       seasonNums.map(async (sNum) => {
         try {
-          const sBody = await ES.http.get(cleanUrl + "/saison/" + sNum, cleanUrl);
+          const sBody = await ES.http.getOrChallenge(cleanUrl + "/saison/" + sNum, cleanUrl);
           return { sNum: sNum, body: sBody };
         } catch (e) {
           return { sNum: sNum, body: "" };
@@ -814,7 +890,7 @@ async function loadLinks(payloadJson) {
   if (!directUrl && pageUrl) {
     let body = "";
     try {
-      body = await ES.http.get(pageUrl, baseUrl + "/");
+      body = await ES.http.getOrChallenge(pageUrl, baseUrl + "/");
     } catch (e) {
       ES.log("page d'episode injoignable : " + pageUrl);
     }

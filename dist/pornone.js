@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.pornone","name":"PornOne","version":8,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis PornOne (18+)","en":"Adult videos from PornOne (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png","sourceUrl":"https://pornone.com"}
+// @manifest {"id":"dev.endlesssea.ext.pornone","name":"PornOne","version":9,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis PornOne (18+)","en":"Adult videos from PornOne (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png","sourceUrl":"https://pornone.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -405,15 +405,45 @@ const ES = (function () {
 
   const QUALITIES = ["Q360", "Q480", "Q720", "Q1080", "Q1440", "Q4K", "UNKNOWN"];
 
+  // Hauteurs de l'enum Kotlin `Quality` (Dtos.kt:13). On ne peut PAS y
+  // ajouter Q240 ou Q144 : le nom serait inconnu cote natif.
+  const QUALITY_PIXELS = {
+    Q360: 360, Q480: 480, Q720: 720, Q1440: 1440, Q1080: 1080, Q4K: 2160,
+  };
+
+  /**
+   * Reproduit `Quality.fromLabel` : on retient la valeur la PLUS PROCHE
+   * en nombre de lignes, au lieu de n'accepter que des correspondances
+   * exactes.
+   *
+   * L'ancienne version rendait UNKNOWN des que le libelle sortait de la
+   * liste — un flux 240p ou 144p devenait donc « ? ». Trier les serveurs
+   * sur ce libelle placait alors le 240p devant le 1080p.
+   */
   function quality(label) {
     const s = String(label ?? "");
     if (/2160|4k/i.test(s)) return "Q4K";
-    if (/1440/.test(s)) return "Q1440";
-    if (/1080/.test(s)) return "Q1080";
-    if (/720/.test(s)) return "Q720";
-    if (/480/.test(s)) return "Q480";
-    if (/360/.test(s)) return "Q360";
-    return "UNKNOWN";
+
+    // On vise une hauteur de video : 3 ou 4 chiffres suivis d'un « p »,
+    // sinon le premier nombre plausible. Sans cette precaution, un
+    // horodatage ou un identifiant dans l'adresse serait pris pour une
+    // definition.
+    const m = s.match(/(\d{3,4})\s*p\b/i) || s.match(/\b(\d{3,4})\b/);
+    if (!m) return "UNKNOWN";
+
+    const px = parseInt(m[1], 10);
+    if (!Number.isFinite(px) || px < 100 || px > 4320) return "UNKNOWN";
+
+    let best = "UNKNOWN";
+    let gap = Infinity;
+    for (const k in QUALITY_PIXELS) {
+      const d = Math.abs(QUALITY_PIXELS[k] - px);
+      if (d < gap) {
+        gap = d;
+        best = k;
+      }
+    }
+    return best;
   }
 
   function log(msg) {
