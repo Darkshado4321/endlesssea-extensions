@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 211,
+  "version": 212,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -98,14 +98,14 @@
     {
       "id": "dev.endlesssea.ext.animoflix",
       "name": "AnimoFlix",
-      "version": 10,
-      "versionName": "2.0.0",
+      "version": 11,
+      "versionName": "2.0.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
-      "sha256": "0aae04edbae8ff65be932ee7cb1fc7a44aa1ab0b6137edac28c6706523638592",
-      "size": 27004,
+      "sha256": "4ebb38dc335961aade44c61662d1d2bc498fae3e88c9b3be2011f5ba55650a9b",
+      "size": 26999,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
       "languages": [
         "fr"
@@ -220,26 +220,25 @@
     {
       "id": "dev.endlesssea.ext.frembed",
       "name": "Frembed",
-      "version": 3,
-      "versionName": "1.5.6",
+      "version": 4,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.esx",
-      "sha256": "939c676d3126f2dbf04506f0b4443987cad0d9ab41af13e7c05f53d28483fad0",
-      "size": 729693,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
+      "sha256": "72f75d384adb4824067d428f523119dcacd88b359ff59d770abc2438db2130a7",
+      "size": 29731,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
       "languages": [
         "fr"
       ],
       "types": [
         "MOVIE",
-        "SERIES",
-        "ANIME"
+        "SERIES"
       ],
       "description": {
-        "fr": "Agrégateur français Frembed : ~29 700 films et 102 000 épisodes de séries en VF, VOSTFR et VO, jusqu'à 7 serveurs par titre, recherche TMDB intégrée",
-        "en": "French Frembed aggregator: ~29,700 movies and 102,000 TV episodes in VF, VOSTFR and VO, up to 7 servers per title, built-in TMDB search"
+        "fr": "Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)",
+        "en": "Movies and series in French from Frembed"
       },
       "author": {
         "name": "Darkshado4321",
@@ -462,15 +461,15 @@
     },
     {
       "id": "dev.endlesssea.ext.muiflix",
-      "name": "MuiFlix (Cinepulse)",
-      "version": 2,
-      "versionName": "1.5.6",
+      "name": "MuiFlix",
+      "version": 3,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/muiflix.esx",
-      "sha256": "1709e7a4e4dde39da593ae68629436c0137766cb2c3def82986da87185644a6e",
-      "size": 726572,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/muiflix.js",
+      "sha256": "3ceddc47a9207d151fe902e98aa2d60326555183c67eb210a8b0c65d5890c894",
+      "size": 26233,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/muiflix.png",
       "languages": [
         "fr"
@@ -481,8 +480,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films, séries et animes VF/VOSTFR depuis MuiFlix (ex-Cinepulse / Senpai-Stream) : jusqu'à 5 lecteurs par épisode (Vidzy, Uqload, DoodStream, VOE, Filemoon), jetons déchiffrés hors-ligne",
-        "en": "VF/VOSTFR movies, series and anime from MuiFlix (formerly Cinepulse / Senpai-Stream): up to 5 players per episode (Vidzy, Uqload, DoodStream, VOE, Filemoon), tokens decoded offline"
+        "fr": "Films, séries et animes en VF et VOSTFR depuis MuiFlix",
+        "en": "Movies, series and anime in French from MuiFlix"
       },
       "author": {
         "name": "Darkshado4321",

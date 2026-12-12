@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
+// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":11,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -566,7 +566,7 @@ async function load(url) {
     .map((e) => (e.text || "").trim())
     .filter(Boolean);
   if (genres.length === 0) {
-    const ld = ES.firstMatch(body, '"genre"\\s*:\\s*\\[([^\\]]*)\\]');
+    const ld = ES.firstMatch(/"genre"\s*:\s*\[([^\]]*)\]/, body);
     if (ld) {
       genres = ld
         .split(",")
