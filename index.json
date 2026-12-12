@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 210,
+  "version": 211,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -98,25 +98,25 @@
     {
       "id": "dev.endlesssea.ext.animoflix",
       "name": "AnimoFlix",
-      "version": 9,
-      "versionName": "1.5.6",
+      "version": 10,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.esx",
-      "sha256": "fa4dc31743223116d66e6040263d2b3dab5ac07234c8fc6953a7fc85e1cab88e",
-      "size": 748238,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
+      "sha256": "0aae04edbae8ff65be932ee7cb1fc7a44aa1ab0b6137edac28c6706523638592",
+      "size": 27004,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
       "languages": [
         "fr"
       ],
       "types": [
         "ANIME",
-        "MOVIE"
+        "SERIES"
       ],
       "description": {
-        "fr": "Animés en VF / VOSTFR / VF2 depuis AnimoFlix : sagas, films et épisodes, avec choix du lecteur. Si un écran de vérification apparaît, validez-le une fois.",
-        "en": "Anime in VF / VOSTFR / VF2 from AnimoFlix: sagas, films and episodes with server selection. If a verification screen appears, complete it once."
+        "fr": "Animes en VF et VOSTFR depuis AnimoFlix",
+        "en": "Anime in French and subtitled from AnimoFlix"
       },
       "author": {
         "name": "Darkshado4321",
@@ -523,33 +523,34 @@
     },
     {
       "id": "dev.endlesssea.ext.vostfree",
-      "name": "Vostfree",
-      "version": 10,
-      "versionName": "1.5.6",
+      "name": "VostFree",
+      "version": 11,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.esx",
-      "sha256": "bd52b305aa0005bb3d54a0fa56e6783c2cba23f4727371309ff7cf103ecf5d95",
-      "size": 742162,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.js",
+      "sha256": "8b11d086560f22bef37535b5c93b9e1db7d49dfee89acf0463e0b633c25dceb1",
+      "size": 26928,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png",
       "languages": [
         "fr"
       ],
       "types": [
         "ANIME",
-        "MOVIE"
+        "MOVIE",
+        "SERIES"
       ],
       "description": {
-        "fr": "Animes et films d'animation en VOSTFR et VF depuis Vostfree",
-        "en": "Anime series and movies in VOSTFR and VF from Vostfree"
+        "fr": "Animes et films en VF et VOSTFR depuis VostFree",
+        "en": "Anime and movies in French from VostFree"
       },
       "author": {
         "name": "Darkshado4321",
         "url": "https://github.com/Darkshado4321/endlesssea-extensions"
       },
       "nsfw": false,
-      "sourceUrl": "https://ipv4.vostfree.ws"
+      "sourceUrl": "https://vostfree.ws"
     },
     {
       "id": "dev.endlesssea.ext.watchhentai",
