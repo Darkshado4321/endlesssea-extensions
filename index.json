@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 212,
+  "version": 213,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -189,26 +189,25 @@
     },
     {
       "id": "dev.endlesssea.ext.eporner",
-      "name": "Eporner 4K (NSFW)",
-      "version": 6,
-      "versionName": "1.5.6",
+      "name": "EPorner",
+      "version": 7,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/eporner.esx",
-      "sha256": "a49f9f9fee1aea68ae336585f10c63b25edff481751bcda6e3e7448a9bb4cf6c",
-      "size": 739440,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/eporner.js",
+      "sha256": "32787d42c155a3c424ec1b17c18469f973f9d2cfbef19d0d9923e63d6e9a2546",
+      "size": 23366,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/eporner.png",
       "languages": [
-        "fr",
         "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW en 4K (2160p), 1440p, 1080p, 720p, 480p et 360p (Français, Tendances, 4K UHD, Hentai) depuis Eporner",
-        "en": "Adult NSFW videos in 4K (2160p), 1440p, 1080p, 720p, 480p and 360p (French, Trending, 4K UHD, Hentai) from Eporner"
+        "fr": "Vidéos pour adultes depuis EPorner (18+)",
+        "en": "Adult videos from EPorner (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -310,15 +309,15 @@
     },
     {
       "id": "dev.endlesssea.ext.hentaivostfr",
-      "name": "HentaiVostFR (NSFW)",
-      "version": 6,
-      "versionName": "1.5.6",
+      "name": "Hentai VostFR",
+      "version": 7,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hentaivostfr.esx",
-      "sha256": "8ac8cfb4cd7f1aa9410c5ed9b6c0f31f48a73c0770a874e793fbcaca8b257206",
-      "size": 739922,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hentaivostfr.js",
+      "sha256": "0d4532305fa1590224319b17e31a96af0d10317614a2b7eba674699ad15f0987",
+      "size": 23075,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hentaivostfr.png",
       "languages": [
         "fr"
@@ -327,15 +326,15 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Hentai en VOSTFR 1080p FHD non-censuré depuis HentaiVostFR (hentaivostfr.me / hentai-vostfr.com)",
-        "en": "Uncensored 1080p FHD VOSTFR Hentai from HentaiVostFR (hentaivostfr.me / hentai-vostfr.com)"
+        "fr": "Hentai en VOSTFR depuis Hentai-VostFR (18+)",
+        "en": "Hentai subtitled in French (18+)"
       },
       "author": {
         "name": "Darkshado4321",
         "url": "https://github.com/Darkshado4321/endlesssea-extensions"
       },
       "nsfw": true,
-      "sourceUrl": "https://hentaivostfr.red"
+      "sourceUrl": "https://hentai-vostfr.com"
     },
     {
       "id": "dev.endlesssea.ext.hqporner",
