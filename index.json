@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 215,
+  "version": 216,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -338,15 +338,15 @@
     },
     {
       "id": "dev.endlesssea.ext.hqporner",
-      "name": "HQPorner (NSFW)",
-      "version": 3,
-      "versionName": "1.5.6",
+      "name": "HQPorner",
+      "version": 9,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.esx",
-      "sha256": "d2620b6dc279020b04e2938c07fba652e3a368bd9e53fd1981f0a562844ea265",
-      "size": 723300,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.js",
+      "sha256": "4a9e8722be0b8f9b2ee255b6c6e65003e48b8c7afc4df51259bb5b3dc04a2629",
+      "size": 27273,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png",
       "languages": [
         "en",
@@ -356,8 +356,8 @@
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW en MP4 direct 1080p/720p/360p depuis HQPorner — lecture et téléchargement hors-ligne, recherche et catégories (18+)",
-        "en": "Adult NSFW videos as direct 1080p/720p/360p MP4 from HQPorner — streaming and offline download, search and categories (18+)"
+        "fr": "Vidéos HD pour adultes depuis HQPorner (18+)",
+        "en": "HD adult videos from HQPorner (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -491,26 +491,25 @@
     },
     {
       "id": "dev.endlesssea.ext.noodlemagazine",
-      "name": "Noodlemagazine (NSFW)",
-      "version": 3,
-      "versionName": "1.5.6",
+      "name": "Noodle Magazine",
+      "version": 9,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/noodlemagazine.esx",
-      "sha256": "dc25d11fc05037c14be5d6c933a07a093273530a4dd547c492a18e3c8ee984e7",
-      "size": 722776,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/noodlemagazine.js",
+      "sha256": "43f6518cf6fdefd299cd16a59ad020a122f9aae75099c49ccf0d18cb29758feb",
+      "size": 25851,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/noodlemagazine.png",
       "languages": [
-        "en",
-        "fr"
+        "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Agrégateur adulte NSFW Noodlemagazine : MP4 directs multi-qualités, recherche par mots-clés et vidéos longues (18+)",
-        "en": "Noodlemagazine adult NSFW aggregator: multi-quality direct MP4, keyword search and long videos (18+)"
+        "fr": "Vidéos pour adultes depuis Noodle Magazine (18+)",
+        "en": "Adult videos from Noodle Magazine (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -671,26 +670,25 @@
     },
     {
       "id": "dev.endlesssea.ext.xvideos",
-      "name": "xVideos (NSFW)",
-      "version": 2,
-      "versionName": "1.5.6",
+      "name": "XVideos",
+      "version": 9,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xvideos.esx",
-      "sha256": "2736635796a6fdf1750e36590b50f4e4ec64966471a35c77f9acb66e286814ee",
-      "size": 722272,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xvideos.js",
+      "sha256": "d34b3158db381b711f5cad4d8d7e37a3dd440c2a5e2d29559728e9dd2bf3beb8",
+      "size": 25825,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xvideos.png",
       "languages": [
-        "en",
-        "fr"
+        "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW xVideos : MP4 direct téléchargeable et HLS multi-débit, recherche, catégories et section française (18+)",
-        "en": "xVideos adult NSFW videos: downloadable direct MP4 and multi-bitrate HLS, search, categories and French section (18+)"
+        "fr": "Vidéos pour adultes depuis XVideos (18+)",
+        "en": "Adult videos from XVideos (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -730,26 +728,25 @@
     },
     {
       "id": "dev.endlesssea.ext.pornone",
-      "name": "PornOne (NSFW)",
-      "version": 1,
-      "versionName": "1.5.6",
+      "name": "PornOne",
+      "version": 8,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.esx",
-      "sha256": "9d68fd6e927f8a355ce68e875cc7e730657b5025336cb5b969ff5de91f5074dc",
-      "size": 722332,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
+      "sha256": "9a720572b8aa6c835fdf327c07254a9f6f6c74c182b74023a8be4d0fcec25c0a",
+      "size": 26920,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
       "languages": [
-        "en",
-        "fr"
+        "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW PornOne : MP4 directs téléchargeables, recherche, catégories et vidéos longues (18+)",
-        "en": "PornOne NSFW videos: direct downloadable MP4, search, categories and long videos (18+)"
+        "fr": "Vidéos pour adultes depuis PornOne (18+)",
+        "en": "Adult videos from PornOne (18+)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -760,26 +757,25 @@
     },
     {
       "id": "dev.endlesssea.ext.trendyporn",
-      "name": "TrendyPorn (NSFW)",
-      "version": 1,
-      "versionName": "1.5.6",
+      "name": "TrendyPorn",
+      "version": 8,
+      "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
-      "kind": "COMPILED",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.esx",
-      "sha256": "f45f76e5a5331d203973e80aef0e2e209ab3d5784f582297b0a35f4bace4b26a",
-      "size": 722335,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.js",
+      "sha256": "dfe152cc7a46c9ba6369ae65fc98077c5cacd1a2bd3920c353484bac08ea682d",
+      "size": 26181,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png",
       "languages": [
-        "en",
-        "fr"
+        "en"
       ],
       "types": [
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos adultes NSFW TrendyPorn : MP4 direct téléchargeable, scènes de studios récentes, les plus vues et les plus longues (18+)",
-        "en": "TrendyPorn NSFW videos: direct downloadable MP4, recent studio scenes, most viewed and longest (18+)"
+        "fr": "Vidéos pour adultes depuis TrendyPorn (18+)",
+        "en": "Adult videos from TrendyPorn (18+)"
       },
       "author": {
         "name": "Darkshado4321",
