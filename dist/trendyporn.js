@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.trendyporn","name":"TrendyPorn","version":9,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis TrendyPorn (18+)","en":"Adult videos from TrendyPorn (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png","sourceUrl":"https://www.trendyporn.com"}
+// @manifest {"id":"dev.endlesssea.ext.trendyporn","name":"TrendyPorn","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis TrendyPorn (18+)","en":"Adult videos from TrendyPorn (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png","sourceUrl":"https://www.trendyporn.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -17,9 +17,26 @@
 // =====================================================================
 
 const ES = (function () {
+  // ATTENTION — cette chaine doit rester IDENTIQUE a
+  // HttpClients.USER_AGENT (core/net/HttpClients.kt:20).
+  //
+  // Deux raisons, verifiees dans le code de l'application :
+  //
+  // 1. Elle est de toute facon imposee. L'intercepteur de
+  //    HttpClients.baseBuilder() (l.89-95) fait `.header("User-Agent", ua)`,
+  //    ce qui REMPLACE l'en-tete pose par l'extension. Annoncer ici un
+  //    Chrome Windows etait donc un mensonge : le reseau voyait un Chrome
+  //    Android. Les extensions qui adaptent leur analyse a l'agent — vostfree
+  //    sert deux gabarits differents — etaient trompees par ES.UA.
+  //
+  // 2. Cloudflare lie son cookie `cf_clearance` a l'agent. L'ecran de
+  //    resolution (CaptchaActivity.kt:120) ouvre son WebView avec
+  //    HttpClients.USER_AGENT. Si les requetes suivantes annoncaient un autre
+  //    agent, le cookie obtenu serait refuse et la resolution tournerait en
+  //    boucle jusqu'a abandon.
   const CHROME_UA =
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-    "(KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36";
+    "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 " +
+    "(KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 EndlessSea/0.33";
 
   // ---------------------------------------------------------------
   // En-tetes : HttpHelper posait systematiquement l'UA Chrome et le
@@ -82,15 +99,35 @@ const ES = (function () {
       const code = res.code || 0;
       log("GET " + code + " " + body.length + "o " + url);
 
-      const challenged =
-        (code === 403 || code === 503) &&
+      // On escalade sur TOUT 403/503, pas seulement sur un defi reconnu.
+      //
+      // Raison, constatee sur coflix : le blocage renvoie une page
+      // « 403 Access denied » de 1680 octets SANS aucun des marqueurs
+      // Cloudflare (ni « just a moment », ni __cf_chl, ni l'en-tete
+      // cf-mitigated) — c'est un refus par adresse IP ou par agent, pas
+      // un defi JavaScript. L'ancienne condition ne le reconnaissait pas,
+      // rendait ce corps de refus comme s'il s'agissait de la page, et
+      // l'utilisateur voyait un catalogue vide sans le moindre message.
+      //
+      // Passer par le pont brut est le bon reflexe dans les deux cas : il
+      // leve CaptchaRequired sur 403, ce qui ouvre le WebView. Celui-ci
+      // resout le defi quand c'en est un, et dans le cas d'un refus pur
+      // il etablit une vraie session de navigateur (cookies + agent reels)
+      // qui passe souvent la ou la requete nue echoue. S'il echoue aussi,
+      // l'utilisateur recoit une erreur explicite au lieu du silence.
+      //
+      // C'est d'ailleurs la politique du pont natif lui-meme
+      // (JsProviderEngine.kt:401-420), qui leve sur TOUT 403.
+      const isChallenge =
         /just a moment|cf-browser-verification|__cf_chl|challenge-platform|cf-mitigated/i.test(
           body
         );
+      if (code !== 403 && code !== 503) return body;
 
-      if (!challenged) return body;
-
-      log("défi Cloudflare détecté sur " + url + " — passage par le WebView");
+      log(
+        (isChallenge ? "défi Cloudflare" : "refus HTTP " + code) +
+          " sur " + url + " — passage par le WebView"
+      );
       // Le pont brut leve CaptchaRequired sur 403/503+cloudflare.
       return await http.get(url, JSON.stringify(headers(referer, extra)));
     },

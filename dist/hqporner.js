@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos HD pour adultes depuis HQPorner (18+)","en":"HD adult videos from HQPorner (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
+// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":11,"versionName":"2.0.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos HD pour adultes depuis HQPorner (18+)","en":"HD adult videos from HQPorner (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -17,9 +17,26 @@
 // =====================================================================
 
 const ES = (function () {
+  // ATTENTION — cette chaine doit rester IDENTIQUE a
+  // HttpClients.USER_AGENT (core/net/HttpClients.kt:20).
+  //
+  // Deux raisons, verifiees dans le code de l'application :
+  //
+  // 1. Elle est de toute facon imposee. L'intercepteur de
+  //    HttpClients.baseBuilder() (l.89-95) fait `.header("User-Agent", ua)`,
+  //    ce qui REMPLACE l'en-tete pose par l'extension. Annoncer ici un
+  //    Chrome Windows etait donc un mensonge : le reseau voyait un Chrome
+  //    Android. Les extensions qui adaptent leur analyse a l'agent — vostfree
+  //    sert deux gabarits differents — etaient trompees par ES.UA.
+  //
+  // 2. Cloudflare lie son cookie `cf_clearance` a l'agent. L'ecran de
+  //    resolution (CaptchaActivity.kt:120) ouvre son WebView avec
+  //    HttpClients.USER_AGENT. Si les requetes suivantes annoncaient un autre
+  //    agent, le cookie obtenu serait refuse et la resolution tournerait en
+  //    boucle jusqu'a abandon.
   const CHROME_UA =
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-    "(KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36";
+    "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 " +
+    "(KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 EndlessSea/0.33";
 
   // ---------------------------------------------------------------
   // En-tetes : HttpHelper posait systematiquement l'UA Chrome et le
@@ -82,15 +99,35 @@ const ES = (function () {
       const code = res.code || 0;
       log("GET " + code + " " + body.length + "o " + url);
 
-      const challenged =
-        (code === 403 || code === 503) &&
+      // On escalade sur TOUT 403/503, pas seulement sur un defi reconnu.
+      //
+      // Raison, constatee sur coflix : le blocage renvoie une page
+      // « 403 Access denied » de 1680 octets SANS aucun des marqueurs
+      // Cloudflare (ni « just a moment », ni __cf_chl, ni l'en-tete
+      // cf-mitigated) — c'est un refus par adresse IP ou par agent, pas
+      // un defi JavaScript. L'ancienne condition ne le reconnaissait pas,
+      // rendait ce corps de refus comme s'il s'agissait de la page, et
+      // l'utilisateur voyait un catalogue vide sans le moindre message.
+      //
+      // Passer par le pont brut est le bon reflexe dans les deux cas : il
+      // leve CaptchaRequired sur 403, ce qui ouvre le WebView. Celui-ci
+      // resout le defi quand c'en est un, et dans le cas d'un refus pur
+      // il etablit une vraie session de navigateur (cookies + agent reels)
+      // qui passe souvent la ou la requete nue echoue. S'il echoue aussi,
+      // l'utilisateur recoit une erreur explicite au lieu du silence.
+      //
+      // C'est d'ailleurs la politique du pont natif lui-meme
+      // (JsProviderEngine.kt:401-420), qui leve sur TOUT 403.
+      const isChallenge =
         /just a moment|cf-browser-verification|__cf_chl|challenge-platform|cf-mitigated/i.test(
           body
         );
+      if (code !== 403 && code !== 503) return body;
 
-      if (!challenged) return body;
-
-      log("défi Cloudflare détecté sur " + url + " — passage par le WebView");
+      log(
+        (isChallenge ? "défi Cloudflare" : "refus HTTP " + code) +
+          " sur " + url + " — passage par le WebView"
+      );
       // Le pont brut leve CaptchaRequired sur 403/503+cloudflare.
       return await http.get(url, JSON.stringify(headers(referer, extra)));
     },
@@ -477,26 +514,34 @@ const ES = (function () {
 // =====================================================================
 // HQPORNER — https://hqporner.com   (18+)
 //
-// Chaine reprise de la source Kotlin (hqporner/HqPornerExtension.kt) et
-// conservee a l'identique :
+// Chaine VALIDEE EN DIRECT (gabarit mobile) :
 //  1. liste  `/`, `/hdporn/N`, `/top/N`, `/category/<nom>/N`
-//     cartes `<section class="box feature">` + href `/hdporn/*.html`,
-//     affiche dans `defaultImage("…")` ;
+//     cartes `<div class="img-container"><a href="/hdporn/*.html">
+//     <img src="//fastporndelivery.hqporner.com/..." alt="Titre"/>` ;
 //  2. fiche  `/hdporn/{id}-{slug}.html` -> `<iframe src="//mydaddy.cc/
 //     video/{hash}/">` ;
-//  3. lecteur -> `<source src="//s45.bigcdn.cc/pubs/{hash}/{360|720|
-//     1080}.mp4">`, les balises etant echappees dans du JS.
+//  3. lecteur -> `//s1.bigcdn.cc/pubs/{hash}/{360|720|1080}.mp4`.
 //
-// ★ CE SITE EST DERRIERE CLOUDFLARE. Une requete ordinaire recoit un
-// 403 « Just a moment… ». Comme ES.http.get rend le corps quel que soit
-// le code, le catalogue serait VIDE EN SILENCE : ni erreur, ni message.
-// On passe donc par ES.http.getOrChallenge, qui detecte le defi et
-// rejoue la requete par le pont natif pour armer le WebView de
-// resolution. Une fois le cookie obtenu, les appels suivants passent.
+// ★ L'AGENT UTILISATEUR DECIDE DE TOUT. Avec un agent Chrome de bureau
+// le site rend un 403 Cloudflare, et c'est ce qui avait fait croire au
+// portage que le site etait inaccessible. Avec l'agent Android de
+// l'application (HttpClients.USER_AGENT) il rend 200 et SERT UN AUTRE
+// GABARIT : pas de `<section class="box feature">` ni de
+// `meta-data-title`, qui sont les selecteurs de bureau herites du
+// Kotlin. Ces anciens selecteurs ne trouvaient donc RIEN sur mobile.
+// Les selecteurs ci-dessous sont ceux du gabarit mobile, verifies sur
+// la page d'accueil, une fiche, le lecteur et la recherche.
 //
-// Faute d'acces au site depuis l'environnement de portage (403 constant),
-// les selecteurs sont repris de la version Kotlin qui fonctionnait, et
-// NON revalides en direct. A verifier sur l'appareil.
+// On conserve ES.http.getOrChallenge : si Cloudflare se durcit, le defi
+// est detecte et le WebView de resolution est arme, au lieu d'un
+// catalogue vide et muet.
+//
+// ★ RECHERCHE : une requete sans resultat rend 200 AVEC 24 vignettes
+// de suggestion. Seul le titre de page distingue les deux cas :
+// « <Terme> Porn HD Videos » quand il y a des resultats, « Can't find »
+// quand il n'y en a pas. Teste : nurse 46, librarian 12, yoga 46,
+// kitchen 46, "bella noir" 4 ; zzzznopequery et qwxkzjf -> 24
+// suggestions + « Can't find ».
 // =====================================================================
 
 const BASE = "https://hqporner.com";
@@ -558,34 +603,40 @@ function pathFor(category, page) {
 }
 
 /**
- * Les cartes sont des `<section class="box feature">`. On les decoupe au
- * texte plutot qu'avec un selecteur : la version Kotlin faisait de meme
- * et le gabarit comporte des balises mal refermees qui perturbent
- * l'analyse DOM.
+ * Gabarit mobile : chaque vignette est
+ *   <div class="img-container"><a href="/hdporn/..."><img src="..."
+ *        alt="Titre"/></a></div>
+ * Le titre repete dans le <h2> voisin est identique a l'attribut alt,
+ * qu'on prend parce qu'il est dans la meme balise que le lien : aucun
+ * risque de desappariement si une vignette publicitaire s'intercale.
  */
 function cardsFrom(html) {
   const out = [];
   const seen = new Set();
 
-  for (const card of ES.allMatches(
-    /<section class="box feature">([\s\S]*?)<\/section>/g,
-    html
+  for (const anchor of ES.allMatches(
+    /<a\s+href="(\/hdporn\/[^"]+\.html)"[^>]*>\s*<img[^>]*>/g,
+    html,
+    0
   )) {
-    const href = ES.firstMatch(/href="(\/hdporn\/[^"]+\.html)"/, card);
+    const href = ES.firstMatch(/href="(\/hdporn\/[^"]+\.html)"/, anchor);
     if (!href) continue;
-
-    const rawTitle = ES.firstMatch(
-      /<h3 class="meta-data-title">\s*<a[^>]*>([\s\S]*?)<\/a>/,
-      card
-    );
-    const title = deEntity(String(rawTitle || "").replace(/<[^>]+>/g, ""));
-    if (!title) continue;
 
     const url = BASE + href;
     if (seen.has(url)) continue;
+
+    const title = deEntity(ES.firstMatch(/alt="([^"]*)"/, anchor) || "");
+    if (!title) continue;
+
     seen.add(url);
 
-    const poster = ES.firstMatch(/defaultImage\("([^"]+)"/, card);
+    // `src` peut etre un pixel transparent en chargement differe : on
+    // prefere data-src quand il existe, et on refuse les data: URI.
+    let poster =
+      ES.firstMatch(/data-src="([^"]+)"/, anchor) ||
+      ES.firstMatch(/<img[^>]+src="([^"]+)"/, anchor) ||
+      "";
+    if (poster.indexOf("data:") === 0) poster = "";
 
     out.push({
       id: url,
@@ -597,6 +648,29 @@ function cardsFrom(html) {
   }
 
   return out;
+}
+
+/**
+ * Vrai quand la page de recherche est un « aucun resultat » deguise :
+ * le site repond 200 et garnit la page de 24 suggestions sans le
+ * moindre message d'erreur.
+ *
+ * Le temoin est le titre `<h1 class="main-h1 title">Can't find ...</h1>`,
+ * remplace par « <Terme> Porn HD Videos » quand il y a des resultats.
+ * On vise ce h1 precis : le PREMIER h1/h2 de la page est le logo
+ * (`<h2 class="logo">m.hqporner</h2>`), qui masquerait le temoin.
+ */
+function isNoResult(html) {
+  for (const h of ES.allMatches(
+    /<h1[^>]*class="[^"]*main-h1[^"]*"[^>]*>([\s\S]{0,120}?)<\/h1>/g,
+    html,
+    1
+  )) {
+    if (/can'?t\s*find/i.test(deEntity(String(h).replace(/<[^>]+>/g, "")))) {
+      return true;
+    }
+  }
+  return false;
 }
 
 // ---------------------------------------------------------------------
@@ -629,6 +703,12 @@ async function search(query, page, filters) {
     body = await ES.http.getOrChallenge(url, BASE + "/");
   } catch (e) {
     ES.log("recherche en échec : " + e);
+    return { items: [], page: page, hasNextPage: false };
+  }
+
+  // Sans ce controle, une recherche infructueuse renverrait 24 videos
+  // sans rapport et passerait pour un succes.
+  if (isNoResult(body)) {
     return { items: [], page: page, hasNextPage: false };
   }
 
@@ -680,6 +760,14 @@ async function load(url) {
     ),
   ].slice(0, 6);
 
+  // `<span class="meta_data">29m 26s</span>` : on ne retient que la
+  // valeur qui ressemble a une duree, les autres meta_data portant la
+  // date (« today ») ou du vide.
+  const duration =
+    ES.allMatches(/<span class="meta_data">([^<]{1,24})<\/span>/g, body, 1)
+      .map((x) => deEntity(x))
+      .find((x) => /^\d+\s*[hms]/i.test(x) || /\d+m\s*\d+s/i.test(x)) || "";
+
   const episodes = player
     ? [
         {
@@ -696,7 +784,13 @@ async function load(url) {
     id: pageUrl,
     url: pageUrl,
     title: title,
-    synopsis: actresses.length ? "Avec " + actresses.join(", ") + "." : "",
+    synopsis: [
+      actresses.length ? "Avec " + actresses.join(", ") + "." : "",
+      duration ? "Durée : " + duration + "." : "",
+      genres.length ? "Catégories : " + genres.join(", ") + "." : "",
+    ]
+      .filter(Boolean)
+      .join(" "),
     posterUrl: null,
     bannerUrl: null,
     type: "MOVIE",
