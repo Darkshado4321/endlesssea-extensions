@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":15,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
+// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":16,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -93,6 +93,20 @@ const ES = (function () {
      * A n'utiliser que sur les sites connus pour etre proteges : la
      * requete est jouee deux fois dans le pire des cas.
      */
+    /**
+     * Vrai quand l'erreur est une demande de verification humaine.
+     *
+     * Une extension NE DOIT PAS avaler cette erreur-la. Les try/catch qui
+     * entourent un chargement de catalogue sont la pour survivre a un site
+     * qui change de gabarit ; s'ils attrapent aussi le defi Cloudflare, le
+     * WebView de verification ne s'ouvre jamais et l'utilisateur ne voit
+     * qu'un catalogue vide. Constate sur l'appareil avec hqporner :
+     * « catalogue indisponible : SourceException$CaptchaRequired ».
+     */
+    isChallenge(e) {
+      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+    },
+
     async getOrChallenge(url, referer, extra) {
       const res = await this.getFull(url, referer, extra);
       const body = res.body || "";
@@ -659,6 +673,9 @@ async function search(query, page, filters) {
       { Origin: baseUrl }
     );
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("recherche coflix en echec : " + e);
     return { items: [], page: 1, hasNextPage: false };
   }
@@ -667,6 +684,9 @@ async function search(query, page, filters) {
   try {
     root = JSON.parse(body);
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("reponse de recherche illisible");
     return { items: [], page: 1, hasNextPage: false };
   }
@@ -827,6 +847,9 @@ async function load(url) {
           const sBody = await ES.http.getOrChallenge(cleanUrl + "/saison/" + sNum, cleanUrl);
           return { sNum: sNum, body: sBody };
         } catch (e) {
+          // Ne jamais avaler une demande de verification : c'est elle
+          // qui declenche le WebView. L'avaler rend un ecran vide.
+          if (ES.http.isChallenge(e)) throw e;
           return { sNum: sNum, body: "" };
         }
       })
@@ -908,6 +931,9 @@ async function loadLinks(payloadJson) {
   try {
     obj = JSON.parse(ES.hex.decode(req.data || ""));
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("charge utile d'episode illisible");
     return [];
   }
@@ -929,6 +955,9 @@ async function loadLinks(payloadJson) {
     try {
       body = await ES.http.getOrChallenge(pageUrl, baseUrl + "/");
     } catch (e) {
+      // Ne jamais avaler une demande de verification : c'est elle
+      // qui declenche le WebView. L'avaler rend un ecran vide.
+      if (ES.http.isChallenge(e)) throw e;
       ES.log("page d'episode injoignable : " + pageUrl);
     }
     const found = ES.firstMatch(VIDEO_SRC_RE, body);

@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":15,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.to"}
+// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":16,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -93,6 +93,20 @@ const ES = (function () {
      * A n'utiliser que sur les sites connus pour etre proteges : la
      * requete est jouee deux fois dans le pire des cas.
      */
+    /**
+     * Vrai quand l'erreur est une demande de verification humaine.
+     *
+     * Une extension NE DOIT PAS avaler cette erreur-la. Les try/catch qui
+     * entourent un chargement de catalogue sont la pour survivre a un site
+     * qui change de gabarit ; s'ils attrapent aussi le defi Cloudflare, le
+     * WebView de verification ne s'ouvre jamais et l'utilisateur ne voit
+     * qu'un catalogue vide. Constate sur l'appareil avec hqporner :
+     * « catalogue indisponible : SourceException$CaptchaRequired ».
+     */
+    isChallenge(e) {
+      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+    },
+
     async getOrChallenge(url, referer, extra) {
       const res = await this.getFull(url, referer, extra);
       const body = res.body || "";
@@ -528,7 +542,13 @@ const ES = (function () {
 // le socle des 26 sources en place.
 // =====================================================================
 
-const DEFAULT_BASE = "https://anime-sama.to";
+// Le 14/12/2026 anime-sama.to a cesse de servir le site : TOUTES les
+// adresses, accueil comme catalogue, rendaient la meme page de 9659 octets
+// (« Anime-Sama demenage sur anime-sama.tv »). Le catalogue repondait donc
+// 200 avec zero fiche, ce qui ressemble a un gabarit casse alors que le
+// domaine avait simplement change. Le reglage « base_url » permet de
+// suivre le prochain deplacement sans republier l'extension.
+const DEFAULT_BASE = "https://anime-sama.tv";
 
 function base() {
   const custom = String(setting("base_url", DEFAULT_BASE) || "").trim().replace(/\/+$/, "");

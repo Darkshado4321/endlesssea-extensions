@@ -93,6 +93,20 @@ const ES = (function () {
      * A n'utiliser que sur les sites connus pour etre proteges : la
      * requete est jouee deux fois dans le pire des cas.
      */
+    /**
+     * Vrai quand l'erreur est une demande de verification humaine.
+     *
+     * Une extension NE DOIT PAS avaler cette erreur-la. Les try/catch qui
+     * entourent un chargement de catalogue sont la pour survivre a un site
+     * qui change de gabarit ; s'ils attrapent aussi le defi Cloudflare, le
+     * WebView de verification ne s'ouvre jamais et l'utilisateur ne voit
+     * qu'un catalogue vide. Constate sur l'appareil avec hqporner :
+     * « catalogue indisponible : SourceException$CaptchaRequired ».
+     */
+    isChallenge(e) {
+      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+    },
+
     async getOrChallenge(url, referer, extra) {
       const res = await this.getFull(url, referer, extra);
       const body = res.body || "";

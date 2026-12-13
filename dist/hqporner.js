@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":11,"versionName":"2.0.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos HD pour adultes depuis HQPorner (18+)","en":"HD adult videos from HQPorner (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
+// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":12,"versionName":"2.0.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos HD pour adultes depuis HQPorner (18+)","en":"HD adult videos from HQPorner (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -93,6 +93,20 @@ const ES = (function () {
      * A n'utiliser que sur les sites connus pour etre proteges : la
      * requete est jouee deux fois dans le pire des cas.
      */
+    /**
+     * Vrai quand l'erreur est une demande de verification humaine.
+     *
+     * Une extension NE DOIT PAS avaler cette erreur-la. Les try/catch qui
+     * entourent un chargement de catalogue sont la pour survivre a un site
+     * qui change de gabarit ; s'ils attrapent aussi le defi Cloudflare, le
+     * WebView de verification ne s'ouvre jamais et l'utilisateur ne voit
+     * qu'un catalogue vide. Constate sur l'appareil avec hqporner :
+     * « catalogue indisponible : SourceException$CaptchaRequired ».
+     */
+    isChallenge(e) {
+      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+    },
+
     async getOrChallenge(url, referer, extra) {
       const res = await this.getFull(url, referer, extra);
       const body = res.body || "";
@@ -685,6 +699,9 @@ async function getMainPage(page, category) {
     // catalogue vide sans le moindre message.
     body = await ES.http.getOrChallenge(BASE + pathFor(category, page), BASE + "/");
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("catalogue indisponible : " + e);
     return { items: [], page: page, hasNextPage: false };
   }
@@ -702,6 +719,9 @@ async function search(query, page, filters) {
   try {
     body = await ES.http.getOrChallenge(url, BASE + "/");
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("recherche en échec : " + e);
     return { items: [], page: page, hasNextPage: false };
   }
@@ -725,6 +745,9 @@ async function load(url) {
   try {
     body = await ES.http.getOrChallenge(pageUrl, BASE + "/");
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("fiche indisponible : " + e);
     return null;
   }
@@ -808,6 +831,9 @@ async function loadLinks(payloadJson) {
   try {
     info = JSON.parse(ES.hex.decode(req.data || "")) || {};
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("charge utile illisible : " + e);
     return [];
   }
@@ -819,6 +845,9 @@ async function loadLinks(payloadJson) {
   try {
     body = await ES.http.getOrChallenge(player, BASE + "/");
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("page du lecteur illisible : " + e);
     return [];
   }
@@ -863,6 +892,9 @@ async function loadLinks(payloadJson) {
   try {
     return await ES.resolveAll([player], BASE + "/");
   } catch (e) {
+    // Ne jamais avaler une demande de verification : c'est elle
+    // qui declenche le WebView. L'avaler rend un ecran vide.
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("repli en échec : " + e);
     return [];
   }
