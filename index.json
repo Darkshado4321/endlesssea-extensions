@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 219,
+  "version": 220,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -38,14 +38,14 @@
     {
       "id": "dev.endlesssea.ext.animesama",
       "name": "Anime-Sama",
-      "version": 16,
+      "version": 17,
       "versionName": "2.0.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anime-sama.js",
-      "sha256": "a8f1e57120f189cb8ec85d3d80cba226c9a61f6081faea65bd4a061920ef2c71",
-      "size": 56450,
+      "sha256": "2bc296168f414214f6770ee5612f92f1e8ff55f10f5013b341d49e2093b753c9",
+      "size": 57001,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png",
       "languages": [
         "fr"

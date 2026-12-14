@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":16,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
+// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":17,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -771,7 +771,7 @@ function parseCatalogueCard(card, B) {
         .filter(Boolean);
       langsText = flags.length > 0 ? flags.join(",") : value;
     } else if (label.includes("genre") && genres.length === 0) {
-      genres = value.split(/[,-]/).map((s) => s.trim()).filter(Boolean);
+      genres = value.split(",").map((s) => s.trim()).filter(Boolean);
     }
   }
 
@@ -1180,10 +1180,24 @@ async function load(url) {
       .select("h2:contains(Genres) + a, a.text-gray-300")
       .map((e) => (e.text || "").trim())
       .join(",")
-      .split(/[,-]/)
+      // Decouper sur le tiret coupait "Science-fiction" en deux faux genres.
+      // Seule la virgule separe ici.
+      .split(",")
       .map((s) => s.trim())
       .filter(Boolean);
   }
+  // Le menu du site repete les genres (liens de navigation + pastilles) et la
+  // casse varie d'une page a l'autre : on dedoublonne sans tenir compte de la
+  // casse, puis on plafonne, une fiche n'ayant pas 16 genres utiles.
+  const seenGenre = new Set();
+  genres = genres
+    .filter((g) => {
+      const k = g.toLowerCase();
+      if (seenGenre.has(k)) return false;
+      seenGenre.add(k);
+      return true;
+    })
+    .slice(0, 6);
 
   let status = "UNKNOWN";
   let year = null;
