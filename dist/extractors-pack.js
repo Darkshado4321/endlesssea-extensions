@@ -1,5 +1,530 @@
-// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":3,"versionName":"1.1.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"30 extracteurs d'hebergeurs, mis a jour sans republier l'application.","en":"30 host extractors, updated without republishing the app."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
-// @extractors [{"name":"Uqload","mainUrl":"https://uqload.net","hosts":["uqload.net","uqload.cx","uqload.ws","uqload.io","uqload.to","uqload.co","uqload.com"],"priority":10,"requiresReferer":true},{"name":"DoodStream","mainUrl":"https://dood.yt","hosts":["dood.yt","dood.to","dood.so","dood.la","dood.ws","dood.re","dood.sh","dood.watch","dood.wf","do7go.com","ds2play.com","ds2video.com","d000d.com","d0000d.com","doodstream.com","myvidplay.com"],"priority":10,"requiresReferer":true},{"name":"Voe","mainUrl":"https://voe.sx","hosts":["voe.sx","voe.to","voe.bar","voe-unblock.net","audinifer.com","alejandro.com","lauradaydo.com","dianaavoidthey.com"],"priority":10,"requiresReferer":true},{"name":"Filemoon","mainUrl":"https://filemoon.sx","hosts":["filemoon.sx","filemoon.to","filemoon.in","filemoon.nl","moonplayer.io","kerapoxy.cc","f16px.com","bysebuho.com"],"priority":10,"requiresReferer":true},{"name":"Streamtape","mainUrl":"https://streamtape.com","hosts":["streamtape.com","streamtape.to","streamtape.net","streamtape.xyz","stapadblockuser.xyz","streamta.pe"],"priority":10,"requiresReferer":true},{"name":"Sibnet","mainUrl":"https://video.sibnet.ru","hosts":["video.sibnet.ru","sibnet.ru"],"priority":10,"requiresReferer":true},{"name":"SendVid","mainUrl":"https://sendvid.com","hosts":["sendvid.com"],"priority":10,"requiresReferer":false},{"name":"Vidmoly","mainUrl":"https://vidmoly.to","hosts":["vidmoly.to","vidmoly.me","vidmoly.net"],"priority":10,"requiresReferer":true},{"name":"Vidoza","mainUrl":"https://vidoza.net","hosts":["vidoza.net","vidoza.co","videzz.net"],"priority":10,"requiresReferer":true},{"name":"OkRu","mainUrl":"https://ok.ru","hosts":["ok.ru","odnoklassniki.ru"],"priority":10,"requiresReferer":true},{"name":"MultiUp","mainUrl":"https://multiup.io","hosts":["multiup.io","multiup.us","1.multiup.us","multiup.org"],"priority":10,"requiresReferer":true},{"name":"Mixdrop","mainUrl":"https://mixdrop.ag","hosts":["mixdrop.ag","mixdrop.co","mixdrop.to","mixdrop.sx","mixdrop.ch","mixdrop.ps","mdy48tn97.com","mdfx9dc8n.net"],"priority":10,"requiresReferer":true},{"name":"Mp4Upload","mainUrl":"https://www.mp4upload.com","hosts":["mp4upload.com"],"priority":10,"requiresReferer":true},{"name":"StreamWish","mainUrl":"https://streamwish.to","hosts":["streamwish.to","streamwish.com","wishfast.top","awish.pro","dwish.pro","mwish.pro","strwish.com","embedwish.com","vidhide.com","vidhidepro.com"],"priority":10,"requiresReferer":true},{"name":"Filelions","mainUrl":"https://filelions.to","hosts":["filelions.to","filelions.online","filelions.live","filelions.site","alions.pro","dlions.pro"],"priority":10,"requiresReferer":true},{"name":"LuluStream","mainUrl":"https://lulustream.com","hosts":["lulustream.com","luluvdo.com","luluvid.com"],"priority":10,"requiresReferer":true},{"name":"Upstream","mainUrl":"https://upstream.to","hosts":["upstream.to"],"priority":10,"requiresReferer":true},{"name":"YourUpload","mainUrl":"https://www.yourupload.com","hosts":["yourupload.com"],"priority":10,"requiresReferer":true},{"name":"Pixeldrain","mainUrl":"https://pixeldrain.com","hosts":["pixeldrain.com"],"priority":10,"requiresReferer":false},{"name":"SuperVideo","mainUrl":"https://supervideo.cc","hosts":["supervideo.cc","supervideo.tv","supervideo.xyz"],"priority":10,"requiresReferer":true},{"name":"VK Video","mainUrl":"https://vk.com","hosts":["vk.com","vkvideo.ru","vk.ru","m.vk.com"],"priority":10,"requiresReferer":true},{"name":"Vidzy","mainUrl":"https://vidzy.org","hosts":["vidzy.org","vidzy.to"],"priority":10,"requiresReferer":true},{"name":"Vidara","mainUrl":"https://vidara.to","hosts":["vidara.to","vidara.so"],"priority":10,"requiresReferer":true},{"name":"Smoothpre","mainUrl":"https://smoothpre.com","hosts":["smoothpre.com","movearnpre.com","premilkyway.com","earnvids.com","minochinos.com"],"priority":10,"requiresReferer":true},{"name":"FSvid","mainUrl":"https://fsvid.lol","hosts":["fsvid.lol","fsvid.to","fsvid.cc"],"priority":10,"requiresReferer":true},{"name":"Lecteur","mainUrl":"https://lecteurvideo.com","hosts":["lecteurvideo.com","lecteur.video","my.lecteurvideo.com"],"priority":10,"requiresReferer":true},{"name":"Dailymotion","mainUrl":"https://www.dailymotion.com","hosts":["dailymotion.com","dai.ly","geo.dailymotion.com"],"priority":10,"requiresReferer":false},{"name":"MyVi","mainUrl":"https://myvi.ru","hosts":["myvi.ru","myvi.top","myvi.tv","myvi.xyz"],"priority":10,"requiresReferer":true},{"name":"MailRu","mainUrl":"https://my.mail.ru","hosts":["my.mail.ru","mail.ru"],"priority":10,"requiresReferer":true},{"name":"RuTube","mainUrl":"https://rutube.ru","hosts":["rutube.ru"],"priority":10,"requiresReferer":false}]
+// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":4,"versionName":"1.2.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"32 extracteurs d'hebergeurs video, mis a jour sans reinstaller l'application.","en":"30 host extractors, updated without republishing the app."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
+// ---- genere par build.sh, ne pas editer a la main ----
+// =====================================================================
+// es-runtime.js — bibliotheque partagee des sources Endless Sea en script
+//
+// Remplace, cote JavaScript, les utilitaires de `shared/SharedExtractors.kt`
+// dont les sources compilees dependaient :
+//
+//   MiniJson   -> JSON natif (gratuit en JS)
+//   HexCodec   -> ES.hex.encode / ES.hex.decode
+//   HttpHelper -> ES.http.get / postForm / postJson
+//   SiteMirrors-> ES.mirrors.resolve
+//   PlayerResolver.resolveUrl -> ES.resolveEmbed  (pont natif `extractors`)
+//
+// Ce fichier est concatene en tete de chaque source par `build.sh`.
+// Il ne doit JAMAIS faire d'appel reseau au chargement.
+// =====================================================================
+
+const ES = (function () {
+  // ATTENTION — cette chaine doit rester IDENTIQUE a
+  // HttpClients.USER_AGENT (core/net/HttpClients.kt:20).
+  //
+  // Deux raisons, verifiees dans le code de l'application :
+  //
+  // 1. Elle est de toute facon imposee. L'intercepteur de
+  //    HttpClients.baseBuilder() (l.89-95) fait `.header("User-Agent", ua)`,
+  //    ce qui REMPLACE l'en-tete pose par l'extension. Annoncer ici un
+  //    Chrome Windows etait donc un mensonge : le reseau voyait un Chrome
+  //    Android. Les extensions qui adaptent leur analyse a l'agent — vostfree
+  //    sert deux gabarits differents — etaient trompees par ES.UA.
+  //
+  // 2. Cloudflare lie son cookie `cf_clearance` a l'agent. L'ecran de
+  //    resolution (CaptchaActivity.kt:120) ouvre son WebView avec
+  //    HttpClients.USER_AGENT. Si les requetes suivantes annoncaient un autre
+  //    agent, le cookie obtenu serait refuse et la resolution tournerait en
+  //    boucle jusqu'a abandon.
+  const CHROME_UA =
+    "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 " +
+    "(KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 EndlessSea/0.33";
+
+  // ---------------------------------------------------------------
+  // En-tetes : HttpHelper posait systematiquement l'UA Chrome et le
+  // Referer. On reproduit ce comportement, sinon beaucoup de sites
+  // renvoient 403.
+  // ---------------------------------------------------------------
+  function headers(referer, extra) {
+    const h = { "User-Agent": CHROME_UA };
+    if (referer) h["Referer"] = referer;
+    if (extra) for (const k in extra) h[k] = extra[k];
+    return h;
+  }
+
+  const httpApi = {
+    ua: CHROME_UA,
+
+    /**
+     * Toujours via `getFull` : le pont `http.get` LEVE une exception sur un
+     * 403 ou un 503 Cloudflare. Une extension compilee utilisait
+     * HttpHelper.get, qui rend la reponse quel que soit le code et laisse
+     * l'extension decider. Passer par `http.get` ici faisait donc echouer
+     * tout un catalogue sur un simple ecran d'attente Cloudflare, sans
+     * message. On rend le corps dans tous les cas.
+     */
+    async get(url, referer, extra) {
+      const res = await this.getFull(url, referer, extra);
+      const body = res.body || "";
+      // Trace SYSTEMATIQUE : un 403 Cloudflare rend desormais un corps au lieu
+      // de lever, donc un catalogue vide ressemble a un succes. Sans le code
+      // et la taille recue, impossible de distinguer un blocage reseau d'un
+      // selecteur mort. console.log est route vers Diagnostics depuis 2.0.4.
+      log("GET " + (res.code || 0) + " " + body.length + "o " + url);
+      return body;
+    },
+
+    /**
+     * Comme `get`, mais ARME le WebView anti-Cloudflare quand le site
+     * sert un defi.
+     *
+     * Pourquoi cette voie separee existe : `get` passe par `getFull`,
+     * qui rend le corps quel que soit le code. C'est volontaire (voir
+     * le commentaire ci-dessus), mais cela a un effet de bord : le pont
+     * natif ne leve plus `CaptchaRequired`, donc `withCaptchaRetry` ne
+     * se declenche jamais et l'ecran de resolution ne s'ouvre pas. Un
+     * site derriere « Just a moment… » rend alors un catalogue vide en
+     * silence.
+     *
+     * Ici on rend d'abord la main a `getFull` pour inspecter la reponse.
+     * Si elle ressemble a un defi Cloudflare, on REJOUE la requete par
+     * le pont brut `http.get`, qui lui leve bien l'exception attendue —
+     * l'application ouvre alors le WebView, l'utilisateur passe le defi,
+     * et le cookie obtenu sert aux appels suivants.
+     *
+     * A n'utiliser que sur les sites connus pour etre proteges : la
+     * requete est jouee deux fois dans le pire des cas.
+     */
+    /**
+     * Vrai quand l'erreur est une demande de verification humaine.
+     *
+     * Une extension NE DOIT PAS avaler cette erreur-la. Les try/catch qui
+     * entourent un chargement de catalogue sont la pour survivre a un site
+     * qui change de gabarit ; s'ils attrapent aussi le defi Cloudflare, le
+     * WebView de verification ne s'ouvre jamais et l'utilisateur ne voit
+     * qu'un catalogue vide. Constate sur l'appareil avec hqporner :
+     * « catalogue indisponible : SourceException$CaptchaRequired ».
+     */
+    isChallenge(e) {
+      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+    },
+
+    async getOrChallenge(url, referer, extra) {
+      const res = await this.getFull(url, referer, extra);
+      const body = res.body || "";
+      const code = res.code || 0;
+      log("GET " + code + " " + body.length + "o " + url);
+
+      // On escalade sur TOUT 403/503, pas seulement sur un defi reconnu.
+      //
+      // Raison, constatee sur coflix : le blocage renvoie une page
+      // « 403 Access denied » de 1680 octets SANS aucun des marqueurs
+      // Cloudflare (ni « just a moment », ni __cf_chl, ni l'en-tete
+      // cf-mitigated) — c'est un refus par adresse IP ou par agent, pas
+      // un defi JavaScript. L'ancienne condition ne le reconnaissait pas,
+      // rendait ce corps de refus comme s'il s'agissait de la page, et
+      // l'utilisateur voyait un catalogue vide sans le moindre message.
+      //
+      // Passer par le pont brut est le bon reflexe dans les deux cas : il
+      // leve CaptchaRequired sur 403, ce qui ouvre le WebView. Celui-ci
+      // resout le defi quand c'en est un, et dans le cas d'un refus pur
+      // il etablit une vraie session de navigateur (cookies + agent reels)
+      // qui passe souvent la ou la requete nue echoue. S'il echoue aussi,
+      // l'utilisateur recoit une erreur explicite au lieu du silence.
+      //
+      // C'est d'ailleurs la politique du pont natif lui-meme
+      // (JsProviderEngine.kt:401-420), qui leve sur TOUT 403.
+      const isChallenge =
+        /just a moment|cf-browser-verification|__cf_chl|challenge-platform|cf-mitigated/i.test(
+          body
+        );
+      if (code !== 403 && code !== 503) return body;
+
+      log(
+        (isChallenge ? "défi Cloudflare" : "refus HTTP " + code) +
+          " sur " + url + " — passage par le WebView"
+      );
+      // Le pont brut leve CaptchaRequired sur 403/503+cloudflare.
+      return await http.get(url, JSON.stringify(headers(referer, extra)));
+    },
+
+    /** Reponse complete { code, finalUrl, headers, body }. */
+    async getFull(url, referer, extra) {
+      const raw = await http.getFull(url, JSON.stringify(headers(referer, extra)));
+      try {
+        return JSON.parse(raw);
+      } catch (e) {
+        return { code: 0, finalUrl: url, headers: {}, body: "" };
+      }
+    },
+
+    /** Equivalent de HttpHelper.postForm (application/x-www-form-urlencoded). */
+    async postForm(url, form, referer, extra) {
+      const parts = [];
+      for (const k in form) {
+        parts.push(encodeUrl(k) + "=" + encodeUrl(String(form[k] ?? "")));
+      }
+      const h = headers(referer, extra);
+      h["Content-Type"] = "application/x-www-form-urlencoded; charset=UTF-8";
+      return await http.post(url, parts.join("&"), JSON.stringify(h));
+    },
+
+    /** Equivalent de HttpHelper.postJson. */
+    async postJson(url, bodyObj, referer, extra) {
+      const h = headers(referer, extra);
+      h["Content-Type"] = "application/json; charset=UTF-8";
+      h["Accept"] = "application/json, text/plain, */*";
+      const body = typeof bodyObj === "string" ? bodyObj : JSON.stringify(bodyObj);
+      return await http.post(url, body, JSON.stringify(h));
+    },
+
+    originOf(url) {
+      const m = /^(https?:\/\/[^/]+)/i.exec(String(url || ""));
+      return m ? m[1] : "";
+    },
+
+    hostOf(url) {
+      const m = /^https?:\/\/([^/]+)/i.exec(String(url || ""));
+      return m ? m[1] : "";
+    },
+  };
+
+  // ---------------------------------------------------------------
+  // HexCodec — les sources encodaient leur charge utile d'episode en
+  // hexadecimal pour la faire transiter dans Episode.data.
+  // ---------------------------------------------------------------
+  const hex = {
+    encode(str) {
+      let out = "";
+      const s = String(str ?? "");
+      for (let i = 0; i < s.length; i++) {
+        const code = s.charCodeAt(i);
+        if (code < 0x80) {
+          out += code.toString(16).padStart(2, "0");
+        } else {
+          // Les caracteres non-ASCII passent par un echappement \uXXXX
+          // avant encodage, pour rester sur un alphabet hexa pur.
+          const esc = "\\u" + code.toString(16).padStart(4, "0");
+          for (let j = 0; j < esc.length; j++) {
+            out += esc.charCodeAt(j).toString(16).padStart(2, "0");
+          }
+        }
+      }
+      return out;
+    },
+
+    decode(hexStr) {
+      const s = String(hexStr ?? "");
+      let out = "";
+      for (let i = 0; i + 1 < s.length; i += 2) {
+        out += String.fromCharCode(parseInt(s.substring(i, i + 2), 16));
+      }
+      return out.replace(/\\u([0-9a-fA-F]{4})/g, (_, g) =>
+        String.fromCharCode(parseInt(g, 16))
+      );
+    },
+  };
+
+  // ---------------------------------------------------------------
+  // Analyse HTML.
+  //
+  // ATTENTION PERFORMANCE : le pont natif `html.select(rawHtml, css)`
+  // re-analyse la page ENTIERE a chaque appel. Sur une fiche de 500 Ko
+  // lue 30 fois, cela represente 30 analyses completes.
+  //
+  // Parade appliquee ici : on fait UN seul `select` large, et toute
+  // la lecture suivante se fait sur les objets deja extraits
+  // (text / attrs / href / src), ou sur le fragment `html` de
+  // l'element, qui est minuscule.
+  // ---------------------------------------------------------------
+  function wrap(raw, baseUrl) {
+    if (!raw) return null;
+    const el = raw;
+    el.attr = (name) => (el.attrs && el.attrs[name] != null ? String(el.attrs[name]) : "");
+    // Sous-selection : on ne re-analyse que le fragment de cet element.
+    el.select = (css) => ES.doc(el.html || "", baseUrl).select(css);
+    el.first = (css) => ES.doc(el.html || "", baseUrl).first(css);
+    return el;
+  }
+
+  function doc(rawHtml, baseUrl) {
+    const src = String(rawHtml ?? "");
+    const base = baseUrl || "";
+    return {
+      raw: src,
+      select(css) {
+        let arr;
+        try {
+          arr = JSON.parse(html.select(src, css, base));
+        } catch (e) {
+          arr = [];
+        }
+        return arr.map((e) => wrap(e, base));
+      },
+      first(css) {
+        let obj;
+        try {
+          obj = JSON.parse(html.selectFirst(src, css, base));
+        } catch (e) {
+          obj = null;
+        }
+        return obj ? wrap(obj, base) : null;
+      },
+      text(css) {
+        return html.text(src, css || "");
+      },
+      attr(css, name) {
+        return html.attr(src, css, name, base);
+      },
+    };
+  }
+
+  // ---------------------------------------------------------------
+  // SiteMirrors — teste les domaines de secours dans l'ordre et
+  // memorise celui qui repond. Les sources francaises changent de
+  // domaine regulierement ; sans ce mecanisme elles meurent.
+  // ---------------------------------------------------------------
+  const MIN_BODY = 1500;
+  const mirrorCache = {};
+
+  const mirrors = {
+    async resolve(key, candidates, marker, path) {
+      if (mirrorCache[key]) return mirrorCache[key];
+      const p = path || "/";
+      for (const candidate of candidates) {
+        const base = String(candidate).replace(/\/+$/, "");
+        try {
+          const res = await httpApi.getFull(base + p, base + "/");
+          const ok =
+            res.code >= 200 &&
+            res.code <= 299 &&
+            (res.body || "").length >= MIN_BODY &&
+            (!marker || res.body.toLowerCase().indexOf(String(marker).toLowerCase()) >= 0);
+          if (ok) {
+            mirrorCache[key] = base;
+            return base;
+          }
+        } catch (e) {
+          // domaine mort : on essaie le suivant
+        }
+      }
+      // Rien n'a repondu : on renvoie le premier sans le memoriser,
+      // pour retenter au prochain appel.
+      return String(candidates[0]).replace(/\/+$/, "");
+    },
+
+    forget(key) {
+      delete mirrorCache[key];
+    },
+  };
+
+  // ---------------------------------------------------------------
+  // Pont vers les extracteurs d'hebergeurs natifs (uqload, voe,
+  // filemoon, sibnet...). Remplace PlayerResolver.resolveUrl.
+  //
+  // PREREQUIS : au moins une extension compilee fournissant des
+  // extracteurs doit etre installee, sinon ceci renvoie une liste vide.
+  // ---------------------------------------------------------------
+  async function resolveEmbed(url, referer) {
+    if (!url) return [];
+    try {
+      return JSON.parse(await extractors.resolve(String(url), referer || null)) || [];
+    } catch (e) {
+      ES.log("resolveEmbed a echoue pour " + url + " : " + e);
+      return [];
+    }
+  }
+
+  async function resolveAll(urls, referer) {
+    // Une chaine seule est acceptee autant qu'un tableau. Sans cela
+    // `resolveAll("https://…")` levait « .filter is not a function », erreur
+    // avalee par le `try/catch` des extensions : aucun serveur, aucun message.
+    const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+    const uniq = [...new Set(list.filter(Boolean))];
+    const lists = await Promise.all(uniq.map((u) => resolveEmbed(u, referer)));
+    const out = [];
+    const seen = new Set();
+    for (const list of lists) {
+      for (const link of list) {
+        if (link && link.url && !seen.has(link.url)) {
+          seen.add(link.url);
+          out.push(link);
+        }
+      }
+    }
+    return out;
+  }
+
+  // ---------------------------------------------------------------
+  // TmdbEnricher — complete une fiche maigre (affiche, synopsis, note,
+  // distribution, bande-annonce) a partir de TMDB.
+  // ---------------------------------------------------------------
+  const TMDB_KEY = "f3d757824f08ea2cff45eb8f47ca3a1e";
+  const TMDB_BASE = "https://api.themoviedb.org/3";
+  const IMG = "https://image.tmdb.org/t/p/";
+
+  const tmdb = {
+    async enrich(title, isSeries, year) {
+      const kind = isSeries ? "tv" : "movie";
+      const q = encodeUrl(String(title || "").trim());
+      if (!q) return null;
+
+      try {
+        const yearParam = year
+          ? (isSeries ? "&first_air_date_year=" : "&year=") + year
+          : "";
+        let body = await httpApi.get(
+          TMDB_BASE + "/search/" + kind + "?api_key=" + TMDB_KEY + "&language=fr-FR&query=" + q + yearParam
+        );
+        let root = JSON.parse(body);
+        // Le filtre par annee est parfois trop strict : on retente sans.
+        if (!root.results || root.results.length === 0) {
+          if (!yearParam) return null;
+          body = await httpApi.get(
+            TMDB_BASE + "/search/" + kind + "?api_key=" + TMDB_KEY + "&language=fr-FR&query=" + q
+          );
+          root = JSON.parse(body);
+        }
+        const hit = (root.results || [])[0];
+        if (!hit) return null;
+
+        const detail = JSON.parse(
+          await httpApi.get(
+            TMDB_BASE + "/" + kind + "/" + hit.id + "?api_key=" + TMDB_KEY +
+              "&language=fr-FR&append_to_response=credits,videos,external_ids"
+          )
+        );
+
+        const trailer = ((detail.videos || {}).results || []).find(
+          (v) => v.site === "YouTube" && /trailer|teaser/i.test(v.type || "")
+        );
+        const date = detail.release_date || detail.first_air_date || "";
+
+        return {
+          tmdbId: detail.id,
+          imdbId: (detail.external_ids || {}).imdb_id || null,
+          title: detail.title || detail.name || null,
+          plot: detail.overview || null,
+          posterUrl: detail.poster_path ? IMG + "w500" + detail.poster_path : null,
+          bannerUrl: detail.backdrop_path ? IMG + "w1280" + detail.backdrop_path : null,
+          year: ES.intOf(String(date).substring(0, 4), null),
+          genres: (detail.genres || []).map((g) => g.name).filter(Boolean),
+          score: typeof detail.vote_average === "number" ? detail.vote_average : null,
+          popularity: typeof detail.vote_count === "number" ? detail.vote_count : null,
+          trailerUrl: trailer ? "https://www.youtube.com/watch?v=" + trailer.key : null,
+          actors: ((detail.credits || {}).cast || []).slice(0, 25).map((c) => ({
+            name: c.name,
+            role: c.character || "Acteur",
+            imageUrl: c.profile_path ? IMG + "w185" + c.profile_path : null,
+          })),
+        };
+      } catch (e) {
+        ES.log("enrichissement TMDB en echec pour « " + title + " » : " + e);
+        return null;
+      }
+    },
+  };
+
+  // ---------------------------------------------------------------
+  // Petits utilitaires repris des sources compilees.
+  // ---------------------------------------------------------------
+  function absUrl(base, raw) {
+    const s = String(raw ?? "").trim();
+    if (!s) return "";
+    if (/^https?:\/\//i.test(s)) return s;
+    if (s.startsWith("//")) return "https:" + s;
+    if (s.startsWith("/")) return String(base).replace(/\/+$/, "") + s;
+    return String(base).replace(/\/+$/, "") + "/" + s;
+  }
+
+  function intOf(v, fallback) {
+    const n = parseInt(String(v ?? "").replace(/[^\d-]/g, ""), 10);
+    return Number.isFinite(n) ? n : fallback;
+  }
+
+  function firstMatch(re, text, group) {
+    const m = re.exec(String(text ?? ""));
+    return m ? m[group == null ? 1 : group] : null;
+  }
+
+  function allMatches(re, text, group) {
+    const g = group == null ? 1 : group;
+    const out = [];
+    let m;
+    const rx = new RegExp(re.source, re.flags.includes("g") ? re.flags : re.flags + "g");
+    while ((m = rx.exec(String(text ?? ""))) !== null) out.push(m[g]);
+    return out;
+  }
+
+  const QUALITIES = ["Q360", "Q480", "Q720", "Q1080", "Q1440", "Q4K", "UNKNOWN"];
+
+  // Hauteurs de l'enum Kotlin `Quality` (Dtos.kt:13). On ne peut PAS y
+  // ajouter Q240 ou Q144 : le nom serait inconnu cote natif.
+  const QUALITY_PIXELS = {
+    Q360: 360, Q480: 480, Q720: 720, Q1440: 1440, Q1080: 1080, Q4K: 2160,
+  };
+
+  /**
+   * Reproduit `Quality.fromLabel` : on retient la valeur la PLUS PROCHE
+   * en nombre de lignes, au lieu de n'accepter que des correspondances
+   * exactes.
+   *
+   * L'ancienne version rendait UNKNOWN des que le libelle sortait de la
+   * liste — un flux 240p ou 144p devenait donc « ? ». Trier les serveurs
+   * sur ce libelle placait alors le 240p devant le 1080p.
+   */
+  function quality(label) {
+    const s = String(label ?? "");
+    if (/2160|4k/i.test(s)) return "Q4K";
+
+    // On vise une hauteur de video : 3 ou 4 chiffres suivis d'un « p »,
+    // sinon le premier nombre plausible. Sans cette precaution, un
+    // horodatage ou un identifiant dans l'adresse serait pris pour une
+    // definition.
+    const m = s.match(/(\d{3,4})\s*p\b/i) || s.match(/\b(\d{3,4})\b/);
+    if (!m) return "UNKNOWN";
+
+    const px = parseInt(m[1], 10);
+    if (!Number.isFinite(px) || px < 100 || px > 4320) return "UNKNOWN";
+
+    let best = "UNKNOWN";
+    let gap = Infinity;
+    for (const k in QUALITY_PIXELS) {
+      const d = Math.abs(QUALITY_PIXELS[k] - px);
+      if (d < gap) {
+        gap = d;
+        best = k;
+      }
+    }
+    return best;
+  }
+
+  function log(msg) {
+    try {
+      console.log("[es] " + msg);
+    } catch (e) {
+      /* console absente */
+    }
+  }
+
+  return {
+    UA: CHROME_UA,
+    http: httpApi,
+    hex,
+    doc,
+    mirrors,
+    tmdb,
+    resolveEmbed,
+    resolveAll,
+    absUrl,
+    intOf,
+    firstMatch,
+    allMatches,
+    quality,
+    QUALITIES,
+    log,
+  };
+})();
+
+// @extractors [{"name":"Uqload","mainUrl":"https://uqload.vc","hosts":["uqload.vc","uqload.net","uqload.cx","uqload.ws","uqload.io","uqload.co","uqload.com"],"priority":10,"requiresReferer":true},{"name":"DoodStream","mainUrl":"https://dood.yt","hosts":["dood.yt","dood.to","dood.so","dood.la","dood.ws","dood.re","dood.sh","dood.watch","dood.wf","do7go.com","ds2play.com","ds2video.com","d000d.com","d0000d.com","doodstream.com","myvidplay.com"],"priority":10,"requiresReferer":true},{"name":"Voe","mainUrl":"https://voe.sx","hosts":["voe.sx","voe-unblock.net","audinifer.com","alejandro.com","lauradaydo.com","dianaavoidthey.com","jeremyparticipantanything.com","juliaeachsomeone.com","allisonargueworker.com"],"priority":10,"requiresReferer":true},{"name":"Filemoon","mainUrl":"https://filemoon.sx","hosts":["filemoon.sx","filemoon.to","filemoon.nl","f16px.com","bysebuho.com"],"priority":10,"requiresReferer":true},{"name":"Streamtape","mainUrl":"https://streamtape.com","hosts":["streamtape.com","streamtape.to","streamtape.net","streamtape.xyz","stapadblockuser.xyz","streamta.pe"],"priority":10,"requiresReferer":true},{"name":"Sibnet","mainUrl":"https://video.sibnet.ru","hosts":["video.sibnet.ru","sibnet.ru"],"priority":10,"requiresReferer":true},{"name":"SendVid","mainUrl":"https://sendvid.com","hosts":["sendvid.com"],"priority":10,"requiresReferer":false},{"name":"Vidmoly","mainUrl":"https://vidmoly.to","hosts":["vidmoly.biz","vidmoly.to","vidmoly.me","vidmoly.net"],"priority":10,"requiresReferer":true},{"name":"Vidoza","mainUrl":"https://vidoza.net","hosts":["vidoza.net","vidoza.co","videzz.net"],"priority":10,"requiresReferer":true},{"name":"OkRu","mainUrl":"https://ok.ru","hosts":["ok.ru","odnoklassniki.ru"],"priority":10,"requiresReferer":true},{"name":"MultiUp","mainUrl":"https://multiup.io","hosts":["multiup.io","multiup.us","1.multiup.us","multiup.org"],"priority":10,"requiresReferer":true},{"name":"Mixdrop","mainUrl":"https://mixdrop.ag","hosts":["mixdrop.ag","mixdrop.co","mixdrop.to","mixdrop.sx","mixdrop.ch","mixdrop.ps","mdy48tn97.com","mdfx9dc8n.net"],"priority":10,"requiresReferer":true},{"name":"Mp4Upload","mainUrl":"https://www.mp4upload.com","hosts":["mp4upload.com"],"priority":10,"requiresReferer":true},{"name":"StreamWish","mainUrl":"https://streamwish.to","hosts":["streamwish.to","streamwish.com","awish.pro","dwish.pro","strwish.com","embedwish.com","vidhide.com","vidhidepro.com"],"priority":10,"requiresReferer":true},{"name":"Filelions","mainUrl":"https://filelions.to","hosts":["vidhidepro.com","filelions.to","filelions.online","filelions.live","filelions.site","alions.pro","dlions.pro"],"priority":10,"requiresReferer":true},{"name":"LuluStream","mainUrl":"https://lulustream.com","hosts":["lulustream.com"],"priority":10,"requiresReferer":true},{"name":"Upstream","mainUrl":"https://upstream.to","hosts":["upstream.to"],"priority":10,"requiresReferer":true},{"name":"YourUpload","mainUrl":"https://www.yourupload.com","hosts":["yourupload.com"],"priority":10,"requiresReferer":true},{"name":"Pixeldrain","mainUrl":"https://pixeldrain.com","hosts":["pixeldrain.com"],"priority":10,"requiresReferer":false},{"name":"SuperVideo","mainUrl":"https://supervideo.cc","hosts":["supervideo.cc"],"priority":10,"requiresReferer":true},{"name":"VK Video","mainUrl":"https://vk.com","hosts":["vk.com","vkvideo.ru","vk.ru","m.vk.com"],"priority":10,"requiresReferer":true},{"name":"Vidzy","mainUrl":"https://vidzy.org","hosts":["vidzy.org"],"priority":10,"requiresReferer":true},{"name":"Vidara","mainUrl":"https://vidara.to","hosts":["vidara.to","vidara.so"],"priority":10,"requiresReferer":true},{"name":"Smoothpre","mainUrl":"https://smoothpre.com","hosts":["smoothpre.com","earnvids.com","minochinos.com"],"priority":10,"requiresReferer":true},{"name":"FSvid","mainUrl":"https://fsvid.lol","hosts":["fsvid.lol"],"priority":10,"requiresReferer":true},{"name":"Lecteur","mainUrl":"https://lecteurvideo.com","hosts":["lecteurvideo.com"],"priority":10,"requiresReferer":true},{"name":"Dailymotion","mainUrl":"https://www.dailymotion.com","hosts":["dailymotion.com","dai.ly","geo.dailymotion.com"],"priority":10,"requiresReferer":false},{"name":"MyVi","mainUrl":"https://myvi.ru","hosts":["myvi.ru","myvi.top","myvi.tv"],"priority":10,"requiresReferer":true},{"name":"MailRu","mainUrl":"https://my.mail.ru","hosts":["my.mail.ru","mail.ru"],"priority":10,"requiresReferer":true},{"name":"RuTube","mainUrl":"https://rutube.ru","hosts":["rutube.ru"],"priority":10,"requiresReferer":false},{"name":"AnsEmbed","mainUrl":"https://ansembed.net","hosts":["ansembed.net"],"priority":10,"requiresReferer":true}]
 
 /*
  * Pack Extracteurs — Endless Sea
@@ -249,12 +774,24 @@ async function doodStream(url, referer) {
 async function voe(url, referer) {
   let res = await fetchPage(url, referer);
   if (!res) return [];
-  const redirect = /window\.location\.href\s*=\s*['"](https?:\/\/[^'"]+)['"]/.exec(res.body);
-  if (redirect) {
-    const hop = await fetchPage(redirect[1], res.finalUrl);
-    if (hop) res = hop;
-  }
+  // Un seul saut ne suffisait plus : VOE en enchaine parfois deux.
+  res = await followHops(res, referer, [hostOf(url)]);
   const pageUrl = res.finalUrl || url;
+
+  // Format actuel : la configuration du lecteur est brouillee dans un
+  // <script type="application/json">. Sans la lire, la peche generique
+  // ramassait la video de demonstration du lecteur (Big Buck Bunny) et
+  // l'application lancait ce dessin anime a la place de l'episode demande.
+  // Un mauvais lien est pire qu'une absence de lien : l'utilisateur croit
+  // que le site est en panne, alors que c'est nous qui nous sommes trompes.
+  const payload = voePayload(res.body);
+  if (payload) {
+    const direct = payload.source || payload.direct_access_url || payload.file;
+    if (typeof direct === "string" && direct.startsWith("http")) {
+      return single(direct, "Voe", direct.includes(".m3u8") ? "HLS" : "DIRECT_FILE", null, { Referer: pageUrl });
+    }
+  }
+
   const b64 = /['"]hls['"]\s*:\s*['"]([A-Za-z0-9+/=]{24,})['"]/.exec(res.body);
   if (b64) {
     let decoded = "";
@@ -263,7 +800,85 @@ async function voe(url, referer) {
       return single(decoded, "Voe", decoded.includes(".m3u8") ? "HLS" : "DIRECT_FILE", null, { Referer: pageUrl });
     }
   }
-  return extractMediaLinks(res.body, pageUrl, "Voe", { Referer: pageUrl });
+  // Repli : on ecarte explicitement la video de demonstration du lecteur.
+  return extractMediaLinks(res.body, pageUrl, "Voe", { Referer: pageUrl })
+    .filter((l) => l && l.url && l.url.indexOf("test-videos.co.uk") === -1);
+}
+
+/** rot13, utilise par le brouillage de VOE. */
+function rot13(text) {
+  return String(text).replace(/[a-zA-Z]/g, function (c) {
+    const base = c <= "Z" ? 65 : 97;
+    return String.fromCharCode(((c.charCodeAt(0) - base + 13) % 26) + base);
+  });
+}
+
+/**
+ * Deballe la configuration du lecteur VOE :
+ * rot13 -> retrait de motifs de bourrage -> base64 -> decalage de -3 ->
+ * inversion -> base64 -> JSON. Rend null si un maillon casse, pour que
+ * l'appelant retombe sur ses autres pistes au lieu de lever.
+ */
+function voePayload(html) {
+  try {
+    const m = /<script[^>]*type="application\/json"[^>]*>\s*(\[[\s\S]*?\])\s*<\/script>/.exec(html);
+    if (!m) return null;
+    const arr = JSON.parse(m[1]);
+    if (!arr || !arr.length) return null;
+    let t = rot13(arr[0]);
+    const padding = ["@$", "^^", "~@", "%?", "*~", "!!", "#&"];
+    for (let i = 0; i < padding.length; i++) t = t.split(padding[i]).join("");
+    t = atob(t);
+    let shifted = "";
+    for (let i = 0; i < t.length; i++) shifted += String.fromCharCode(t.charCodeAt(i) - 3);
+    t = atob(shifted.split("").reverse().join(""));
+    return JSON.parse(t);
+  } catch (e) {
+    return null;
+  }
+}
+
+/**
+ * Beaucoup d'hebergeurs ne servent plus leur lecteur sur une adresse stable :
+ * ils rendent quelques centaines d'octets de JavaScript qui renvoient vers un
+ * domaine jetable, renouvele toutes les quelques semaines. Suivre ce renvoi
+ * ici evite de republier le pack a chaque changement de domaine.
+ *
+ * Plafonds : la page doit etre courte (une vraie page de lecteur fait des
+ * dizaines de kilo-octets, une page de renvoi moins de deux mille), au plus
+ * trois sauts, et jamais deux fois le meme hote — deux domaines qui se
+ * renvoient l'un a l'autre boucleraient sinon a l'infini.
+ */
+const JS_HOP_REGEX = /window\.location\.href\s*=\s*['"](https?:\/\/[^'"]+)['"]/;
+
+async function followHops(res, referer, seen) {
+  const visited = seen || [];
+  let current = res;
+  for (let i = 0; i < 3; i++) {
+    if (!current || current.body.length >= 2000) return current;
+    const hop = JS_HOP_REGEX.exec(current.body);
+    if (!hop) return current;
+    const nextHost = hostOf(hop[1]);
+    if (!nextHost || visited.indexOf(nextHost) !== -1) return current;
+    visited.push(nextHost);
+    const got = await fetchPage(hop[1], current.finalUrl || referer);
+    if (!got) return current;
+    current = got;
+  }
+  return current;
+}
+
+/**
+ * Famille XFileSharing a lecteur jwplayer : le flux est dans un
+ * `sources: [{ file: '...' }]`, parfois derriere un bloc packer.
+ * Utilise notamment par Anime-Sama.
+ */
+async function ansEmbed(url, referer) {
+  let res = await fetchPage(url, referer || url);
+  if (!res) return [];
+  res = await followHops(res, referer, [hostOf(url)]);
+  const pageUrl = res.finalUrl || url;
+  return extractMediaLinks(res.body, pageUrl, "AnsEmbed", { Referer: pageUrl });
 }
 
 async function filemoon(url, referer) {
@@ -546,6 +1161,7 @@ async function ruTube(url) {
 const HANDLERS = {
   "DoodStream": doodStream,
   "Voe": voe,
+  "AnsEmbed": ansEmbed,
   "Filemoon": filemoon,
   "Streamtape": streamtape,
   "Sibnet": sibnet,
@@ -574,7 +1190,13 @@ async function resolveExtractor(name, url, referer) {
   const handler = HANDLERS[name];
   try {
     if (handler) return await handler(url, referer);
-    return await genericPage(name, url, referer);
+    // Peche generique, mais en suivant d'abord un eventuel renvoi : sans cela
+    // on analysait la page de renvoi elle-meme, qui ne contient aucun flux.
+    let res = await fetchPage(url, referer || url);
+    if (!res) return [];
+    res = await followHops(res, referer, [hostOf(url)]);
+    const pageUrl = res.finalUrl || url;
+    return extractMediaLinks(res.body, pageUrl, name, { Referer: pageUrl });
   } catch (e) {
     return [];
   }
@@ -593,6 +1215,27 @@ async function load() {
 async function loadLinks() {
   return [];
 }
+
+// =====================================================================
+// EXPORT GLOBAL EXPLICITE — ne pas retirer.
+//
+// Si le moteur evalue ce fichier comme un MODULE, les declarations de
+// haut niveau restent locales au module : `typeof getMainPage` vaut
+// alors "undefined" cote hote, et JsProviderEngine retombe
+// silencieusement sur son repli vide (succes, 0 resultat, aucune
+// erreur). Verifie dans un vrai QuickJS :
+//   global -> function   |   module -> undefined
+// Ces affectations rendent le script correct dans les DEUX modes.
+// =====================================================================
+try { globalThis.categories = categories; } catch (e) {}
+try { globalThis.getMainPage = getMainPage; } catch (e) {}
+try { globalThis.search = search; } catch (e) {}
+try { globalThis.load = load; } catch (e) {}
+try { globalThis.loadLinks = loadLinks; } catch (e) {}
+try { globalThis.settings = settings; } catch (e) {}
+try { globalThis.resolveExtractor = resolveExtractor; } catch (e) {}
+try { globalThis.ES = ES; } catch (e) {}
+
 
 // =====================================================================
 // EXPORT GLOBAL EXPLICITE — ne pas retirer.
