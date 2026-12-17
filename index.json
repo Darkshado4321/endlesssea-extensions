@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 221,
+  "version": 222,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -25,14 +25,14 @@
         "SERIES"
       ],
       "description": {
-        "fr": "Animes, OAV, Dramas, Non-Censuré (NC) et Hentai (18+) en VOSTFR et VF depuis ADKami",
-        "en": "Anime, OVAs, Dramas, Uncensored and Hentai (18+) in VOSTFR and VF from ADKami"
+        "fr": "Animes, dramas et series animees en VF et VOSTFR depuis ADKami",
+        "en": "Anime, dramas and animated series in French from ADKami"
       },
       "author": {
         "name": "Darkshado4321",
         "url": "https://github.com/Darkshado4321/endlesssea-extensions"
       },
-      "nsfw": true,
+      "nsfw": false,
       "sourceUrl": "https://www.adkami.com"
     },
     {
@@ -116,8 +116,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films, séries et animes en VF/VOSTFR depuis Coflix — lecture directe en MP4 (téléchargeable)",
-        "en": "Movies, series and anime from Coflix — direct MP4 playback (downloadable)"
+        "fr": "Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4",
+        "en": "Movies, series and anime in French from Coflix, direct MP4 playback"
       },
       "author": {
         "name": "Darkshado4321",
@@ -147,8 +147,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films, séries TV et animes en VF et VOSTFR depuis CpasMieux",
-        "en": "Movies, TV series and anime in VF and VOSTFR from CpasMieux"
+        "fr": "Films, series et animes en streaming VF et VOSTFR depuis CpasMieux",
+        "en": "Movies, series and anime in French from CpasMieux"
       },
       "author": {
         "name": "Darkshado4321",
@@ -237,8 +237,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films, séries et animés en VF, VFF, VFQ et VOSTFR depuis French-Stream",
-        "en": "Movies, TV series and anime in VF, VFF, VFQ and VOSTFR from French-Stream"
+        "fr": "Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream",
+        "en": "Movies, series and anime in French from French-Stream"
       },
       "author": {
         "name": "Darkshado4321",
@@ -267,8 +267,8 @@
         "SERIES"
       ],
       "description": {
-        "fr": "Films et séries VF/VOSTFR de HDSS / French-Stream, lecteurs résolus via l'API frvideosrc (Dropload, SuperVideo, MixDrop, DoodStream) — flux HLS et MP4 téléchargeables",
-        "en": "VF/VOSTFR movies and TV series from HDSS / French-Stream, players resolved through the frvideosrc API (Dropload, SuperVideo, MixDrop, DoodStream) — HLS and downloadable MP4 streams"
+        "fr": "Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc",
+        "en": "French movies and series from HDSS, hosters resolved through frvideosrc"
       },
       "author": {
         "name": "Darkshado4321",
@@ -387,8 +387,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films et séries HD en VF, VFQ et VOSTFR via l'API Movix : liens directs + agrégation FStream, Wiflix, SwiftFlow et Cpasmal",
-        "en": "HD movies and TV series in VF, VFQ and VOSTFR through the Movix API: direct links plus FStream, Wiflix, SwiftFlow and Cpasmal aggregation"
+        "fr": "Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB",
+        "en": "HD movies and series in French through the Movix API, TMDB catalogue"
       },
       "author": {
         "name": "Darkshado4321",
@@ -537,8 +537,8 @@
         "SERIES"
       ],
       "description": {
-        "fr": "Films et séries en VF et VOSTFR depuis Wiflix / Flemmix",
-        "en": "Movies and TV series in VF and VOSTFR from Wiflix / Flemmix"
+        "fr": "Films et series en VF et VOSTFR depuis Wiflix (Flemmix)",
+        "en": "Movies and series in French from Wiflix (Flemmix)"
       },
       "author": {
         "name": "Darkshado4321",
@@ -568,8 +568,8 @@
         "ANIME"
       ],
       "description": {
-        "fr": "Films, séries TV et animes en VF, MULTI et VOSTFR 1080p depuis XalaFlix / Purstream",
-        "en": "Movies, TV series and anime in VF, MULTI and VOSTFR 1080p from XalaFlix / Purstream"
+        "fr": "Films, series et animes en VF et VOSTFR depuis Purstream, en lecture directe",
+        "en": "Movies, series and anime in French from Purstream, direct playback"
       },
       "author": {
         "name": "Darkshado4321",
@@ -732,15 +732,15 @@
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "33fd45a2028da9ebe22ca5a80840888a6605e8037a1c477c3a2e85718c4936b0",
-      "size": 55011,
+      "sha256": "bc18ec438076c6e35d34214649ce626624e23b4ec2857121f0e80a6387436401",
+      "size": 54887,
       "languages": [
         "fr"
       ],
       "types": [],
       "description": {
-        "fr": "30 extracteurs d'hebergeurs (Uqload, DoodStream, Voe, Filemoon, Streamtape, Mixdrop, StreamWish, OkRu, VK, Dailymotion...). Ce paquet n'ajoute aucun catalogue : il repare et met a jour la lecture des hebergeurs sans attendre une nouvelle version de l'application.",
-        "en": "30 host extractors. Adds no catalog: it fixes and updates host playback without waiting for a new app release."
+        "fr": "31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.",
+        "en": "30 host extractors, updated without republishing the app."
       },
       "author": {
         "name": "Darkshado4321",

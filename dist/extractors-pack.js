@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":4,"versionName":"1.2.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"32 extracteurs d'hebergeurs video, mis a jour sans reinstaller l'application.","en":"30 host extractors, updated without republishing the app."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
+// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":4,"versionName":"1.2.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.","en":"30 host extractors, updated without republishing the app."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -729,8 +729,11 @@ function extractMediaLinks(content, pageUrl, serverName, extraHeaders) {
 
 /** Cas très majoritaire : charger la page et y pêcher les liens. */
 async function genericPage(name, url, referer) {
-  const res = await fetchPage(url, referer || url);
+  let res = await fetchPage(url, referer || url);
   if (!res) return [];
+  // Suivre un eventuel renvoi AVANT d'analyser : sinon on epluche la page de
+  // renvoi elle-meme, qui ne contient aucun flux.
+  res = await followHops(res, referer, [hostOf(url)]);
   const pageUrl = res.finalUrl || url;
   return extractMediaLinks(res.body, pageUrl, name, { Referer: pageUrl });
 }
@@ -1190,13 +1193,7 @@ async function resolveExtractor(name, url, referer) {
   const handler = HANDLERS[name];
   try {
     if (handler) return await handler(url, referer);
-    // Peche generique, mais en suivant d'abord un eventuel renvoi : sans cela
-    // on analysait la page de renvoi elle-meme, qui ne contient aucun flux.
-    let res = await fetchPage(url, referer || url);
-    if (!res) return [];
-    res = await followHops(res, referer, [hostOf(url)]);
-    const pageUrl = res.finalUrl || url;
-    return extractMediaLinks(res.body, pageUrl, name, { Referer: pageUrl });
+    return await genericPage(name, url, referer);
   } catch (e) {
     return [];
   }
