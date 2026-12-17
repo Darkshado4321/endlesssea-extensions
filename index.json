@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 222,
+  "version": 223,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -94,6 +94,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://animoflix.to"
+    },
+    {
+      "id": "dev.endlesssea.ext.beeg",
+      "name": "Beeg",
+      "version": 1,
+      "versionName": "1.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/beeg.js",
+      "sha256": "cce3df7deb9b1a0f6212027d05691fd39afdb0bdabb94edcbae81eb4a88f750b",
+      "size": 35512,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis Beeg (18+)",
+        "en": "Adult videos from Beeg (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://beeg.com"
     },
     {
       "id": "dev.endlesssea.ext.coflix",
@@ -458,6 +487,119 @@
       "sourceUrl": "https://noodlemagazine.com"
     },
     {
+      "id": "dev.endlesssea.pack.extractors",
+      "name": "Pack Extracteurs",
+      "version": 4,
+      "versionName": "1.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
+      "sha256": "bc18ec438076c6e35d34214649ce626624e23b4ec2857121f0e80a6387436401",
+      "size": 54887,
+      "languages": [
+        "fr"
+      ],
+      "types": [],
+      "description": {
+        "fr": "31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.",
+        "en": "30 host extractors, updated without republishing the app."
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
+    },
+    {
+      "id": "dev.endlesssea.ext.pornhub",
+      "name": "Pornhub",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhub.js",
+      "sha256": "37d3ed543ed4f76a8a98bd4e86a73baccdce89539943750d258be4fb5bad77fd",
+      "size": 30282,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis Pornhub (18+)",
+        "en": "Adult videos from Pornhub (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.pornhub.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.pornone",
+      "name": "PornOne",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
+      "sha256": "7b21d776048bdcfaf56d09eed63e43731d24489ee0135c068daff2c55e956510",
+      "size": 30832,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis PornOne (18+)",
+        "en": "Adult videos from PornOne (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://pornone.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.trendyporn",
+      "name": "TrendyPorn",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.js",
+      "sha256": "0e54657771e598d682c6d9e650a02debfc74e232e80eaeafbba6366431d6f48a",
+      "size": 30093,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis TrendyPorn (18+)",
+        "en": "Adult videos from TrendyPorn (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.trendyporn.com"
+    },
+    {
       "id": "dev.endlesssea.ext.vostfree",
       "name": "VostFree",
       "version": 13,
@@ -635,119 +777,6 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.xvideos.com"
-    },
-    {
-      "id": "dev.endlesssea.ext.pornhub",
-      "name": "Pornhub",
-      "version": 10,
-      "versionName": "2.0.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhub.js",
-      "sha256": "37d3ed543ed4f76a8a98bd4e86a73baccdce89539943750d258be4fb5bad77fd",
-      "size": 30282,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png",
-      "languages": [
-        "en"
-      ],
-      "types": [
-        "MOVIE"
-      ],
-      "description": {
-        "fr": "Vidéos pour adultes depuis Pornhub (18+)",
-        "en": "Adult videos from Pornhub (18+)"
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": true,
-      "sourceUrl": "https://www.pornhub.com"
-    },
-    {
-      "id": "dev.endlesssea.ext.pornone",
-      "name": "PornOne",
-      "version": 10,
-      "versionName": "2.0.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
-      "sha256": "7b21d776048bdcfaf56d09eed63e43731d24489ee0135c068daff2c55e956510",
-      "size": 30832,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
-      "languages": [
-        "en"
-      ],
-      "types": [
-        "MOVIE"
-      ],
-      "description": {
-        "fr": "Vidéos pour adultes depuis PornOne (18+)",
-        "en": "Adult videos from PornOne (18+)"
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": true,
-      "sourceUrl": "https://pornone.com"
-    },
-    {
-      "id": "dev.endlesssea.ext.trendyporn",
-      "name": "TrendyPorn",
-      "version": 10,
-      "versionName": "2.0.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.js",
-      "sha256": "0e54657771e598d682c6d9e650a02debfc74e232e80eaeafbba6366431d6f48a",
-      "size": 30093,
-      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png",
-      "languages": [
-        "en"
-      ],
-      "types": [
-        "MOVIE"
-      ],
-      "description": {
-        "fr": "Vidéos pour adultes depuis TrendyPorn (18+)",
-        "en": "Adult videos from TrendyPorn (18+)"
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": true,
-      "sourceUrl": "https://www.trendyporn.com"
-    },
-    {
-      "id": "dev.endlesssea.pack.extractors",
-      "name": "Pack Extracteurs",
-      "version": 4,
-      "versionName": "1.2.0",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "bc18ec438076c6e35d34214649ce626624e23b4ec2857121f0e80a6387436401",
-      "size": 54887,
-      "languages": [
-        "fr"
-      ],
-      "types": [],
-      "description": {
-        "fr": "31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.",
-        "en": "30 host extractors, updated without republishing the app."
-      },
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
     }
   ]
 }
