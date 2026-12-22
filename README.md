@@ -1,6 +1,6 @@
-# Endless Sea — dépôt d'extensions
+# Endless Sea — dépôt d’extensions
 
-Dépôt officiel des extensions `.esx` d'Endless Sea : l'index, les modules compilés et leurs icônes.
+Dépôt officiel des extensions JavaScript d’Endless Sea : index, scripts publiés et icônes.
 
 ## Ajouter ce dépôt
 
@@ -10,54 +10,84 @@ Dans Endless Sea : **Paramètres → Dépôts → Ajouter**, puis colle cette ad
 https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json
 ```
 
-L'application lit l'index, affiche le catalogue et installe ou met à jour chaque extension à la demande.
+L’application lit l’index, affiche le catalogue et installe ou met à jour chaque extension séparément. Une correction de site ne nécessite donc pas de réinstaller l’application.
 
-## Contenu
+## État publié
 
-**26 extensions** · version d'index **196** · 12 réservées aux adultes.
+- index **v224** ;
+- **27 entrées** : 26 sources de catalogue et un pack d’extracteurs ;
+- **12 sources adultes**, masquées selon les réglages de l’application ;
+- scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
-|---|---|---|---|---|
-| ADKami 🔞 | `dev.endlesssea.ext.adkami` | 1.5.6 | fr | ANIME, SERIES |
-| Afterdark | `dev.endlesssea.ext.afterdark` | 1.5.6 | fr | MOVIE, SERIES |
-| Anime-Sama | `dev.endlesssea.ext.animesama` | 1.5.6 | fr | ANIME, MOVIE |
-| AnimoFlix | `dev.endlesssea.ext.animoflix` | 1.5.6 | fr | ANIME, MOVIE |
-| Coflix | `dev.endlesssea.ext.coflix` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| CpasMieux | `dev.endlesssea.ext.cpasmieux` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| Eporner 4K (NSFW) 🔞 | `dev.endlesssea.ext.eporner` | 1.5.6 | fr, en | MOVIE |
-| Frembed | `dev.endlesssea.ext.frembed` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| French-Stream | `dev.endlesssea.ext.frenchstream` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 1.5.6 | fr | MOVIE, SERIES |
-| HentaiVostFR (NSFW) 🔞 | `dev.endlesssea.ext.hentaivostfr` | 1.5.6 | fr | ANIME |
-| HQPorner (NSFW) 🔞 | `dev.endlesssea.ext.hqporner` | 1.5.6 | en, fr | MOVIE |
-| MissAV JAV (NSFW) 🔞 | `dev.endlesssea.ext.missav` | 1.5.6 | en, fr | MOVIE |
-| MovieBox | `dev.endlesssea.ext.moviebox` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| Movix | `dev.endlesssea.ext.movix` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| MuiFlix (Cinepulse) | `dev.endlesssea.ext.muiflix` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| Noodlemagazine (NSFW) 🔞 | `dev.endlesssea.ext.noodlemagazine` | 1.5.6 | en, fr | MOVIE |
-| Pornhub (NSFW) 🔞 | `dev.endlesssea.ext.pornhub` | 1.5.6 | en, fr | MOVIE |
-| PornOne (NSFW) 🔞 | `dev.endlesssea.ext.pornone` | 1.5.6 | en, fr | MOVIE |
-| TrendyPorn (NSFW) 🔞 | `dev.endlesssea.ext.trendyporn` | 1.5.6 | en, fr | MOVIE |
-| Vostfree | `dev.endlesssea.ext.vostfree` | 1.5.6 | fr | ANIME, MOVIE |
-| WatchHentai (NSFW) 🔞 | `dev.endlesssea.ext.watchhentai` | 1.5.6 | fr, en | ANIME |
-| Wiflix (Flemmix) | `dev.endlesssea.ext.wiflix` | 1.5.6 | fr | MOVIE, SERIES |
-| XalaFlix (Purstream) | `dev.endlesssea.ext.xalaflix` | 1.5.6 | fr | MOVIE, SERIES, ANIME |
-| xHamster (NSFW) 🔞 | `dev.endlesssea.ext.xhamster` | 1.5.6 | en, fr | MOVIE |
-| xVideos (NSFW) 🔞 | `dev.endlesssea.ext.xvideos` | 1.5.6 | en, fr | MOVIE |
+|---|---|---:|---|---|
+| ADKami | `dev.endlesssea.ext.adkami` | 2.0.1 (13) | fr | ANIME, SERIES |
+| Anime-Sama | `dev.endlesssea.ext.animesama` | 2.0.0 (17) | fr | ANIME, MOVIE |
+| AnimoFlix | `dev.endlesssea.ext.animoflix` | 2.0.1 (13) | fr | ANIME, SERIES |
+| Beeg 🔞 | `dev.endlesssea.ext.beeg` | 1.0.0 (1) | en | MOVIE |
+| Coflix | `dev.endlesssea.ext.coflix` | 2.0.0 (16) | fr | MOVIE, SERIES, ANIME |
+| CpasMieux | `dev.endlesssea.ext.cpasmieux` | 1.7.0 (16) | fr | MOVIE, SERIES, ANIME |
+| EPorner 🔞 | `dev.endlesssea.ext.eporner` | 2.0.0 (9) | en | MOVIE |
+| Frembed | `dev.endlesssea.ext.frembed` | 2.0.0 (6) | fr | MOVIE, SERIES |
+| French-Stream | `dev.endlesssea.ext.frenchstream` | 2.0.1 (13) | fr | MOVIE, SERIES, ANIME |
+| HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |
+| Hentai VostFR 🔞 | `dev.endlesssea.ext.hentaivostfr` | 2.0.0 (9) | fr | ANIME |
+| HQPorner 🔞 | `dev.endlesssea.ext.hqporner` | 2.0.0 (12) | en, fr | MOVIE |
+| MissAV 🔞 | `dev.endlesssea.ext.missav` | 2.0.0 (11) | ja, en | MOVIE |
+| Movix | `dev.endlesssea.ext.movix` | 2.0.1 (14) | fr | MOVIE, SERIES, ANIME |
+| MuiFlix | `dev.endlesssea.ext.muiflix` | 2.0.0 (5) | fr | MOVIE, SERIES, ANIME |
+| Noodle Magazine 🔞 | `dev.endlesssea.ext.noodlemagazine` | 2.0.0 (11) | en | MOVIE |
+| Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.2.0 (4) | fr | — |
+| Pornhub 🔞 | `dev.endlesssea.ext.pornhub` | 2.0.0 (10) | en | MOVIE |
+| PornOne 🔞 | `dev.endlesssea.ext.pornone` | 2.0.0 (10) | en | MOVIE |
+| TrendyPorn 🔞 | `dev.endlesssea.ext.trendyporn` | 2.0.0 (10) | en | MOVIE |
+| VostFree | `dev.endlesssea.ext.vostfree` | 2.0.0 (13) | fr | ANIME, MOVIE, SERIES |
+| WatchHentai 🔞 | `dev.endlesssea.ext.watchhentai` | 2.0.0 (9) | en | ANIME |
+| Wiflix (Flemmix) | `dev.endlesssea.ext.wiflix` | 2.0.1 (13) | fr | MOVIE, SERIES |
+| XalaFlix (Purstream) | `dev.endlesssea.ext.xalaflix` | 2.0.0 (10) | fr | MOVIE, SERIES, ANIME |
+| xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.0.0 (6) | en | MOVIE |
+| XVideos 🔞 | `dev.endlesssea.ext.xvideos` | 2.0.0 (11) | en | MOVIE |
+| Cinetimes | `dev.endlesssea.ext.cinetimes` | 1.0.0 (1) | fr | MOVIE |
 
 ## Organisation
 
 | Chemin | Contenu |
 |---|---|
-| `index.json` | catalogue lu par l'application |
-| `dist/<id>.esx` | module compilé |
-| `icons/<id>.png` | icône 512×512 |
+| `index.json` | Catalogue lu par l’application |
+| `dist/*.js` | Extensions et extracteurs JavaScript publiés |
+| `icons/*.png` | Icônes utilisées par le catalogue |
+| `tools/validate_repository.py` | Validation hors réseau de l’index, des tailles et des SHA-256 |
+| `.github/workflows/validate.yml` | Contrôle automatique de l’index et de la syntaxe JavaScript |
 
-Chaque entrée de l'index porte la taille et l'empreinte SHA-256 de son `.esx` : l'application refuse un fichier qui ne correspond pas.
+Chaque entrée de l’index porte la taille et l’empreinte SHA-256 de son script. L’application refuse un téléchargement dont l’empreinte ne correspond pas.
+
+## Validation avant publication
+
+```bash
+python3 tools/validate_repository.py
+for script in dist/*.js; do node --check "$script"; done
+```
+
+La CI exécute les mêmes contrôles à chaque push et pour chaque pull request. Elle détecte notamment :
+
+- identifiant dupliqué ou manifeste incomplet ;
+- URL ne visant pas un script publié dans `dist/` ;
+- taille ou SHA-256 périmé ;
+- script orphelin absent de l’index ;
+- erreur de syntaxe JavaScript.
+
+Ces contrôles garantissent la cohérence du paquet, pas la disponibilité instantanée des sites tiers. La lecture réelle des flux est contrôlée séparément par Endless Sea.
 
 ## Signaler une extension cassée
 
-Les sites changent de domaine ou de lecteur sans prévenir. Ouvre une *issue* en précisant l'extension, ce que tu faisais et le message affiché.
+Les sites changent régulièrement de domaine, de protection ou de lecteur. Ouvre une issue en indiquant :
+
+1. le nom de l’extension ;
+2. l’étape en échec : catalogue, recherche, fiche ou lecture ;
+3. le message affiché dans Diagnostics ;
+4. si possible, un titre et un épisode servant d’exemple.
+
+Ne publie jamais de cookies, jetons, URL vidéo signée ou information de compte.
 
 ## Licence
 

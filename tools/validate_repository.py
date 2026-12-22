@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""Valide l'index publié et ses scripts sans accès réseau."""
+from __future__ import annotations
+
+import hashlib
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+INDEX = ROOT / "index.json"
+REQUIRED = {
+    "id", "name", "version", "versionName", "apiVersion", "minAppVersion",
+    "kind", "apkUrl", "size", "sha256", "languages", "types", "description",
+    "nsfw", "sourceUrl",
+}
+ALLOWED_TYPES = {"MOVIE", "SERIES", "ANIME", "LIVE", "OTHER"}
+
+
+def fail(message: str) -> None:
+    errors.append(message)
+
+
+def local_asset(url: str) -> Path | None:
+    path = urlsplit(url).path
+    marker = "/main/"
+    if marker not in path:
+        return None
+    relative = path.split(marker, 1)[1]
+    candidate = (ROOT / relative).resolve()
+    return candidate if candidate.is_relative_to(ROOT) else None
+
+
+errors: list[str] = []
+data = json.loads(INDEX.read_text(encoding="utf-8"))
+version = data.get("version")
+entries = data.get("extensions")
+if not isinstance(version, int) or version < 1:
+    fail("index.version doit être un entier positif")
+if not isinstance(entries, list) or not entries:
+    fail("index.extensions doit être une liste non vide")
+    entries = []
+
+seen_ids: set[str] = set()
+referenced_scripts: set[Path] = set()
+for position, entry in enumerate(entries, 1):
+    label = entry.get("id") or f"entrée #{position}"
+    missing = sorted(REQUIRED - entry.keys())
+    if missing:
+        fail(f"{label}: champs manquants: {', '.join(missing)}")
+    ext_id = entry.get("id")
+    if not isinstance(ext_id, str) or not ext_id.startswith("dev.endlesssea."):
+        fail(f"{label}: identifiant invalide")
+    elif ext_id in seen_ids:
+        fail(f"{label}: identifiant dupliqué")
+    else:
+        seen_ids.add(ext_id)
+    if entry.get("kind") != "JS":
+        fail(f"{label}: kind doit valoir JS")
+    if not isinstance(entry.get("version"), int) or entry.get("version", 0) < 1:
+        fail(f"{label}: version invalide")
+    if not isinstance(entry.get("versionName"), str) or not entry.get("versionName"):
+        fail(f"{label}: versionName manquante")
+    if not isinstance(entry.get("nsfw"), bool):
+        fail(f"{label}: nsfw doit être booléen")
+    if not isinstance(entry.get("languages"), list) or not entry.get("languages"):
+        fail(f"{label}: languages doit être une liste non vide")
+    types = entry.get("types")
+    if not isinstance(types, list) or any(t not in ALLOWED_TYPES for t in types):
+        fail(f"{label}: types invalides: {types!r}")
+    source_url = entry.get("sourceUrl", "")
+    if urlsplit(source_url).scheme != "https" or not urlsplit(source_url).hostname:
+        fail(f"{label}: sourceUrl doit être une URL https")
+
+    script = local_asset(str(entry.get("apkUrl", "")))
+    if script is None or script.parent != ROOT / "dist" or script.suffix != ".js":
+        fail(f"{label}: apkUrl ne vise pas dist/*.js sur la branche main")
+        continue
+    referenced_scripts.add(script)
+    if not script.is_file():
+        fail(f"{label}: script absent: {script.relative_to(ROOT)}")
+        continue
+    payload = script.read_bytes()
+    if entry.get("size") != len(payload):
+        fail(f"{label}: size={entry.get('size')} mais fichier={len(payload)}")
+    actual_hash = hashlib.sha256(payload).hexdigest()
+    if entry.get("sha256") != actual_hash:
+        fail(f"{label}: sha256 ne correspond pas au script publié")
+
+all_scripts = set((ROOT / "dist").glob("*.js"))
+for orphan in sorted(all_scripts - referenced_scripts):
+    fail(f"script orphelin absent de l'index: {orphan.relative_to(ROOT)}")
+
+if errors:
+    print("Index d'extensions invalide :")
+    for error in errors:
+        print(f"- {error}")
+    raise SystemExit(1)
+print(f"Index v{version} valide : {len(entries)} entrées, tailles et SHA-256 conformes.")
