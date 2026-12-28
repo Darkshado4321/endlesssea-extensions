@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.beeg","name":"Beeg","version":1,"versionName":"1.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Beeg (18+)","en":"Adult videos from Beeg (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png","sourceUrl":"https://beeg.com"}
+// @manifest {"id":"dev.endlesssea.ext.beeg","name":"Beeg","version":2,"versionName":"1.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBSOCKET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Beeg (18+)","en":"Adult videos from Beeg (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png","sourceUrl":"https://beeg.com","networkHosts":["search.externulls.com"]}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -685,7 +685,15 @@ async function videosForSlugs(slugs, page) {
 // 1. Rubriques
 // ---------------------------------------------------------------------
 async function categories() {
-  return CATEGORIES.map((c) => ({ key: c.key, title: c.title }));
+  const hidden = new Set(
+    String(setting("hidden_catalogs", "") || "")
+      .split(",")
+      .map((value) => value.trim())
+      .filter(Boolean)
+  );
+  return CATEGORIES
+    .filter((category) => !hidden.has(category.title))
+    .map((category) => ({ key: category.key, title: category.title }));
 }
 
 // ---------------------------------------------------------------------
@@ -705,17 +713,40 @@ async function getMainPage(page, category) {
 // {type:"search", payload:{Search_string,offset,limit}}) qui rend une liste
 // de tags, puis il liste les videos de ces tags.
 //
-// LIMITE CONNUE : ce WebSocket fait de la correspondance partielle sur le
-// nom des tags ; le moteur d'extensions ne sait pas ouvrir de WebSocket, et
-// aucune route HTTP n'expose cette recherche floue (verifie : /facts/search
-// et /feeds/index repondent 404, /tags en POST exige une authentification).
-// On reproduit donc le comportement en HTTP, ce qui couvre les recherches
-// par categorie et par interprete — l'essentiel des usages sur ce site —
-// mais rate les correspondances partielles d'un mot isole.
-//   a. la saisie convertie en slug est tentee telle quelle ;
-//   b. sinon on demande les tags voisins et on prend les meilleurs ;
-//   c. sinon on tente le singulier et chaque mot pris isolement.
+// Le pont WebSocket natif reproduit maintenant cette recherche particulière.
+// L'hôte secondaire est déclaré dans networkHosts et ne peut pas être choisi
+// librement par le script. Si la socket est indisponible, les replis HTTP
+// conservent le comportement hors ligne/ancien client.
 // ---------------------------------------------------------------------
+async function websocketTagSlugs(query) {
+  if (typeof http === "undefined" || !http.websocketOnce) return [];
+  try {
+    const message = JSON.stringify({
+      type: "search",
+      payload: { Search_string: String(query || "").trim(), offset: 0, limit: 20 },
+    });
+    if (setting("search_transport", "WebSocket + replis HTTP") === "Replis HTTP seulement") {
+      return [];
+    }
+    const raw = await http.websocketOnce(
+      "wss://search.externulls.com",
+      message,
+      JSON.stringify({ Origin: BASE }),
+      1
+    );
+    const frames = JSON.parse(raw || "[]");
+    const tags = frames.length > 0 ? JSON.parse(frames[0] || "[]") : [];
+    return (Array.isArray(tags) ? tags : [])
+      .filter((tag) => tag && tag.tg_slug && Number(tag.tg_videos_count || 0) > 0)
+      .sort((a, b) => Number(b.tg_videos_count || 0) - Number(a.tg_videos_count || 0))
+      .map((tag) => tag.tg_slug)
+      .slice(0, Math.max(1, Math.min(8, Number(setting("search_tag_limit", "4")) || 4)));
+  } catch (e) {
+    ES.log("recherche WebSocket indisponible, repli HTTP");
+    return [];
+  }
+}
+
 async function search(query, page, filters) {
   const brut = String(query || "").trim();
 
@@ -731,10 +762,15 @@ async function search(query, page, filters) {
   const slug = slugify(query);
   if (!slug) return { items: [], page: page, hasNextPage: false };
 
-  // a. le slug direct — couvre la grande majorite des recherches.
-  let items = await videosForSlugs(slug, page);
+  // a. moteur officiel de tags : gère les correspondances partielles,
+  // marques, interprètes et catégories comme le site lui-même.
+  const socketSlugs = await websocketTagSlugs(brut);
+  let items = socketSlugs.length > 0 ? await videosForSlugs(socketSlugs, page) : [];
 
-  // b. repli : les tags que beeg associe a cette saisie.
+  // b. slug direct — compatible avec les anciens clients sans WebSocket.
+  if (items.length === 0) items = await videosForSlugs(slug, page);
+
+  // c. repli : les tags que beeg associe à cette saisie.
   if (items.length === 0) {
     const near = await api("/tag/recommends?slug=" + encodeURIComponent(slug));
     if (Array.isArray(near)) {
@@ -746,7 +782,7 @@ async function search(query, page, filters) {
     }
   }
 
-  // c. dernier repli : singulier, puis les mots pris un par un.
+  // d. dernier repli : singulier, puis les mots pris un par un.
   if (items.length === 0) {
     const tries = [];
     if (slug.length > 3 && slug.endsWith("s")) tries.push(slug.slice(0, -1));
@@ -761,6 +797,40 @@ async function search(query, page, filters) {
   }
 
   return { items: items, page: page, hasNextPage: items.length >= PAGE_SIZE };
+}
+
+async function settings() {
+  return [
+    {
+      key: "search_transport",
+      title: "Recherche Beeg",
+      summary: "Utiliser le moteur WebSocket officiel ou uniquement les replis HTTP",
+      type: "LIST",
+      defaultValue: "WebSocket + replis HTTP",
+      options: ["WebSocket + replis HTTP", "Replis HTTP seulement"],
+      category: "Recherche",
+    },
+    {
+      key: "search_tag_limit",
+      title: "Tags combinés dans la recherche",
+      summary: "Plus de tags donne davantage de résultats, mais élargit la recherche",
+      type: "SLIDER",
+      defaultValue: "4",
+      min: 1,
+      max: 8,
+      step: 1,
+      category: "Recherche",
+    },
+    {
+      key: "hidden_catalogs",
+      title: "Catalogues masqués",
+      summary: "Masquer les rubriques que vous ne souhaitez pas afficher",
+      type: "MULTI_LIST",
+      defaultValue: "",
+      options: CATEGORIES.map((category) => category.title),
+      category: "Catalogues",
+    },
+  ];
 }
 
 // ---------------------------------------------------------------------

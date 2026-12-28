@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 227,
+  "version": 228,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -98,14 +98,14 @@
     {
       "id": "dev.endlesssea.ext.beeg",
       "name": "Beeg",
-      "version": 1,
-      "versionName": "1.0.0",
+      "version": 2,
+      "versionName": "1.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/beeg.js",
-      "sha256": "cce3df7deb9b1a0f6212027d05691fd39afdb0bdabb94edcbae81eb4a88f750b",
-      "size": 35512,
+      "sha256": "67dd9c7da6d73861ffe8644f64aa4beb8fc50d52c2cdf0c5302af541b3f8f9cf",
+      "size": 37742,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png",
       "languages": [
         "en"
@@ -122,7 +122,15 @@
         "url": "https://github.com/Darkshado4321/endlesssea-extensions"
       },
       "nsfw": true,
-      "sourceUrl": "https://beeg.com"
+      "sourceUrl": "https://beeg.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBSOCKET"
+      ],
+      "networkHosts": [
+        "search.externulls.com"
+      ]
     },
     {
       "id": "dev.endlesssea.ext.coflix",
