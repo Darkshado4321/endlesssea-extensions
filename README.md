@@ -45,7 +45,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | WatchHentai 🔞 | `dev.endlesssea.ext.watchhentai` | 2.0.0 (9) | en | ANIME |
 | Wiflix (Flemmix) | `dev.endlesssea.ext.wiflix` | 2.0.1 (13) | fr | MOVIE, SERIES |
 | XalaFlix (Purstream) | `dev.endlesssea.ext.xalaflix` | 2.0.0 (10) | fr | MOVIE, SERIES, ANIME |
-| xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.0.0 (6) | en | MOVIE |
+| xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.1.0 (7) | en | MOVIE |
 | XVideos 🔞 | `dev.endlesssea.ext.xvideos` | 2.0.0 (11) | en | MOVIE |
 | Cinetimes | `dev.endlesssea.ext.cinetimes` | 1.0.0 (1) | fr | MOVIE |
 

@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.xhamster","name":"xHamster","version":6,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis xHamster (18+)","en":"Adult videos from xHamster (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png","sourceUrl":"https://xhamster.com"}
+// @manifest {"id":"dev.endlesssea.ext.xhamster","name":"xHamster","version":7,"versionName":"2.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis xHamster (18+)","en":"Adult videos from xHamster (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png","sourceUrl":"https://xhamster.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -546,15 +546,17 @@ const ES = (function () {
 const BASE = "https://xhamster.com";
 
 const CATEGORIES = [
-  { key: "newest", title: "Les plus récentes" },
-  { key: "best", title: "Les meilleures" },
-  { key: "trending", title: "Tendances" },
+  { key: "newest", title: "Les plus récentes", path: "/newest" },
+  { key: "best", title: "Les meilleures", path: "/best" },
+  { key: "trending", title: "Tendances", path: "/trending" },
+  { key: "amateur", title: "Amateur", path: "/categories/amateur" },
+  { key: "couples", title: "Couples", path: "/categories/couples" },
+  { key: "mature", title: "Mature", path: "/categories/mature" },
 ];
 
 function pathFor(category, page) {
-  const base =
-    category === "best" ? "/best" : category === "trending" ? "/trending" : "/newest";
-  return page > 1 ? base + "/" + page : base;
+  const selected = CATEGORIES.find((item) => item.key === category) || CATEGORIES[0];
+  return page > 1 ? selected.path + "/" + page : selected.path;
 }
 
 /**
@@ -582,10 +584,23 @@ function deEntity(raw) {
 function pickImage(img) {
   if (!img) return null;
   for (const attr of ["src", "data-src", "data-lazy-src", "data-original"]) {
-    const v = (img.attr(attr) || "").trim();
+    let v = (img.attr(attr) || "").trim();
+    if (v.indexOf("//") === 0) v = "https:" + v;
     if (v && v.indexOf("data:") !== 0 && v.indexOf("http") === 0) return v;
   }
   return null;
+}
+
+/**
+ * Le site alterne entre xhamster.com, www.xhamster.com et des hôtes
+ * régionaux. L'identité du média reste son chemin /videos/... : on le
+ * canonise sur BASE pour éviter les doublons et accepter les cartes
+ * servies depuis un autre hôte officiel.
+ */
+function canonicalVideoUrl(raw) {
+  const value = String(raw || "").split("?")[0].split("#")[0];
+  const match = /^(?:https?:\/\/(?:[a-z0-9-]+\.)?xhamster\.com)?(\/videos\/[^/]+)\/?$/i.exec(value);
+  return match ? BASE + match[1] : "";
 }
 
 function cardsFrom(body) {
@@ -593,14 +608,11 @@ function cardsFrom(body) {
   const items = [];
 
   for (const a of ES.doc(body, BASE).select('a[href*="/videos/"]')) {
-    const url = String(a.href || "").split("?")[0];
+    const url = canonicalVideoUrl(a.href || a.attr("href"));
     // Le chemin doit COMMENCER par /videos/ : « /creators/videos/naoc »
     // contient aussi « /videos/ » mais c'est une page d'auteur, pas une
-    // video. Ce filtre trop laxiste faisait entrer des pages de liste
-    // dans le catalogue.
-    if (url.indexOf(BASE + "/videos/") !== 0) continue;
-    const slug = url.slice((BASE + "/videos/").length);
-    if (!slug || slug.indexOf("/") !== -1) continue;
+    // vidéo. canonicalVideoUrl applique ce filtre et stabilise l'identité.
+    if (!url) continue;
     if (seen.has(url)) continue;
 
     const img = a.first("img");
@@ -631,7 +643,7 @@ async function categories() {
 }
 
 async function getMainPage(page, category) {
-  const body = await ES.http.get(BASE + pathFor(category, page), BASE + "/");
+  const body = await ES.http.getOrChallenge(BASE + pathFor(category, page), BASE + "/");
   const items = cardsFrom(body);
   return { items: items, page: page, hasNextPage: items.length > 0 };
 }
@@ -643,8 +655,9 @@ async function search(query, page, filters) {
   const url = BASE + "/search/" + q + (page > 1 ? "?page=" + page : "");
   let body = "";
   try {
-    body = await ES.http.get(url, BASE + "/");
+    body = await ES.http.getOrChallenge(url, BASE + "/");
   } catch (e) {
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("recherche en échec : " + e);
     return { items: [], page: page, hasNextPage: false };
   }
@@ -672,7 +685,7 @@ async function load(url) {
   const pageUrl = String(url || "").split("?")[0];
   if (!pageUrl) return null;
 
-  const body = await ES.http.get(pageUrl, BASE + "/");
+  const body = await ES.http.getOrChallenge(pageUrl, BASE + "/");
   const d = ES.doc(body, BASE);
 
   const title = deEntity(
@@ -736,18 +749,20 @@ async function loadLinks(payloadJson) {
 
   let body = "";
   try {
-    body = await ES.http.get(pageUrl, BASE + "/");
+    body = await ES.http.getOrChallenge(pageUrl, BASE + "/");
   } catch (e) {
+    if (ES.http.isChallenge(e)) throw e;
     ES.log("page vidéo illisible : " + e);
     return [];
   }
 
   // Le manifeste multi-debit, tel que le site le precharge.
-  const master = ES.firstMatch(/(https:\/\/[^"'\s]+\.m3u8)/, body);
+  const unescapedBody = body.replace(/\\u002F/gi, "/").replace(/\\\//g, "/");
+  const master = ES.firstMatch(/(https:\/\/[^"'\s]+\.m3u8(?:\?[^"'\s<]+)?)/, unescapedBody);
   if (master) {
     return [
       {
-        url: master.replace(/&amp;/g, "&"),
+        url: deEntity(master),
         streamType: "HLS",
         quality: "UNKNOWN",
         server: "xHamster",
@@ -761,12 +776,12 @@ async function loadLinks(payloadJson) {
   // Repli : un MP4 complet en clair dans la page.
   const mp4 = ES.firstMatch(
     /(https:\/\/[a-z0-9.-]*xhcdn\.com\/[^"'\s]+\.mp4)/,
-    body
+    unescapedBody
   );
   if (mp4) {
     return [
       {
-        url: mp4.replace(/&amp;/g, "&"),
+        url: deEntity(mp4),
         streamType: "MP4",
         quality: ES.quality(mp4),
         server: "xHamster",

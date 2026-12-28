@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 235,
+  "version": 236,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -731,14 +731,14 @@
     {
       "id": "dev.endlesssea.ext.xhamster",
       "name": "xHamster",
-      "version": 6,
-      "versionName": "2.0.0",
+      "version": 7,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xhamster.js",
-      "sha256": "4a40958484de3b030eb60f57e7171940046461cdccff11497629f2394d695b19",
-      "size": 29452,
+      "sha256": "9aefd767aadd7f7447569223468ce7c2f4f739f9f99629d2a09c6a4daa367ee7",
+      "size": 30322,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png",
       "languages": [
         "en"
