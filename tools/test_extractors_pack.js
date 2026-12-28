@@ -4,6 +4,8 @@
 const fs = require("fs");
 const vm = require("vm");
 const source = fs.readFileSync("dist/extractors-pack.js", "utf8");
+const declared = JSON.parse(source.match(/^\/\/ @extractors (.+)$/m)[1]);
+const hostsOf = (name) => declared.find((row) => row.name === name).hosts;
 let mode = "";
 const context = {
   console,
@@ -40,6 +42,10 @@ function assert(condition, message) {
 }
 
 (async () => {
+  assert(hostsOf("Uqload").includes("uqload.vc"), "Uqload .vc alias missing");
+  assert(hostsOf("Voe").includes("derricknationtop.com"), "current VOE aliases missing");
+  assert(hostsOf("Smoothpre").includes("vidhigh-play.com"), "current Smoothpre aliases missing");
+
   mode = "vtbe";
   let links = await context.resolveExtractor("Vtbe", "https://vtbe.to/e/abc", null);
   assert(links.length === 1 && links[0].url === "https://vtbe.cdn/master.m3u8", "Vtbe fixture failed");

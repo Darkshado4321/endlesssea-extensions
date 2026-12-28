@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":18,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
+// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":19,"versionName":"2.2.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -931,6 +931,23 @@ function extractActivePanels(rawHtml) {
  * tableau est indexe par episode : on transpose pour obtenir la liste des
  * lecteurs de chaque episode.
  */
+function parseEpisodeArray(raw) {
+  // Les cases vides sont significatives : eps3[10] vide veut dire que ce
+  // serveur n'a pas l'épisode 11. Les supprimer décale tous les épisodes
+  // suivants et associe alors le mauvais lecteur au mauvais épisode.
+  try {
+    const parsed = JSON.parse("[" + raw + "]");
+    if (Array.isArray(parsed)) return parsed.map((value) => String(value || "").trim());
+  } catch (e) {
+    // Anciennes pages avec virgule finale ou littéraux JS : repli tolérant.
+  }
+  const values = [];
+  const quoted = /["']([^"']*)["']/g;
+  let match;
+  while ((match = quoted.exec(raw)) !== null) values.push(match[1].trim());
+  return values;
+}
+
 function parseEpisodesMatrix(jsBody) {
   const clean = stripJsComments(jsBody);
   const serverArrays = [];
@@ -939,11 +956,8 @@ function parseEpisodesMatrix(jsBody) {
   EPS_VAR_RE.lastIndex = 0;
   let m;
   while ((m = EPS_VAR_RE.exec(clean)) !== null) {
-    const urls = [];
-    ENTRY_IN_ARRAY_RE.lastIndex = 0;
-    let u;
-    while ((u = ENTRY_IN_ARRAY_RE.exec(m[2])) !== null) urls.push(u[1].trim());
-    if (urls.length > 0) {
+    const urls = parseEpisodeArray(m[2]);
+    if (urls.some(Boolean)) {
       serverArrays.push(urls);
       if (urls.length > maxEpisodes) maxEpisodes = urls.length;
     }
@@ -964,15 +978,26 @@ function parseEpisodesMatrix(jsBody) {
   return result;
 }
 
+function extractEpisodeHosts(body) {
+  const m = /var\s+epsMeta\s*=\s*(\{[\s\S]*?\})\s*;/.exec(body || "");
+  if (!m) return {};
+  try {
+    const parsed = JSON.parse(m[1]);
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch (e) {
+    return {};
+  }
+}
+
 function isDeadHost(url) {
-  return /oneupload\.to|lpayer\.embed4me\.com/i.test(url);
+  return /oneupload\.to|(?:^|\/\/)(?:lpayer\.)?embed4me\.com/i.test(url);
 }
 
 function hostDisplayName(url) {
   const l = String(url || "").toLowerCase();
   if (l.includes("ansembed.")) return "Ansembed";
   if (l.includes("vidmoly.")) return "Vidmoly";
-  if (/smoothpre\.|movearnpre\.|dingtezuni\.|callistanise\.|minochinos\.|vidhide|earnvids\.|dintezuvio\./.test(l)) {
+  if (/smoothpre\.|movearnpre\.|dingtezuni\.|callistanise\.|minochinos\.|vidhide|earnvids\.|dintezuvio\.|vidhigh-play\./.test(l)) {
     return "Smoothpre";
   }
   if (l.includes("sendvid.")) return "Sendvid";
@@ -980,7 +1005,7 @@ function hostDisplayName(url) {
   if (l.includes("vk.com") || l.includes("vkvideo.ru")) return "VK Video";
   if (l.includes("uqload.")) return "Uqload";
   if (
-    /voe\.|jeremyparticipantanything\.|teresapoliticallearn\.|megankiddifference\.|johnfullwonder\.|jamesbornmain\.|dianaavoidthey\.|christopheruntilpoint\.|lukecomparetwo\./.test(l)
+    /voe\.|jeremyparticipantanything\.|teresapoliticallearn\.|megankiddifference\.|johnfullwonder\.|jamesbornmain\.|jamespatterncamera\.|dianaavoidthey\.|christopheruntilpoint\.|lukecomparetwo\.|derricknationtop\.|shanelocaldog\.|susanexpectcare\.|claireguessthousand\.|shannoncoldalready\./.test(l)
   ) {
     return "VOE";
   }
@@ -1048,11 +1073,10 @@ async function loadPanelSeason(B, slug, title, seasonNumber, totalPanels, panel,
   const folder = panel.folder;
   const isFilmOrSpecial = /film|oav/i.test(folder);
 
-  // Une page de saison pese ~60 Ko, contre quelques octets pour l'ancien
-  // episodes.js. On ne va donc chercher les langues rares que sur les
-  // fiches a peu de panneaux, sinon une seule fiche tirerait des megaoctets.
-  const extraFolders = totalPanels <= 3 ? ["vqc", "va", "vkr", "vcn", "var", "vj"] : [];
-  const wanted = ["vostfr", "vf"].concat(extraFolders);
+  // Toutes les variantes réellement proposées par Anime-Sama sont sondées.
+  // L'ancien plafond (langues rares seulement si <= 3 panneaux) masquait VA,
+  // VQC, VOSTA, VOSTKR, VOSTCN et VO sur les séries longues.
+  const wanted = ["vostfr", "vf", "vqc", "va", "vkr", "vcn", "var", "vj"];
   const pages = await Promise.all(wanted.map((l) => fetchSeasonPage(B, slug, folder, l)));
 
   const langPages = {};
@@ -1084,15 +1108,22 @@ async function loadPanelSeason(B, slug, title, seasonNumber, totalPanels, panel,
   const epLangUrls = new Map();
   for (const lang of Object.keys(langPages)) {
     const matrix = parseEpisodesMatrix(langPages[lang].body);
+    const markerHosts = extractEpisodeHosts(langPages[lang].body);
     matrix.forEach((urls, epIdx) => {
       if (urls.length === 0) return;
       acc.langs.add(audioLangOf(lang));
       for (const u of urls) {
-        // Un repere ne dit rien de l'hebergeur : il ne sera connu qu'a la
-        // lecture. On n'annonce donc que les hebergeurs deja lisibles.
-        if (u.startsWith("lien:")) continue;
-        const n = hostDisplayName(u);
-        acc.servers.set(n.toLowerCase(), { id: n.toLowerCase(), name: n });
+        const hosts = u.startsWith("lien:")
+          ? (markerHosts[u.slice(5)] || [])
+          : [u];
+        for (const host of hosts) {
+          const normalized = String(host || "").trim();
+          if (!normalized || normalized === "2") continue;
+          const asUrl = normalized.startsWith("http") ? normalized : "https://" + normalized;
+          if (isDeadHost(asUrl)) continue;
+          const n = hostDisplayName(asUrl);
+          acc.servers.set(n.toLowerCase(), { id: n.toLowerCase(), name: n });
+        }
       }
       if (!epLangUrls.has(epIdx)) epLangUrls.set(epIdx, {});
       epLangUrls.get(epIdx)[lang] = urls;
