@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.beeg","name":"Beeg","version":2,"versionName":"1.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBSOCKET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Beeg (18+)","en":"Adult videos from Beeg (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png","sourceUrl":"https://beeg.com","networkHosts":["search.externulls.com"]}
+// @manifest {"id":"dev.endlesssea.ext.beeg","name":"Beeg","version":3,"versionName":"1.2.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBSOCKET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Beeg (18+)","en":"Adult videos from Beeg (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png","sourceUrl":"https://beeg.com","networkHosts":["search.externulls.com"]}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -718,7 +718,7 @@ async function getMainPage(page, category) {
 // librement par le script. Si la socket est indisponible, les replis HTTP
 // conservent le comportement hors ligne/ancien client.
 // ---------------------------------------------------------------------
-async function websocketTagSlugs(query) {
+async function websocketTags(query) {
   if (typeof http === "undefined" || !http.websocketOnce) return [];
   try {
     const message = JSON.stringify({
@@ -739,7 +739,6 @@ async function websocketTagSlugs(query) {
     return (Array.isArray(tags) ? tags : [])
       .filter((tag) => tag && tag.tg_slug && Number(tag.tg_videos_count || 0) > 0)
       .sort((a, b) => Number(b.tg_videos_count || 0) - Number(a.tg_videos_count || 0))
-      .map((tag) => tag.tg_slug)
       .slice(0, Math.max(1, Math.min(8, Number(setting("search_tag_limit", "4")) || 4)));
   } catch (e) {
     ES.log("recherche WebSocket indisponible, repli HTTP");
@@ -747,8 +746,46 @@ async function websocketTagSlugs(query) {
   }
 }
 
+function beegSearchEntity(tag) {
+  const slug = String(tag.tg_slug || "");
+  const rawType = String(tag.tg_type || tag.type || "").toLowerCase();
+  let resultKind = "GENRE";
+  let label = "Genre";
+  if (/channel/.test(rawType)) {
+    resultKind = "CHANNEL";
+    label = "Chaîne";
+  } else if (tag.is_owner || /owner|studio/.test(rawType)) {
+    resultKind = "STUDIO";
+    label = "Studio";
+  } else if (tag.is_person || /person|actress|actor|performer/.test(rawType)) {
+    resultKind = "PERFORMER";
+    label = "Interprète";
+  }
+  const count = Number(tag.tg_videos_count || 0);
+  return {
+    id: "beeg-tag:" + slug,
+    url: BASE + "/tag/" + encodeURIComponent(slug),
+    title: cleanTag(tag.tg_name) || slug.replace(/-/g, " "),
+    type: "MOVIE",
+    resultKind: resultKind,
+    actionQuery: "tag:" + slug,
+    genres: [label],
+    // Le sous-titre est construit par l'application depuis resultKind ; le
+    // compteur reste dans altTitles pour les clients futurs sans inventer de fiche.
+    altTitles: count > 0 ? [count + " vidéos"] : [],
+  };
+}
+
 async function search(query, page, filters) {
   const brut = String(query || "").trim();
+
+  // Une facette choisie dans les résultats ouvre son catalogue. Elle ne passe
+  // jamais par load() : ce n'est pas une fiche média.
+  if (/^tag:/i.test(brut)) {
+    const selectedSlug = brut.replace(/^tag:/i, "").trim();
+    const selected = selectedSlug ? await videosForSlugs(selectedSlug, page) : [];
+    return { items: selected, page: page, hasNextPage: selected.length >= PAGE_SIZE };
+  }
 
   // Certains tags (interpretes recents) n'ont pour slug qu'un identifiant
   // numerique ; une saisie entierement chiffree est donc prise telle quelle.
@@ -764,8 +801,15 @@ async function search(query, page, filters) {
 
   // a. moteur officiel de tags : gère les correspondances partielles,
   // marques, interprètes et catégories comme le site lui-même.
-  const socketSlugs = await websocketTagSlugs(brut);
-  let items = socketSlugs.length > 0 ? await videosForSlugs(socketSlugs, page) : [];
+  const socketTags = await websocketTags(brut);
+  if (socketTags.length > 0 && page === 1) {
+    return {
+      items: socketTags.map(beegSearchEntity),
+      page: 1,
+      hasNextPage: false,
+    };
+  }
+  let items = [];
 
   // b. slug direct — compatible avec les anciens clients sans WebSocket.
   if (items.length === 0) items = await videosForSlugs(slug, page);
