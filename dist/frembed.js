@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.frembed","name":"Frembed","version":6,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)","en":"Movies and series in French from Frembed"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png","sourceUrl":"https://frembed.rest"}
+// @manifest {"id":"dev.endlesssea.ext.frembed","name":"Frembed","version":7,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)","en":"Movies and series in French from Frembed"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png","sourceUrl":"https://frembed.rest"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -595,14 +595,58 @@ async function apiJson(path, withReferer) {
 }
 
 // ---------------------------------------------------------------------
+const FREMBED_CATALOGS = [
+  { key: "movies", title: "Films — derniers ajouts" },
+  { key: "tv", title: "Séries — derniers ajouts" },
+  { key: "popular-movies", title: "Films populaires", kind: "movie", route: "/movie/popular" },
+  { key: "popular-tv", title: "Séries populaires", kind: "tv", route: "/tv/popular" },
+  { key: "top-movies", title: "Films les mieux notés", kind: "movie", route: "/movie/top_rated" },
+  { key: "action", title: "Action", kind: "movie", genre: 28 },
+  { key: "animation", title: "Animation", kind: "movie", genre: 16 },
+  { key: "science-fiction", title: "Science-fiction", kind: "movie", genre: 878 },
+];
+
 async function categories() {
-  return [
-    { key: "movies", title: "Films" },
-    { key: "tv", title: "Séries" },
-  ];
+  return FREMBED_CATALOGS.map((catalog) => ({ key: catalog.key, title: catalog.title }));
+}
+
+/** Catalogue TMDB filtré par disponibilité réelle chez Frembed. */
+async function curatedCatalog(catalog, page) {
+  const route = catalog.route || ("/discover/" + catalog.kind);
+  const genre = catalog.genre ? "&with_genres=" + catalog.genre : "";
+  const sort = catalog.genre ? "&sort_by=popularity.desc" : "";
+  let root = null;
+  try {
+    root = JSON.parse(await ES.http.get(
+      TMDB + route + "?api_key=" + TMDB_KEY + "&language=fr-FR&page=" + page + genre + sort
+    ));
+  } catch (e) {
+    ES.log("catalogue TMDB indisponible : " + catalog.key);
+    return { items: [], page: page, hasNextPage: false };
+  }
+  const isSeries = catalog.kind === "tv";
+  const items = [];
+  // Huit vérifications au maximum : assez pour une rangée, sans transformer
+  // l'ouverture de l'accueil en rafale réseau incontrôlée.
+  for (const row of (root.results || []).slice(0, 8)) {
+    const tmdb = String(row.id || "");
+    if (!tmdb || !(await servedByFrembed(isSeries, tmdb))) continue;
+    items.push({
+      id: makeId(isSeries ? "serie" : "movie", tmdb),
+      title: String(row.title || row.name || "").trim(),
+      url: makeId(isSeries ? "serie" : "movie", tmdb),
+      posterUrl: row.poster_path ? "https://image.tmdb.org/t/p/w500" + row.poster_path : null,
+      type: isSeries ? "SERIES" : "MOVIE",
+      year: ES.intOf(String(row.release_date || row.first_air_date || "").slice(0, 4), null),
+      rating: Number(row.vote_average || 0) || null,
+    });
+  }
+  return { items: items, page: page, hasNextPage: page < Number(root.total_pages || 0) };
 }
 
 async function getMainPage(page, category) {
+  const curated = FREMBED_CATALOGS.find((catalog) => catalog.key === category && catalog.kind);
+  if (curated) return curatedCatalog(curated, page);
   const isSeries = category === "tv";
   const root = await apiJson(
     "/api/public/v1/" + (isSeries ? "tv" : "movies") + "?page=" + page,

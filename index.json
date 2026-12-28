@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 229,
+  "version": 230,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -226,14 +226,14 @@
     {
       "id": "dev.endlesssea.ext.frembed",
       "name": "Frembed",
-      "version": 6,
-      "versionName": "2.0.0",
+      "version": 7,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
-      "sha256": "209f052d90257bb021c749887b9a3a879f3c26e4d3e1a32a1639ef8daab98faf",
-      "size": 35392,
+      "sha256": "f71d5692a9137b6017c4b18f43a73beff673d544f0e3b7efb60bb409b4090b4f",
+      "size": 37746,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
       "languages": [
         "fr"
@@ -552,14 +552,14 @@
     {
       "id": "dev.endlesssea.ext.pornone",
       "name": "PornOne",
-      "version": 10,
-      "versionName": "2.0.0",
+      "version": 11,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
-      "sha256": "7b21d776048bdcfaf56d09eed63e43731d24489ee0135c068daff2c55e956510",
-      "size": 30832,
+      "sha256": "2be536a62d548ea9fbf8bc81a3b19b8bf814b0d21eff10675f83151d2e5d7039",
+      "size": 30882,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
       "languages": [
         "en"
@@ -610,14 +610,14 @@
     {
       "id": "dev.endlesssea.ext.vostfree",
       "name": "VostFree",
-      "version": 13,
-      "versionName": "2.0.0",
+      "version": 14,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.js",
-      "sha256": "4d25c4f9409adea35e758b5461a5920c6e74b2b7491408e5b7dee4e0ad907de9",
-      "size": 32589,
+      "sha256": "4399d430010a904ae12140931c8c4e80e894dd108caf2085e6c101735dfeaaf8",
+      "size": 33060,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png",
       "languages": [
         "fr"
@@ -789,19 +789,20 @@
     {
       "id": "dev.endlesssea.ext.cinetimes",
       "name": "Cinetimes",
-      "version": 1,
-      "versionName": "1.0.0",
+      "version": 2,
+      "versionName": "1.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cinetimes.js",
-      "sha256": "d270bd12e3f079f39e9f7b50626f518b193ed85324521955bd9b8b8bf2443463",
-      "size": 29766,
+      "sha256": "dfbb07939e6563baf53512fd4d460355e87e6ba1afd80d52dfdc0f9f0d654481",
+      "size": 30455,
       "languages": [
         "fr"
       ],
       "types": [
-        "MOVIE"
+        "MOVIE",
+        "SERIES"
       ],
       "description": {
         "fr": "Films du domaine public et libres de droits, lus depuis Internet Archive et Wikimedia Commons",

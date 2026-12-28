@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.cinetimes","name":"Cinetimes","version":1,"versionName":"1.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films du domaine public et libres de droits, lus depuis Internet Archive","en":"Public-domain and freely licensed films, served from the Internet Archive"},"nsfw":false,"sourceUrl":"https://cinetimes.org"}
+// @manifest {"id":"dev.endlesssea.ext.cinetimes","name":"Cinetimes","version":2,"versionName":"1.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films du domaine public et libres de droits, lus depuis Internet Archive","en":"Public-domain and freely licensed films, served from the Internet Archive"},"nsfw":false,"sourceUrl":"https://cinetimes.org"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -540,26 +540,29 @@ const IA = "https://archive.org";
 // Le site sert la meme fiche sous /fr/, /en/, /es/... On reste en francais.
 const LANG = "fr";
 
-// Le site n'expose aucune grille parcourable sans JavaScript : ni /genres/,
-// ni /decades/, ni la page d'accueil ne rendent de cartes en HTML pur. Les
-// seules listes servies telles quelles sont les selections thematiques
-// `/s/<slug>`, que le site met lui-meme en avant. On s'appuie dessus.
-const TOPICS = [
-  ["films-comiques", "Films comiques"],
-  ["guerre", "Guerre"],
-  ["louis-de-funes", "Louis de Funès"],
-  ["jean-gabin", "Jean Gabin"],
+// Cinetimes sert désormais plusieurs catalogues éditoriaux en HTML, en plus
+// des sélections /s/<slug>. Chaque route est déclarée explicitement : aucune
+// catégorie synthétique n'est fabriquée à partir d'une API externe.
+const CATALOGS = [
+  { key: "staff-picks", title: "Sélection de la semaine", path: "/en/staff-picks", type: "MOVIE" },
+  { key: "popular", title: "Les plus populaires", path: "/en/popular", type: "MOVIE" },
+  { key: "tv-shows", title: "Séries TV", path: "/en/tv-shows", type: "SERIES" },
+  { key: "youtube-views", title: "Populaires sur YouTube", path: "/en/youtube-views", type: "MOVIE" },
+  { key: "films-comiques", title: "Films comiques", path: "/s/films-comiques", type: "MOVIE" },
+  { key: "guerre", title: "Guerre", path: "/s/guerre", type: "MOVIE" },
+  { key: "louis-de-funes", title: "Louis de Funès", path: "/s/louis-de-funes", type: "MOVIE" },
+  { key: "jean-gabin", title: "Jean Gabin", path: "/s/jean-gabin", type: "MOVIE" },
 ];
 
 async function categories() {
-  return TOPICS.map(([key, title]) => ({ key: key, title: title }));
+  return CATALOGS.map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 // ---------------------------------------------------------------------
 // Analyse d'une grille de cartes. La meme structure sert la recherche,
 // l'accueil et les pages de genre.
 // ---------------------------------------------------------------------
-function parseCards(html) {
+function parseCards(html, mediaType) {
   return ES.doc(html, BASE)
     .select(".movie-list-item-container")
     .map((card) => {
@@ -579,17 +582,17 @@ function parseCards(html) {
         title: title,
         url: href,
         posterUrl: img?.attr("src") || null,
-        type: "MOVIE",
+        type: mediaType || "MOVIE",
       };
     })
     .filter((it) => it);
 }
 
 async function getMainPage(page, category) {
-  const slug = TOPICS.some(([k]) => k === category) ? category : TOPICS[0][0];
-  const url = BASE + "/s/" + slug + (page > 1 ? "?page=" + page : "");
+  const catalog = CATALOGS.find((entry) => entry.key === category) || CATALOGS[0];
+  const url = BASE + catalog.path + (page > 1 ? "?page=" + page : "");
   const body = await ES.http.get(url, BASE + "/");
-  const items = parseCards(body);
+  const items = parseCards(body, catalog.type);
   return { items: items, page: page, hasNextPage: items.length > 0 };
 }
 
@@ -622,7 +625,10 @@ function looksRelevant(query, items) {
 async function search(query, page) {
   const url = BASE + "/search?query=" + encodeURIComponent(query) + "&page=" + page;
   const body = await ES.http.get(url, BASE + "/");
-  const items = parseCards(body);
+  const items = parseCards(body).map((item) => {
+    if (/-s(?:-|$|\/)/i.test(item.url)) item.type = "SERIES";
+    return item;
+  });
   if (!looksRelevant(query, items)) return { items: [], page: page, hasNextPage: false };
   return { items: items, page: page, hasNextPage: items.length > 0 };
 }

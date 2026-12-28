@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.vostfree","name":"VostFree","version":13,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes et films en VF et VOSTFR depuis VostFree","en":"Anime and movies in French from VostFree"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png","sourceUrl":"https://vostfree.ws"}
+// @manifest {"id":"dev.endlesssea.ext.vostfree","name":"VostFree","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes et films en VF et VOSTFR depuis VostFree","en":"Anime and movies in French from VostFree"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png","sourceUrl":"https://vostfree.ws"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -638,29 +638,29 @@ function cardsFrom(body) {
 }
 
 // ---------------------------------------------------------------------
+const VOSTFREE_CATALOGS = [
+  { key: "home", title: "À la une", path: "/", paged: false },
+  { key: "recent-vostfr", title: "Ajouts récents VOSTFR", path: "/animes-vostfr-recement-ajoutees.html", paged: false },
+  { key: "animes-vostfr", title: "Animés VOSTFR", path: "/animes-vostfr/", paged: true },
+  { key: "animes-vf", title: "Animés VF", path: "/animes-vf/", paged: true },
+  { key: "films-vf-vostfr", title: "Films", path: "/films-vf-vostfr/", paged: true },
+];
+
 async function categories() {
-  return [
-    { key: "animes-vostfr", title: "Animés VOSTFR" },
-    { key: "animes-vf", title: "Animés VF" },
-    { key: "films-vf-vostfr", title: "Films" },
-  ];
+  return VOSTFREE_CATALOGS.map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 async function getMainPage(page, category) {
-  const section =
-    category === "animes-vf"
-      ? "animes-vf"
-      : category === "films-vf-vostfr"
-        ? "films-vf-vostfr"
-        : "animes-vostfr";
-  const url =
-    page > 1
-      ? BASE + "/" + section + "/page/" + page + "/"
-      : BASE + "/" + section + "/";
-
-  const body = await ES.http.get(url, BASE + "/");
+  const catalog = VOSTFREE_CATALOGS.find((entry) => entry.key === category) || VOSTFREE_CATALOGS[2];
+  if (!catalog.paged && page > 1) {
+    return { items: [], page: page, hasNextPage: false };
+  }
+  const pagePath = catalog.paged && page > 1
+    ? catalog.path.replace(/\/$/, "/page/" + page + "/")
+    : catalog.path;
+  const body = await ES.http.get(BASE + pagePath, BASE + "/");
   const items = cardsFrom(body);
-  return { items: items, page: page, hasNextPage: items.length > 0 };
+  return { items: items, page: page, hasNextPage: catalog.paged && items.length > 0 };
 }
 
 /**

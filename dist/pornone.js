@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.pornone","name":"PornOne","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis PornOne (18+)","en":"Adult videos from PornOne (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png","sourceUrl":"https://pornone.com"}
+// @manifest {"id":"dev.endlesssea.ext.pornone","name":"PornOne","version":11,"versionName":"2.1.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis PornOne (18+)","en":"Adult videos from PornOne (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png","sourceUrl":"https://pornone.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -544,11 +544,12 @@ const ES = (function () {
 
 const BASE = "https://pornone.com";
 
-// Seuls « / » et « /newest/ » existent : /most-viewed/ et /top-rated/
-// rendent 404 sur ce site, contrairement a ce que laisse croire le menu.
+// /most-viewed/ et /top-rated/ rendent encore 404. /longest/ est en revanche
+// une vraie grille (revérifiée séparément) et peut être exposée.
 const CATEGORIES = [
   { key: "home", title: "À la une" },
   { key: "newest", title: "Nouveautés" },
+  { key: "longest", title: "Les plus longues" },
   { key: "gay", title: "Gay" },
 ];
 
