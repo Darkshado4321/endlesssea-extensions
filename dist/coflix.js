@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":16,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
+// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":17,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -566,8 +566,7 @@ const SEASON_LINK_RE = /\/saison\/(\d+)(?:["/])/;
 // ---------------------------------------------------------------------
 // Catalogue
 // ---------------------------------------------------------------------
-async function categories() {
-  return [
+const COFLIX_CATALOGS = [
     { key: "films", title: "Films" },
     { key: "series", title: "Séries" },
     { key: "animes", title: "Animes" },
@@ -577,6 +576,12 @@ async function categories() {
     { key: "films-francais", title: "Films français" },
     { key: "series-action", title: "Séries — Action" },
   ];
+
+async function categories() {
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return COFLIX_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 const CATEGORY_PATHS = {
@@ -1015,6 +1020,17 @@ async function loadLinks(payloadJson) {
   return out;
 }
 
+
+async function settings() {
+  return [
+    {
+      key: "hidden_catalogs", title: "Catalogues masqués",
+      summary: "Choisir les rubriques à ne pas afficher",
+      type: "MULTI_LIST", defaultValue: "",
+      options: COFLIX_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+    }
+  ];
+}
 
 // =====================================================================
 // EXPORT GLOBAL EXPLICITE — ne pas retirer.

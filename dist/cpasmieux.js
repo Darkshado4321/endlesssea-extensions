@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":16,"versionName":"1.7.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
+// @manifest {"id":"dev.endlesssea.ext.cpasmieux","name":"CpasMieux","version":17,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en streaming VF et VOSTFR depuis CpasMieux","en":"Movies, series and anime in French from CpasMieux"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png","sourceUrl":"https://www.cpasmieux.is"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -577,8 +577,7 @@ function unwrapFsProtect(rawUrl) {
   }
 }
 
-async function categories() {
-  return [
+const CPASMIEUX_CATALOGS = [
     { key: "films", title: "Films — Récents" },
     { key: "series", title: "Séries TV — Récentes" },
     { key: "films-action", title: "Films — Action" },
@@ -588,6 +587,12 @@ async function categories() {
     { key: "films-comedie", title: "Films — Romance" },
     { key: "films-drame", title: "Films — Drame" },
   ];
+
+async function categories() {
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return CPASMIEUX_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 // ATTENTION : la barre oblique finale est obligatoire sur les pages genre,
@@ -938,6 +943,17 @@ async function loadLinks(payloadJson) {
   return links.map((l) => ({ ...l, audioLang: l.audioLang || audioLang }));
 }
 
+
+async function settings() {
+  return [
+    {
+      key: "hidden_catalogs", title: "Catalogues masqués",
+      summary: "Choisir les rubriques à ne pas afficher",
+      type: "MULTI_LIST", defaultValue: "",
+      options: CPASMIEUX_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+    }
+  ];
+}
 
 // =====================================================================
 // EXPORT GLOBAL EXPLICITE — ne pas retirer.

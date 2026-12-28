@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":17,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
+// @manifest {"id":"dev.endlesssea.ext.animesama","name":"Anime-Sama","version":18,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList","en":"Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png","sourceUrl":"https://anime-sama.tv"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -590,8 +590,7 @@ function firstHttp() {
 // Catalogue
 // ---------------------------------------------------------------------
 
-async function categories() {
-  return [
+const ANIMESAMA_CATALOGS = [
     { key: "recent", title: "Derniers Épisodes Ajoutés" },
     { key: "vostfr", title: "Anime en VOSTFR" },
     { key: "vf", title: "Anime en VF" },
@@ -602,6 +601,12 @@ async function categories() {
     { key: "encours", title: "En Cours" },
     { key: "planning", title: "Planning Simulcast" },
   ];
+
+async function categories() {
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return ANIMESAMA_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 const CARD_SELECTOR =
@@ -1487,6 +1492,12 @@ async function settings() {
       type: "TEXT",
       defaultValue: DEFAULT_BASE,
     },
+    {
+      key: "hidden_catalogs", title: "Catalogues masqués",
+      summary: "Choisir les rubriques à ne pas afficher",
+      type: "MULTI_LIST", defaultValue: "",
+      options: ANIMESAMA_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+    }
   ];
 }
 

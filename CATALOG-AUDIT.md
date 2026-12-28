@@ -2,16 +2,16 @@
 
 | Extension | Rubriques | Masquables | État | Exemples |
 |---|---:|:---:|---|---|
-| adkami.js | 9 | Non | Correct | Animes — populaires, Animes — les mieux notés, Animes — VF, Animes — non censurés, Ecchi |
-| anime-sama.js | 9 | Non | Correct | Derniers Épisodes Ajoutés, Anime en VOSTFR, Anime en VF, Autres Langues (VA / VOSTEN), Donghua (VCN / Chinois) |
+| adkami.js | 9 | Oui | Correct | Animes — populaires, Animes — les mieux notés, Animes — VF, Animes — non censurés, Ecchi |
+| anime-sama.js | 9 | Oui | Correct | Derniers Épisodes Ajoutés, Anime en VOSTFR, Anime en VF, Autres Langues (VA / VOSTEN), Donghua (VCN / Chinois) |
 | animoflix.js | 7 | Oui | Correct | Catalogue, Derniers épisodes, En cours, Version française, VOSTFR |
 | beeg.js | 12 | Oui | Correct | Tendances, Jeunes (18+), MILF, Gros seins, Gros fessiers |
 | cinetimes.js | 8 | Oui | Correct | Sélection de la semaine, Les plus populaires, Séries TV, Populaires sur YouTube, Films comiques |
-| coflix.js | 8 | Non | Correct | Films, Séries, Animes, Films — Action, Films — Comédie |
-| cpasmieux.js | 8 | Non | Correct | Films — Récents, Séries TV — Récentes, Films — Action, Films — Animation, Films — Thriller |
+| coflix.js | 8 | Oui | Correct | Films, Séries, Animes, Films — Action, Films — Comédie |
+| cpasmieux.js | 8 | Oui | Correct | Films — Récents, Séries TV — Récentes, Films — Action, Films — Animation, Films — Thriller |
 | eporner.js | 6 | Non | Correct | Populaires cette semaine, Populaires ce mois, Les plus récentes, Les plus vues, Les mieux notées |
 | frembed.js | 8 | Oui | Correct | Films — derniers ajouts, Séries — derniers ajouts, Films populaires, Séries populaires, Films les mieux notés |
-| french-stream.js | 10 | Non | Correct | Films récents, Films en VF, Films en VOSTFR, Top films, Séries récentes |
+| french-stream.js | 10 | Oui | Correct | Films récents, Films en VF, Films en VOSTFR, Top films, Séries récentes |
 | hdss.js | 8 | Non | Correct | Films — derniers ajouts, Séries, Films au cinéma, VF, VOSTFR |
 | hentaivostfr.js | 9 | Non | Correct | Tout, Créampie, Poitrine généreuse, Écolières, Jeunes |
 | hqporner.js | 8 | Non | Correct | Récentes, Les mieux notées, 1080p Full HD, 4K Ultra HD, Amateur |

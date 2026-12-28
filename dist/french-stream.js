@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.frenchstream","name":"French-Stream","version":13,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream","en":"Movies, series and anime in French from French-Stream"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png","sourceUrl":"https://fs3.site"}
+// @manifest {"id":"dev.endlesssea.ext.frenchstream","name":"French-Stream","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream","en":"Movies, series and anime in French from French-Stream"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png","sourceUrl":"https://fs3.site"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -656,8 +656,7 @@ function parseDurationMinutes(raw) {
 // 1. Rubriques
 // ---------------------------------------------------------------------
 
-async function categories() {
-  return [
+const FRENCHSTREAM_CATALOGS = [
     { key: "films", title: "Films récents" },
     { key: "films-vf", title: "Films en VF" },
     { key: "films-vostfr", title: "Films en VOSTFR" },
@@ -669,6 +668,12 @@ async function categories() {
     { key: "animation", title: "Séries d'animation" },
     { key: "kdrama", title: "K-dramas" },
   ];
+
+async function categories() {
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return FRENCHSTREAM_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 function pathOfCategory(category) {
@@ -1282,6 +1287,12 @@ async function settings() {
       type: "TEXT",
       value: "",
     },
+    {
+      key: "hidden_catalogs", title: "Catalogues masqués",
+      summary: "Choisir les rubriques à ne pas afficher",
+      type: "MULTI_LIST", defaultValue: "",
+      options: FRENCHSTREAM_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+    }
   ];
 }
 

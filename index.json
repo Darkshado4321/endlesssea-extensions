@@ -3,19 +3,19 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 232,
+  "version": 233,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
       "name": "ADKami",
-      "version": 13,
-      "versionName": "2.0.1",
+      "version": 14,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.js",
-      "sha256": "8bafac08efbf5e5ddde8562e946320dda24c0f257a7e90da8d3a283aed9a1eb1",
-      "size": 34926,
+      "sha256": "7de587d18c416f74531590b6cfcbfa679c3daf11f2a64ea7f1d6bfb325aa19b4",
+      "size": 35514,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png",
       "languages": [
         "fr"
@@ -38,14 +38,14 @@
     {
       "id": "dev.endlesssea.ext.animesama",
       "name": "Anime-Sama",
-      "version": 17,
-      "versionName": "2.0.0",
+      "version": 18,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anime-sama.js",
-      "sha256": "2bc296168f414214f6770ee5612f92f1e8ff55f10f5013b341d49e2093b753c9",
-      "size": 57001,
+      "sha256": "0321e67c7b8f122522b3447889254388c1f5a49f0f2264c16ef5760bcfb59a6f",
+      "size": 57595,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png",
       "languages": [
         "fr"
@@ -135,14 +135,14 @@
     {
       "id": "dev.endlesssea.ext.coflix",
       "name": "Coflix",
-      "version": 16,
-      "versionName": "2.0.0",
+      "version": 17,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/coflix.js",
-      "sha256": "6e78e5af1b320fdd0df72567b6848a8a628d186f092cac7bcad1cadca3118451",
-      "size": 37710,
+      "sha256": "d36d2b64dd61f524ed5e2cf2090bb8672820cfae2a5317f378c0c79f15540370",
+      "size": 38342,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png",
       "languages": [
         "fr"
@@ -166,14 +166,14 @@
     {
       "id": "dev.endlesssea.ext.cpasmieux",
       "name": "CpasMieux",
-      "version": 16,
-      "versionName": "1.7.0",
+      "version": 17,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cpasmieux.js",
-      "sha256": "6caf8f35927a5fbbfe9e2b41c0ad5577bd02f0872605d84e77ff37761ae9feba",
-      "size": 35492,
+      "sha256": "d220c3da7771a2abaf0e3b601fd78a207a351721e90d3d05fe454aec3185c2bb",
+      "size": 36133,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png",
       "languages": [
         "fr"
@@ -256,14 +256,14 @@
     {
       "id": "dev.endlesssea.ext.frenchstream",
       "name": "French-Stream",
-      "version": 13,
-      "versionName": "2.0.1",
+      "version": 14,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/french-stream.js",
-      "sha256": "1b154432550d1cd20161725f8ff72f5760acee3fdff7c09c7049400d8a696cd1",
-      "size": 47808,
+      "sha256": "227323a9fefc1f6869f7932bf8268d2548d61820a1a2d8d3f15460c4f5b08bd0",
+      "size": 48411,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png",
       "languages": [
         "fr"

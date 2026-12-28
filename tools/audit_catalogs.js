@@ -26,7 +26,10 @@ async function categoriesOf(file) {
       key: String(row.key || ""),
       title: String(row.title || ""),
     })),
-    settings: Array.from(rawSettings || [], (row) => String(row.key || "")).filter(Boolean),
+    settings: Array.from(rawSettings || [])
+      .filter((row) => row && typeof row === "object")
+      .map((row) => String(row.key || ""))
+      .filter(Boolean),
   };
 }
 
