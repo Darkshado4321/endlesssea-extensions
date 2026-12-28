@@ -1,4 +1,5 @@
-// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":4,"versionName":"1.2.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.","en":"30 host extractors, updated without republishing the app."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
+// @manifest {"id":"dev.endlesssea.pack.extractors","name":"Pack Extracteurs","version":5,"versionName":"1.3.0","apiVersion":1,"languages":["fr"],"types":[],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"40 extracteurs d'hebergeurs video, enregistres par domaine et mis a jour sans reinstaller l'application.","en":"40 host extractors registered by domain and updated independently."},"sourceUrl":"https://github.com/Darkshado4321/endlesssea-extensions","nsfw":false,"capabilities":{"search":false,"servers":true,"subtitles":true,"downloads":false,"auth":false}}
+// @extractors [{"name":"Uqload","mainUrl":"https://uqload.net","hosts":["uqload.net","uqload.cx","uqload.ws","uqload.io","uqload.to","uqload.co","uqload.com"],"priority":5,"requiresReferer":true},{"name":"DoodStream","mainUrl":"https://dood.yt","hosts":["dood.yt","dood.to","dood.so","dood.la","dood.ws","dood.re","dood.sh","dood.watch","dood.wf","do7go.com","ds2play.com","ds2video.com","d000d.com","d0000d.com","doodstream.com","myvidplay.com"],"priority":5,"requiresReferer":true},{"name":"Voe","mainUrl":"https://voe.sx","hosts":["voe.sx","voe.to","voe.bar","voe-unblock.net","audinifer.com","alejandro.com","lauradaydo.com","dianaavoidthey.com","jeremyparticipantanything.com","juliaeachsomeone.com","allisonargueworker.com"],"priority":5,"requiresReferer":true},{"name":"Filemoon","mainUrl":"https://filemoon.sx","hosts":["filemoon.sx","filemoon.to","filemoon.in","filemoon.nl","moonplayer.io","kerapoxy.cc","f16px.com","bysebuho.com"],"priority":5,"requiresReferer":true},{"name":"Streamtape","mainUrl":"https://streamtape.com","hosts":["streamtape.com","streamtape.to","streamtape.net","streamtape.xyz","stapadblockuser.xyz","streamta.pe"],"priority":5,"requiresReferer":true},{"name":"Sibnet","mainUrl":"https://video.sibnet.ru","hosts":["video.sibnet.ru","sibnet.ru"],"priority":5,"requiresReferer":true},{"name":"SendVid","mainUrl":"https://sendvid.com","hosts":["sendvid.com"],"priority":5,"requiresReferer":true},{"name":"Vidmoly","mainUrl":"https://vidmoly.to","hosts":["vidmoly.to","vidmoly.me","vidmoly.net"],"priority":5,"requiresReferer":true},{"name":"Vidoza","mainUrl":"https://vidoza.net","hosts":["vidoza.net","vidoza.co","videzz.net"],"priority":5,"requiresReferer":true},{"name":"OkRu","mainUrl":"https://ok.ru","hosts":["ok.ru","odnoklassniki.ru"],"priority":5,"requiresReferer":true},{"name":"MultiUp","mainUrl":"https://multiup.io","hosts":["multiup.io","multiup.us","1.multiup.us","multiup.org"],"priority":5,"requiresReferer":true},{"name":"Mixdrop","mainUrl":"https://mixdrop.ag","hosts":["mixdrop.ag","mixdrop.co","mixdrop.to","mixdrop.sx","mixdrop.ch","mixdrop.ps","mdy48tn97.com","mdfx9dc8n.net"],"priority":5,"requiresReferer":true},{"name":"Mp4Upload","mainUrl":"https://mp4upload.com","hosts":["mp4upload.com"],"priority":5,"requiresReferer":true},{"name":"StreamWish","mainUrl":"https://streamwish.to","hosts":["streamwish.to","streamwish.com","wishfast.top","awish.pro","dwish.pro","mwish.pro","strwish.com","embedwish.com"],"priority":5,"requiresReferer":true},{"name":"AnsEmbed","mainUrl":"https://ansembed.net","hosts":["ansembed.net","ansembed.com","anscdn.net"],"priority":5,"requiresReferer":true},{"name":"Filelions","mainUrl":"https://filelions.to","hosts":["filelions.to","filelions.online","filelions.live","filelions.site","alions.pro","dlions.pro"],"priority":5,"requiresReferer":true},{"name":"LuluStream","mainUrl":"https://lulustream.com","hosts":["lulustream.com","luluvdo.com","luluvid.com"],"priority":5,"requiresReferer":true},{"name":"Upstream","mainUrl":"https://upstream.to","hosts":["upstream.to"],"priority":5,"requiresReferer":true},{"name":"YourUpload","mainUrl":"https://yourupload.com","hosts":["yourupload.com"],"priority":5,"requiresReferer":true},{"name":"Pixeldrain","mainUrl":"https://pixeldrain.com","hosts":["pixeldrain.com"],"priority":5,"requiresReferer":false},{"name":"SuperVideo","mainUrl":"https://supervideo.cc","hosts":["supervideo.cc","supervideo.tv","supervideo.xyz"],"priority":5,"requiresReferer":true},{"name":"VK Video","mainUrl":"https://vk.com","hosts":["vk.com","vkvideo.ru","vk.ru","m.vk.com"],"priority":5,"requiresReferer":true},{"name":"Vidzy","mainUrl":"https://vidzy.org","hosts":["vidzy.org","vidzy.to","vidzy.net"],"priority":5,"requiresReferer":true},{"name":"Vidara","mainUrl":"https://vidara.to","hosts":["vidara.to","vidara.so"],"priority":5,"requiresReferer":true},{"name":"Smoothpre","mainUrl":"https://smoothpre.com","hosts":["smoothpre.com","movearnpre.com","premilkyway.com","earnvids.com","minochinos.com"],"priority":5,"requiresReferer":true},{"name":"FSvid","mainUrl":"https://fsvid.lol","hosts":["fsvid.lol","fsvid.to","fsvid.cc"],"priority":5,"requiresReferer":true},{"name":"Lecteur","mainUrl":"https://lecteurvideo.com","hosts":["lecteurvideo.com","lecteur.video","my.lecteurvideo.com"],"priority":5,"requiresReferer":true},{"name":"Dailymotion","mainUrl":"https://dailymotion.com","hosts":["dailymotion.com","dai.ly","geo.dailymotion.com"],"priority":5,"requiresReferer":false},{"name":"MyVi","mainUrl":"https://myvi.ru","hosts":["myvi.ru","myvi.top","myvi.tv","myvi.xyz"],"priority":5,"requiresReferer":true},{"name":"MailRu","mainUrl":"https://my.mail.ru","hosts":["my.mail.ru","mail.ru"],"priority":5,"requiresReferer":true},{"name":"RuTube","mainUrl":"https://rutube.ru","hosts":["rutube.ru"],"priority":5,"requiresReferer":false},{"name":"Vtbe","mainUrl":"https://vtbe.to","hosts":["vtbe.to","vtbe.net","vtbe.cc"],"priority":5,"requiresReferer":true},{"name":"Streamlare","mainUrl":"https://streamlare.com","hosts":["streamlare.com","streamlare.net","slmaxed.com"],"priority":5,"requiresReferer":true},{"name":"Streamhub","mainUrl":"https://streamhub.to","hosts":["streamhub.to","streamhub.ink","streamhub.gg"],"priority":5,"requiresReferer":true},{"name":"GXPlayer","mainUrl":"https://streamembed.net","hosts":["streamembed.net","streamembed.to","gxplayer.com","gxplayer.xyz"],"priority":5,"requiresReferer":true},{"name":"Gofile","mainUrl":"https://gofile.io","hosts":["gofile.io","api.gofile.io"],"priority":5,"requiresReferer":false},{"name":"Krakenfiles","mainUrl":"https://krakenfiles.com","hosts":["krakenfiles.com"],"priority":5,"requiresReferer":true},{"name":"Dropload","mainUrl":"https://dropload.io","hosts":["dropload.io","dropload.co"],"priority":5,"requiresReferer":true},{"name":"Streamvid","mainUrl":"https://streamvid.net","hosts":["streamvid.net","streamvid.tv"],"priority":5,"requiresReferer":true},{"name":"VidGuard","mainUrl":"https://vidguard.to","hosts":["vidguard.to","vgfplay.com","bembed.net"],"priority":5,"requiresReferer":true}]
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -1157,6 +1158,66 @@ async function ruTube(url) {
   return single(m3u8, "RuTube", "HLS", null, { Referer: "https://rutube.ru/" });
 }
 
+
+/** API Streamlare/Slmaxed : la page seule ne contient plus toujours les sources. */
+async function streamlare(url, referer) {
+  const id = /\/e\/([^/?#]+)/.exec(url);
+  if (id) {
+    const origin = (/^(https?:\/\/[^/]+)/.exec(url) || [null, "https://streamlare.com"])[1];
+    try {
+      const raw = await http.post(origin + "/api/video/stream/get", JSON.stringify({ id: id[1] }), JSON.stringify({
+        "Content-Type": "application/json", "Referer": url
+      }));
+      const data = JSON.parse(raw);
+      const links = [];
+      const result = data && data.result;
+      if (result) for (const key in result) {
+        const item = result[key] || {};
+        if (!item.file || !/^https?:\/\//i.test(item.file)) continue;
+        const link = { url: item.file, server: "Streamlare", streamType: /hls/i.test(item.type || "") || item.file.includes(".m3u8") ? "HLS" : "DIRECT_FILE", headers: { Referer: url } };
+        const q = inferQuality(item.file, item.label);
+        if (q) link.quality = q;
+        links.push(link);
+      }
+      if (links.length) return links;
+    } catch (e) {}
+  }
+  return genericPage("Streamlare", url, referer);
+}
+
+/** API publique Gofile avec jeton de compte temporaire et cookie requis par le CDN. */
+async function gofile(url) {
+  const id = /\/(?:d\/|\?c=)([\w-]+)/.exec(url);
+  if (!id) return [];
+  try {
+    const account = JSON.parse(await http.post("https://api.gofile.io/accounts", "", "{}"));
+    const token = account && account.data && account.data.token;
+    if (!token) return [];
+    const cfg = await fetchPage("https://gofile.io/dist/js/config.js", "https://gofile.io/");
+    const wt = cfg && /appdata\.wt\s*=\s*["']([^"']+)/.exec(cfg.body);
+    if (!wt) return [];
+    const api = await fetchPage("https://api.gofile.io/contents/" + id[1] + "?contentFilter=&page=1&pageSize=1000&sortField=name&sortDirection=1", "https://gofile.io/", {
+      "Authorization": "Bearer " + token, "X-Website-Token": wt[1]
+    });
+    if (!api) return [];
+    const root = JSON.parse(api.body);
+    const children = root && root.data && root.data.children;
+    const links = [];
+    if (children) for (const key in children) {
+      const file = children[key] || {};
+      if (file.type !== "file" || !/^https?:\/\//i.test(file.link || "")) continue;
+      links.push({ url: file.link, server: "Gofile", streamType: streamTypeOf(file.link), quality: inferQuality(file.link, file.name) || undefined, headers: { Cookie: "accountToken=" + token } });
+    }
+    return links;
+  } catch (e) { return []; }
+}
+
+async function krakenfiles(url, referer) {
+  const id = /\/(?:view|embed-video)\/([\w-]+)/.exec(url);
+  const target = id ? "https://krakenfiles.com/embed-video/" + id[1] : url;
+  return genericPage("Krakenfiles", target, referer || "https://krakenfiles.com/");
+}
+
 // ---------------------------------------------------------------------------
 // Aiguillage
 // ---------------------------------------------------------------------------
@@ -1181,6 +1242,9 @@ const HANDLERS = {
   "MyVi": myVi,
   "MailRu": mailRu,
   "RuTube": ruTube,
+  "Streamlare": streamlare,
+  "Gofile": gofile,
+  "Krakenfiles": krakenfiles,
 };
 
 /**

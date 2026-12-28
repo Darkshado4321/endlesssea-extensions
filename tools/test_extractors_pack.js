@@ -1,0 +1,59 @@
+#!/usr/bin/env node
+"use strict";
+
+const fs = require("fs");
+const vm = require("vm");
+const source = fs.readFileSync("dist/extractors-pack.js", "utf8");
+let mode = "";
+const context = {
+  console,
+  log() {},
+  html: { select() { return "[]"; } },
+  settings: { get() { return ""; } },
+  extractors: { resolve() { return "[]"; } },
+  http: {
+    async getFull(url) {
+      let body = "";
+      if (mode === "vtbe") body = '<script>sources:[{file:"https://vtbe.cdn/master.m3u8"}]</script>';
+      if (mode === "gofile-config") body = "appdata.wt = 'website-token';";
+      if (mode === "gofile-content") body = JSON.stringify({ data: { children: { a: { type: "file", name: "Film 1080p.mp4", link: "https://gofile.cdn/film.mp4" } } } });
+      if (url.includes("config.js")) mode = "gofile-config";
+      if (url.includes("/contents/")) mode = "gofile-content";
+      if (mode === "gofile-config") body = "appdata.wt = 'website-token';";
+      if (mode === "gofile-content") body = JSON.stringify({ data: { children: { a: { type: "file", name: "Film 1080p.mp4", link: "https://gofile.cdn/film.mp4" } } } });
+      return JSON.stringify({ code: 200, finalUrl: url, headers: {}, body });
+    },
+    async post(url) {
+      if (url.includes("/accounts")) return JSON.stringify({ data: { token: "account-token" } });
+      if (url.includes("/api/video/stream/get")) return JSON.stringify({ result: { original: { file: "https://lare.cdn/master.m3u8", type: "hls", label: "1080p" } } });
+      return "{}";
+    },
+    async get() { return ""; },
+  },
+};
+context.globalThis = context;
+vm.createContext(context);
+vm.runInContext(source, context, { filename: "extractors-pack.js" });
+
+function assert(condition, message) {
+  if (!condition) throw new Error(message);
+}
+
+(async () => {
+  mode = "vtbe";
+  let links = await context.resolveExtractor("Vtbe", "https://vtbe.to/e/abc", null);
+  assert(links.length === 1 && links[0].url === "https://vtbe.cdn/master.m3u8", "Vtbe fixture failed");
+
+  mode = "streamlare";
+  links = await context.resolveExtractor("Streamlare", "https://streamlare.com/e/abc", null);
+  assert(links.length === 1 && links[0].streamType === "HLS", "Streamlare API fixture failed");
+
+  mode = "gofile";
+  links = await context.resolveExtractor("Gofile", "https://gofile.io/d/Folder99", null);
+  assert(links.length === 1 && links[0].headers.Cookie === "accountToken=account-token", "Gofile fixture failed");
+
+  console.log("Pack extracteurs: fixtures Vtbe, Streamlare et Gofile valides.");
+})().catch((error) => {
+  console.error(error.stack || error);
+  process.exit(1);
+});

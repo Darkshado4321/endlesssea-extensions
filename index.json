@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 224,
+  "version": 225,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -489,21 +489,21 @@
     {
       "id": "dev.endlesssea.pack.extractors",
       "name": "Pack Extracteurs",
-      "version": 4,
-      "versionName": "1.2.0",
+      "version": 5,
+      "versionName": "1.3.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "bc18ec438076c6e35d34214649ce626624e23b4ec2857121f0e80a6387436401",
-      "size": 54887,
+      "sha256": "05b024f7d5e87b5cbc2a473eb716e38259c2b04dc12d7fd5932bdec359925d84",
+      "size": 63834,
       "languages": [
         "fr"
       ],
       "types": [],
       "description": {
-        "fr": "31 extracteurs d'hebergeurs video (110 domaines). Mis a jour sans reinstaller l'application ; ce paquet n'ajoute aucun catalogue.",
-        "en": "30 host extractors, updated without republishing the app."
+        "fr": "40 extracteurs d'hebergeurs video, enregistres par domaine et mis a jour sans reinstaller l'application.",
+        "en": "40 host extractors registered by domain and updated independently."
       },
       "author": {
         "name": "Darkshado4321",

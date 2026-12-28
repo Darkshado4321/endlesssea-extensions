@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -90,6 +91,33 @@ for position, entry in enumerate(entries, 1):
 all_scripts = set((ROOT / "dist").glob("*.js"))
 for orphan in sorted(all_scripts - referenced_scripts):
     fail(f"script orphelin absent de l'index: {orphan.relative_to(ROOT)}")
+
+# Le pack doit revendiquer ses domaines. Sans @extractors, l'application le
+# charge comme un unique repli générique : les fonctions spécialisées
+# (DoodStream, Streamlare, Gofile...) ne sont alors jamais appelées.
+pack = ROOT / "dist" / "extractors-pack.js"
+if pack.is_file():
+    source = pack.read_text(encoding="utf-8")
+    match = re.search(r"^\s*//\s*@extractors\s+(\[.+\])\s*$", source, re.MULTILINE)
+    if not match:
+        fail("extractors-pack.js: ligne @extractors absente")
+    else:
+        try:
+            descriptors = json.loads(match.group(1))
+        except json.JSONDecodeError as exc:
+            fail(f"extractors-pack.js: @extractors invalide: {exc}")
+            descriptors = []
+        names = [item.get("name") for item in descriptors if isinstance(item, dict)]
+        hosts = [host for item in descriptors if isinstance(item, dict) for host in item.get("hosts", [])]
+        if len(descriptors) < 40:
+            fail(f"extractors-pack.js: 40 extracteurs attendus, {len(descriptors)} trouvés")
+        if len(names) != len(set(names)):
+            fail("extractors-pack.js: noms d'extracteurs dupliqués")
+        if len(hosts) != len(set(hosts)):
+            fail("extractors-pack.js: domaines revendiqués en double")
+        for required in ("DoodStream", "Voe", "Streamlare", "Gofile", "Krakenfiles", "GXPlayer"):
+            if required not in names:
+                fail(f"extractors-pack.js: extracteur requis absent: {required}")
 
 if errors:
     print("Index d'extensions invalide :")
