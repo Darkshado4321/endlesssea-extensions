@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 225,
+  "version": 226,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -489,21 +489,21 @@
     {
       "id": "dev.endlesssea.pack.extractors",
       "name": "Pack Extracteurs",
-      "version": 5,
-      "versionName": "1.3.0",
+      "version": 6,
+      "versionName": "1.4.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "05b024f7d5e87b5cbc2a473eb716e38259c2b04dc12d7fd5932bdec359925d84",
-      "size": 63834,
+      "sha256": "1fcc29885b18d4638b20be18eff980aabdd6bb6fdb300ccee84bf480a572f383",
+      "size": 64388,
       "languages": [
         "fr"
       ],
       "types": [],
       "description": {
-        "fr": "40 extracteurs d'hebergeurs video, enregistres par domaine et mis a jour sans reinstaller l'application.",
-        "en": "40 host extractors registered by domain and updated independently."
+        "fr": "44 extracteurs, dont les serveurs recuperes des extensions Drive (StreamDav, Vido, StreamHide, Embed4Me).",
+        "en": "44 host extractors, including servers recovered from the Drive extension corpus."
       },
       "author": {
         "name": "Darkshado4321",
