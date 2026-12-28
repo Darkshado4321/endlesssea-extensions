@@ -38,12 +38,17 @@ version = data.get("version")
 entries = data.get("extensions")
 if not isinstance(version, int) or version < 1:
     fail("index.version doit être un entier positif")
+if data.get("channel") != "STABLE":
+    fail("index.channel doit valoir STABLE sur la branche main")
+if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data.get("verifiedAt", ""))):
+    fail("index.verifiedAt doit être une date ISO YYYY-MM-DD")
 if not isinstance(entries, list) or not entries:
     fail("index.extensions doit être une liste non vide")
     entries = []
 
 seen_ids: set[str] = set()
 referenced_scripts: set[Path] = set()
+detail_fingerprints: dict[str, list[str]] = {}
 for position, entry in enumerate(entries, 1):
     label = entry.get("id") or f"entrée #{position}"
     missing = sorted(REQUIRED - entry.keys())
@@ -88,9 +93,39 @@ for position, entry in enumerate(entries, 1):
     if entry.get("sha256") != actual_hash:
         fail(f"{label}: sha256 ne correspond pas au script publié")
 
+    # Une source média doit être un véritable adaptateur du site, pas une
+    # configuration générique copiée sur des centaines de domaines.
+    if types:
+        text = payload.decode("utf-8", errors="replace")
+        for exported in ("categories", "getMainPage", "search", "load", "loadLinks"):
+            if not re.search(rf"async function {exported}\s*\(", text):
+                fail(f"{label}: fonction obligatoire absente: {exported}")
+        categories_match = re.search(
+            r"async function categories\s*\([^)]*\)\s*\{([\s\S]*?)\n\}", text,
+        )
+        # Certaines extensions rendent une constante CATEGORIES pour éviter de
+        # recréer les objets. On compte donc les clés déclarées dans le script,
+        # tout en exigeant bien la fonction publique ci-dessus.
+        category_count = len(re.findall(r"\bkey\s*:", text)) if categories_match else 0
+        if category_count < 2:
+            fail(f"{label}: au moins 2 catalogues propres au site sont requis")
+        details_match = re.search(
+            r"async function load\([^)]*\)\s*\{([\s\S]*?)(?=\nasync function loadLinks\()",
+            text,
+        )
+        if not details_match or len(details_match.group(1).strip()) < 600:
+            fail(f"{label}: parseur de fiche spécifique trop court ou absent")
+        else:
+            normalized = re.sub(r"\s+", " ", details_match.group(1)).strip()
+            fingerprint = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+            detail_fingerprints.setdefault(fingerprint, []).append(str(label))
+
 all_scripts = set((ROOT / "dist").glob("*.js"))
 for orphan in sorted(all_scripts - referenced_scripts):
     fail(f"script orphelin absent de l'index: {orphan.relative_to(ROOT)}")
+for same_details in detail_fingerprints.values():
+    if len(same_details) > 1:
+        fail("parseur de fiche générique dupliqué entre : " + ", ".join(same_details))
 
 # Le pack doit revendiquer ses domaines. Sans @extractors, l'application le
 # charge comme un unique repli générique : les fonctions spécialisées
