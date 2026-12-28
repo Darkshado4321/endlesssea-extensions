@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":13,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
+// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -581,13 +581,29 @@ function slugOf(url) {
 async function categories() {
   return [
     { key: "catalogue", title: "Catalogue" },
-    { key: "nouveautes", title: "Derniers episodes" },
+    { key: "nouveautes", title: "Derniers épisodes" },
+    { key: "ongoing", title: "En cours" },
+    { key: "vf", title: "Version française" },
+    { key: "vostfr", title: "VOSTFR" },
+    { key: "films", title: "Films" },
+    { key: "series", title: "Séries" },
   ];
 }
 
 // ---------------------------------------------------------------------
 // 2. Contenu d'une rubrique
 // ---------------------------------------------------------------------
+function matchesCatalogMetadata(anchor, category) {
+  if (category === "catalogue" || category === "nouveautes") return true;
+  const text = String(anchor.text || "").replace(/\s+/g, " ").toLowerCase();
+  if (category === "ongoing") return text.indexOf("en cours") !== -1;
+  if (category === "vostfr") return text.indexOf("vostfr") !== -1;
+  if (category === "vf") return /(^|[^a-z])vf([^a-z]|$)/i.test(text);
+  if (category === "films") return /type\s*film/i.test(text);
+  if (category === "series") return /type\s*s[ée]rie/i.test(text);
+  return true;
+}
+
 async function getMainPage(page, category) {
   const url =
     category === "nouveautes" && page === 1
@@ -599,6 +615,7 @@ async function getMainPage(page, category) {
   const items = [];
 
   for (const a of ES.doc(body, BASE).select('a[href*="/anime/"]')) {
+    if (!matchesCatalogMetadata(a, category)) continue;
     const slug = slugOf(a.href);
     // On ne garde que les liens de fiche : /anime/<slug>/ et rien de plus.
     // Les liens d'episode pointent plus profond et feraient des doublons.

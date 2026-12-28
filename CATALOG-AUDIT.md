@@ -4,7 +4,7 @@
 |---|---:|---|---|
 | adkami.js | 9 | Correct | Animes — populaires, Animes — les mieux notés, Animes — VF, Animes — non censurés, Ecchi |
 | anime-sama.js | 9 | Correct | Derniers Épisodes Ajoutés, Anime en VOSTFR, Anime en VF, Autres Langues (VA / VOSTEN), Donghua (VCN / Chinois) |
-| animoflix.js | 2 | À enrichir | Catalogue, Derniers episodes |
+| animoflix.js | 7 | Correct | Catalogue, Derniers épisodes, En cours, Version française, VOSTFR |
 | beeg.js | 12 | Correct | Tendances, Jeunes (18+), MILF, Gros seins, Gros fessiers |
 | cinetimes.js | 8 | Correct | Sélection de la semaine, Les plus populaires, Séries TV, Populaires sur YouTube, Films comiques |
 | coflix.js | 8 | Correct | Films, Séries, Animes, Films — Action, Films — Comédie |
@@ -29,4 +29,4 @@
 | xhamster.js | 3 | À enrichir | Les plus récentes, Les meilleures, Tendances |
 | xvideos.js | 4 | Correct | Nouveautés, Les meilleures, Amateur, Anal |
 
-Priorité suivante : animoflix.js, xhamster.js.
+Priorité suivante : xhamster.js.
