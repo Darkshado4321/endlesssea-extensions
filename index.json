@@ -3,7 +3,7 @@
   "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 231,
+  "version": 232,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -68,14 +68,14 @@
     {
       "id": "dev.endlesssea.ext.animoflix",
       "name": "AnimoFlix",
-      "version": 14,
-      "versionName": "2.1.0",
+      "version": 15,
+      "versionName": "2.1.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
-      "sha256": "5a5bc49ec7ec5c0b77b9e0dc8cd8b5c9a4fefdf617fa6613496cdf21b2141833",
-      "size": 33485,
+      "sha256": "54cbd81a2497ce7181bf073df4ab0bd105c803989b556b48158e3b0a534dce1f",
+      "size": 34092,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
       "languages": [
         "fr"
@@ -226,14 +226,14 @@
     {
       "id": "dev.endlesssea.ext.frembed",
       "name": "Frembed",
-      "version": 7,
-      "versionName": "2.1.0",
+      "version": 8,
+      "versionName": "2.1.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
-      "sha256": "f71d5692a9137b6017c4b18f43a73beff673d544f0e3b7efb60bb409b4090b4f",
-      "size": 37746,
+      "sha256": "44ab6317df70d4471f06498f4f007d5f8c4c0ab1f86431ff4448b11c93c72cfe",
+      "size": 38256,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
       "languages": [
         "fr"
@@ -552,14 +552,14 @@
     {
       "id": "dev.endlesssea.ext.pornone",
       "name": "PornOne",
-      "version": 11,
-      "versionName": "2.1.0",
+      "version": 12,
+      "versionName": "2.1.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
-      "sha256": "2be536a62d548ea9fbf8bc81a3b19b8bf814b0d21eff10675f83151d2e5d7039",
-      "size": 30882,
+      "sha256": "125f5f3e618d9af0a16f092e6982354fc8b56514c48dadf236cb7b43a187a959",
+      "size": 31404,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
       "languages": [
         "en"
@@ -610,14 +610,14 @@
     {
       "id": "dev.endlesssea.ext.vostfree",
       "name": "VostFree",
-      "version": 14,
-      "versionName": "2.1.0",
+      "version": 15,
+      "versionName": "2.1.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.js",
-      "sha256": "4399d430010a904ae12140931c8c4e80e894dd108caf2085e6c101735dfeaaf8",
-      "size": 33060,
+      "sha256": "0b883fbc7f0626e0c729f45521a35550c7c81d095ae202fbe4a15151dec2e397",
+      "size": 33571,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png",
       "languages": [
         "fr"
@@ -789,14 +789,14 @@
     {
       "id": "dev.endlesssea.ext.cinetimes",
       "name": "Cinetimes",
-      "version": 2,
-      "versionName": "1.1.0",
+      "version": 3,
+      "versionName": "1.1.1",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cinetimes.js",
-      "sha256": "dfbb07939e6563baf53512fd4d460355e87e6ba1afd80d52dfdc0f9f0d654481",
-      "size": 30455,
+      "sha256": "ee3d6f0ecbb9baa78dad49119f7bb4ba2965b10120844f55c28de28a710f82ef",
+      "size": 30913,
       "languages": [
         "fr"
       ],

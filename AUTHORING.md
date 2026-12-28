@@ -43,4 +43,9 @@ Un brouillon n'est jamais ajouté automatiquement à `index.json`. Il faut d'abo
 7. vérifier les réglages de personnalisation ;
 8. passer la validation et les tests dans l'application.
 
+Pour une source qui expose de nombreuses rubriques, ajouter de préférence un réglage
+`MULTI_LIST` nommé `hidden_catalogs`. `categories()` doit alors retirer les titres
+sélectionnés sans modifier leurs clés ni fabriquer de routes. L'audit
+`node tools/audit_catalogs.js` indique quelles extensions proposent déjà ce réglage.
+
 Le générateur réduit les erreurs de structure, mais ne remplace jamais l'analyse du site.

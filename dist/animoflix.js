@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
+// @manifest {"id":"dev.endlesssea.ext.animoflix","name":"AnimoFlix","version":15,"versionName":"2.1.1","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes en VF et VOSTFR depuis AnimoFlix","en":"Anime in French and subtitled from AnimoFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png","sourceUrl":"https://animoflix.to"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -578,16 +578,21 @@ function slugOf(url) {
 // ---------------------------------------------------------------------
 // 1. Rubriques
 // ---------------------------------------------------------------------
+const ANIMOFLIX_CATALOGS = [
+  { key: "catalogue", title: "Catalogue" },
+  { key: "nouveautes", title: "Derniers épisodes" },
+  { key: "ongoing", title: "En cours" },
+  { key: "vf", title: "Version française" },
+  { key: "vostfr", title: "VOSTFR" },
+  { key: "films", title: "Films" },
+  { key: "series", title: "Séries" },
+];
+
 async function categories() {
-  return [
-    { key: "catalogue", title: "Catalogue" },
-    { key: "nouveautes", title: "Derniers épisodes" },
-    { key: "ongoing", title: "En cours" },
-    { key: "vf", title: "Version française" },
-    { key: "vostfr", title: "VOSTFR" },
-    { key: "films", title: "Films" },
-    { key: "series", title: "Séries" },
-  ];
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return ANIMOFLIX_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 // ---------------------------------------------------------------------
@@ -872,6 +877,15 @@ async function loadLinks(payloadJson) {
   return out;
 }
 
+
+async function settings() {
+  return [{
+    key: "hidden_catalogs", title: "Catalogues masqués",
+    summary: "Choisir les rubriques à ne pas afficher",
+    type: "MULTI_LIST", defaultValue: "",
+    options: ANIMOFLIX_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+  }];
+}
 
 // =====================================================================
 // EXPORT GLOBAL EXPLICITE — ne pas retirer.

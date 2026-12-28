@@ -17,10 +17,17 @@ async function categoriesOf(file) {
     'typeof categories === "function" ? categories() : []',
     context,
   );
-  return Array.from(raw || [], (row) => ({
-    key: String(row.key || ""),
-    title: String(row.title || ""),
-  }));
+  const rawSettings = await vm.runInContext(
+    'typeof settings === "function" ? settings() : []',
+    context,
+  );
+  return {
+    categories: Array.from(raw || [], (row) => ({
+      key: String(row.key || ""),
+      title: String(row.title || ""),
+    })),
+    settings: Array.from(rawSettings || [], (row) => String(row.key || "")).filter(Boolean),
+  };
 }
 
 (async () => {
@@ -30,10 +37,19 @@ async function categoriesOf(file) {
   const rows = [];
   for (const name of files) {
     try {
-      const categories = await categoriesOf(path.join("dist", name));
-      rows.push({ name, categories, needsEnrichment: categories.length < 4 });
+      const result = await categoriesOf(path.join("dist", name));
+      rows.push({
+        name,
+        categories: result.categories,
+        settings: result.settings,
+        customizableCatalogs: result.settings.includes("hidden_catalogs"),
+        needsEnrichment: result.categories.length < 4,
+      });
     } catch (error) {
-      rows.push({ name, categories: [], needsEnrichment: true, error: String(error) });
+      rows.push({
+        name, categories: [], settings: [], customizableCatalogs: false,
+        needsEnrichment: true, error: String(error),
+      });
     }
   }
   if (process.argv.includes("--json")) {
@@ -41,12 +57,12 @@ async function categoriesOf(file) {
     return;
   }
   console.log("# Audit des catalogues\n");
-  console.log("| Extension | Rubriques | État | Exemples |");
-  console.log("|---|---:|---|---|");
+  console.log("| Extension | Rubriques | Masquables | État | Exemples |");
+  console.log("|---|---:|:---:|---|---|");
   for (const row of rows) {
     const state = row.error ? "Erreur" : row.needsEnrichment ? "À enrichir" : "Correct";
     const examples = row.categories.slice(0, 5).map((c) => c.title).join(", ");
-    console.log(`| ${row.name} | ${row.categories.length} | ${state} | ${examples} |`);
+    console.log(`| ${row.name} | ${row.categories.length} | ${row.customizableCatalogs ? "Oui" : "Non"} | ${state} | ${examples} |`);
   }
   const poor = rows.filter((row) => row.needsEnrichment).map((row) => row.name);
   console.log(`\nPriorité suivante : ${poor.join(", ") || "aucune"}.`);

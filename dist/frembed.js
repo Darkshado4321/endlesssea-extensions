@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.frembed","name":"Frembed","version":7,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)","en":"Movies and series in French from Frembed"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png","sourceUrl":"https://frembed.rest"}
+// @manifest {"id":"dev.endlesssea.ext.frembed","name":"Frembed","version":8,"versionName":"2.1.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)","en":"Movies and series in French from Frembed"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png","sourceUrl":"https://frembed.rest"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -607,7 +607,10 @@ const FREMBED_CATALOGS = [
 ];
 
 async function categories() {
-  return FREMBED_CATALOGS.map((catalog) => ({ key: catalog.key, title: catalog.title }));
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return FREMBED_CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 /** Catalogue TMDB filtré par disponibilité réelle chez Frembed. */
@@ -980,6 +983,15 @@ async function loadLinks(payloadJson) {
   return out;
 }
 
+
+async function settings() {
+  return [{
+    key: "hidden_catalogs", title: "Catalogues masqués",
+    summary: "Choisir les rubriques à ne pas afficher",
+    type: "MULTI_LIST", defaultValue: "",
+    options: FREMBED_CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+  }];
+}
 
 // =====================================================================
 // EXPORT GLOBAL EXPLICITE — ne pas retirer.

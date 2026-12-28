@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.cinetimes","name":"Cinetimes","version":2,"versionName":"1.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films du domaine public et libres de droits, lus depuis Internet Archive","en":"Public-domain and freely licensed films, served from the Internet Archive"},"nsfw":false,"sourceUrl":"https://cinetimes.org"}
+// @manifest {"id":"dev.endlesssea.ext.cinetimes","name":"Cinetimes","version":3,"versionName":"1.1.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films du domaine public et libres de droits, lus depuis Internet Archive","en":"Public-domain and freely licensed films, served from the Internet Archive"},"nsfw":false,"sourceUrl":"https://cinetimes.org"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -555,7 +555,10 @@ const CATALOGS = [
 ];
 
 async function categories() {
-  return CATALOGS.map((catalog) => ({ key: catalog.key, title: catalog.title }));
+  const hidden = new Set(String(typeof setting === "function" ? setting("hidden_catalogs", "") : "")
+    .split(",").map((value) => value.trim()).filter(Boolean));
+  return CATALOGS.filter((catalog) => !hidden.has(catalog.title))
+    .map((catalog) => ({ key: catalog.key, title: catalog.title }));
 }
 
 // ---------------------------------------------------------------------
@@ -740,7 +743,12 @@ async function loadLinks(payloadJson) {
 }
 
 async function settings() {
-  return [];
+  return [{
+    key: "hidden_catalogs", title: "Catalogues masqués",
+    summary: "Choisir les rubriques à ne pas afficher",
+    type: "MULTI_LIST", defaultValue: "",
+    options: CATALOGS.map((catalog) => catalog.title), category: "Catalogues",
+  }];
 }
 
 globalThis.categories = categories;
