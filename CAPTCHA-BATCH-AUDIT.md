@@ -21,6 +21,8 @@ Le dépôt officiel reçoit les extensions vérifiées de la tâche Drive :
 - **YouPerv 0.2.0** : MP4 HTTP 206 ;
 - **YesPorn 0.2.0** : trois qualités signées HTTP 206, alternatives expirées filtrées ;
 - **Xozilla 0.2.0** : quatre MP4 HTTP 206, médias publicitaires adtng exclus ;
+- **Porn.com 0.2.0** : catalogue, recherche et fiche validés, HLS et MP4 HTTP 206 ;
+- **XNXX 0.2.0** : catalogue Best, recherche et fiche validés, HLS et MP4 HTTP 206 ;
 - **HQPorner 2.1.0** : correction de la propagation du défi anti-robot vers la WebView.
 
 Les autres extensions du lot CAPTCHA restent dans le canal expérimental de

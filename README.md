@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v224** ;
-- **46 entrées** : 45 sources de catalogue et un pack d’extracteurs ;
-- **31 sources adultes**, masquées selon les réglages de l’application ;
+- index **v253** ;
+- **48 entrées** : 47 sources de catalogue et un pack d’extracteurs ;
+- **33 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -49,6 +49,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Noodle Magazine 🔞 | `dev.endlesssea.ext.noodlemagazine` | 2.0.0 (11) | en | MOVIE |
 | Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.7.0 (9) | fr | — |
 | PornHat 🔞 | `dev.endlesssea.ext.pornhat` | 0.2.0 (2) | en | MOVIE |
+| Porn.com 🔞 | `dev.endlesssea.ext.porncom` | 0.2.0 (2) | en | MOVIE |
 | Pornhub 🔞 | `dev.endlesssea.ext.pornhub` | 2.0.0 (10) | en | MOVIE |
 | PornDig 🔞 | `dev.endlesssea.ext.porndig` | 0.2.0 (2) | en | MOVIE |
 | RedTube 🔞 | `dev.endlesssea.ext.redtube` | 0.2.0 (2) | fr | MOVIE |
@@ -63,6 +64,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | XalaFlix (Purstream) | `dev.endlesssea.ext.xalaflix` | 2.0.0 (10) | fr | MOVIE, SERIES, ANIME |
 | xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.1.0 (7) | en | MOVIE |
 | Xozilla 🔞 | `dev.endlesssea.ext.xozilla` | 0.2.0 (2) | en | MOVIE |
+| XNXX 🔞 | `dev.endlesssea.ext.xnxx` | 0.2.0 (2) | en | MOVIE |
 | XVideos 🔞 | `dev.endlesssea.ext.xvideos` | 2.0.0 (11) | en | MOVIE |
 | YouJizz 🔞 | `dev.endlesssea.ext.youjizz` | 0.2.0 (2) | en | MOVIE |
 | Cinetimes | `dev.endlesssea.ext.cinetimes` | 1.0.0 (1) | fr | MOVIE |

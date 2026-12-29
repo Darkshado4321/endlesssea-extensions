@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 252,
+  "version": 253,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -724,6 +724,35 @@
       "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
     },
     {
+      "id": "dev.endlesssea.ext.porncom",
+      "name": "Porn.com",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porncom.js",
+      "sha256": "929f3d396dd798e1cfbb72b8b97344f41bd6a420a8aa2a7cb5e58c96516eb2dd",
+      "size": 79933,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Porn.com (18+) vérifié : catalogue, recherche, fiche et flux HLS/MP4 directs téléchargeables.",
+        "en": "Porn.com (18+) verified: catalog, search, details, and downloadable direct HLS/MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porn.com"
+    },
+    {
       "id": "dev.endlesssea.ext.porndig",
       "name": "PornDig",
       "version": 2,
@@ -1191,6 +1220,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://xhamster.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.xnxx",
+      "name": "XNXX",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xnxx.js",
+      "sha256": "af8c408970b6b95c7570ad15b880c5aa0e779b3a97f8e83440118a5923375381",
+      "size": 79787,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.xnxx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XNXX (18+) vérifié : catalogue Best, recherche, fiche et flux HLS/MP4 directs téléchargeables.",
+        "en": "XNXX (18+) verified: Best catalog, search, details, and downloadable direct HLS/MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.xnxx.com"
     },
     {
       "id": "dev.endlesssea.ext.xozilla",
