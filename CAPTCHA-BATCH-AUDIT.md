@@ -17,6 +17,7 @@ Le dépôt officiel reçoit les extensions vérifiées de la tâche Drive :
 - **PornDig 0.2.0** : cartes illustrées corrigées et dix MP4 HTTP 206 ;
 - **RedTube 0.2.0** : douze MP4 HTTP 206 ;
 - **Tube8 0.2.0** : douze MP4 HTTP 206 ;
+- **Sxyprn 0.2.0** : titres et genres nettoyés, résolution CDN bornée et MP4 HTTP 206 ;
 - **HQPorner 2.1.0** : correction de la propagation du défi anti-robot vers la WebView.
 
 Les autres extensions du lot CAPTCHA restent dans le canal expérimental de

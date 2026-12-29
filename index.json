@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 248,
+  "version": 249,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -925,6 +925,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://rule34video.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.sxyprn",
+      "name": "Sxyprn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sxyprn.js",
+      "sha256": "3fadb29db24a5216fc9f2037af1582ccb067b57d12e648d8837bf13d17a07c2c",
+      "size": 80626,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sxyprn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Sxyprn (18+) vérifié : catalogue, recherche, métadonnées nettoyées et flux MP4 CDN.",
+        "en": "Sxyprn (18+) verified: catalog, search, cleaned metadata, and CDN MP4 playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://sxyprn.com"
     },
     {
       "id": "dev.endlesssea.ext.thumbzilla",
