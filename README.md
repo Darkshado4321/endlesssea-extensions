@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v256** ;
-- **51 entrées** : 50 sources de catalogue et un pack d’extracteurs ;
-- **36 sources adultes**, masquées selon les réglages de l’application ;
+- index **v257** ;
+- **54 entrées** : 53 sources de catalogue et un pack d’extracteurs ;
+- **39 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -27,6 +27,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | AnySex 🔞 | `dev.endlesssea.ext.anysex` | 0.2.0 (2) | fr | MOVIE |
 | DrTuber 🔞 | `dev.endlesssea.ext.drtuber` | 0.2.0 (2) | en | MOVIE |
 | Sxyprn 🔞 | `dev.endlesssea.ext.sxyprn` | 0.2.0 (2) | en | MOVIE |
+| Txxx 🔞 | `dev.endlesssea.ext.txxx` | 0.2.0 (2) | en | MOVIE |
 | Thumbzilla 🔞 | `dev.endlesssea.ext.thumbzilla` | 0.2.0 (2) | en | MOVIE |
 | YesPorn 🔞 | `dev.endlesssea.ext.yesporn` | 0.2.0 (2) | en | MOVIE |
 | YouPerv 🔞 | `dev.endlesssea.ext.youperv` | 0.2.0 (2) | en | MOVIE |
@@ -39,6 +40,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Frembed | `dev.endlesssea.ext.frembed` | 2.0.0 (6) | fr | MOVIE, SERIES |
 | French-Stream | `dev.endlesssea.ext.frenchstream` | 2.0.1 (13) | fr | MOVIE, SERIES, ANIME |
 | FullPorner 🔞 | `dev.endlesssea.ext.fullporner` | 0.2.0 (2) | en | MOVIE |
+| HClips 🔞 | `dev.endlesssea.ext.hclips` | 0.2.0 (2) | en | MOVIE |
+| Hotmovs 🔞 | `dev.endlesssea.ext.hotmovs` | 0.2.0 (2) | en | MOVIE |
 | HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |
 | Hentai VostFR 🔞 | `dev.endlesssea.ext.hentaivostfr` | 2.0.0 (9) | fr | ANIME |
 | Javtiful 🔞 | `dev.endlesssea.ext.javtiful` | 0.2.0 (2) | en | MOVIE |

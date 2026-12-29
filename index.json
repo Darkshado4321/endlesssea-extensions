@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 256,
+  "version": 257,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -459,6 +459,35 @@
       "sourceUrl": "https://fullporner.com"
     },
     {
+      "id": "dev.endlesssea.ext.hclips",
+      "name": "HClips",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hclips.js",
+      "sha256": "31753bad66e84c9b71a9791dfdd982a3047d9b998049de8f8dd4a9de5879ed34",
+      "size": 84333,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hclips.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HClips (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "HClips (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hclips.com"
+    },
+    {
       "id": "dev.endlesssea.ext.hdss",
       "name": "HDSS (French-Stream)",
       "version": 8,
@@ -545,6 +574,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://hentai-vostfr.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hotmovs",
+      "name": "Hotmovs",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hotmovs.js",
+      "sha256": "29d809d91ca91f1a1f9e98246d9aa848f5c5dd46a839b4848b1473c5785f3d77",
+      "size": 84351,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hotmovs.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Hotmovs (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "Hotmovs (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hotmovs.com"
     },
     {
       "id": "dev.endlesssea.ext.hqporner",
@@ -1099,6 +1157,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.tube8.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.txxx",
+      "name": "Txxx",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/txxx.js",
+      "sha256": "5fce2741dc9c536638c70e4991a47a2e59b354130036f46d2c8a80f025035188",
+      "size": 84328,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=txxx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Txxx (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "Txxx (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://txxx.com"
     },
     {
       "id": "dev.endlesssea.ext.vostfree",
