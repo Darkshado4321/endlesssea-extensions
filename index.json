@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 241,
+  "version": 242,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -693,6 +693,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://pornone.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.redgifs",
+      "name": "Redgifs",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/redgifs.js",
+      "sha256": "1994981a33261dd1be402b6853b555dfe42de16822d24ec36b702b217fb8e1c8",
+      "size": 79988,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.redgifs.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "RedGIFs (18+) vérifié de bout en bout le 2026-10-04 : API, recherche, fiche et lecture HD/SD.",
+        "en": "RedGIFs (18+) verified end to end on 2026-10-04: API, search, details, and HD/SD playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.redgifs.com"
     },
     {
       "id": "dev.endlesssea.ext.rule34video",
