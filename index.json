@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 246,
+  "version": 247,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -94,6 +94,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://animoflix.to"
+    },
+    {
+      "id": "dev.endlesssea.ext.anysex",
+      "name": "AnySex",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anysex.js",
+      "sha256": "0944191bf3d8fe102b7cc5bd30ba667587bc9a637a65381b78a35d27e985b2af",
+      "size": 84081,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fr.anysex.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "AnySex (18+) vérifié : catalogue, recherche, fiche et cinq flux MP4 directs.",
+        "en": "AnySex (18+) verified: catalog, search, details, and five direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fr.anysex.com"
     },
     {
       "id": "dev.endlesssea.ext.beeg",
@@ -222,6 +251,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://www.cpasmieux.is"
+    },
+    {
+      "id": "dev.endlesssea.ext.drtuber",
+      "name": "DrTuber",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/drtuber.js",
+      "sha256": "73423b6e78f8ad8b843375df455ac964d3dada6a8f595ea1ec6d9d6c06f42879",
+      "size": 84106,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.drtuber.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "DrTuber (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "DrTuber (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.drtuber.com"
     },
     {
       "id": "dev.endlesssea.ext.eporner",
@@ -811,6 +869,35 @@
       "sourceUrl": "https://rule34video.com"
     },
     {
+      "id": "dev.endlesssea.ext.thumbzilla",
+      "name": "Thumbzilla",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/thumbzilla.js",
+      "sha256": "0cddf3b54e5a2d340f76373cfb043e10cb6fe41a9af6f98664daca0b3afb03b4",
+      "size": 84160,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.thumbzilla.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Thumbzilla (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "Thumbzilla (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.thumbzilla.com"
+    },
+    {
       "id": "dev.endlesssea.ext.trendyporn",
       "name": "TrendyPorn",
       "version": 10,
@@ -1046,6 +1133,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.youjizz.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.youporn",
+      "name": "YouPorn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/youporn.js",
+      "sha256": "5cc1b2993fc56e19166f60b57c0dae58ae865c68a239b27b79ed153d83dccb60",
+      "size": 84118,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.youporn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "YouPorn (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "YouPorn (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.youporn.com"
     }
   ],
   "channel": "STABLE",

@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **35 entrées** : 34 sources de catalogue et un pack d’extracteurs ;
-- **20 sources adultes**, masquées selon les réglages de l’application ;
+- **39 entrées** : 38 sources de catalogue et un pack d’extracteurs ;
+- **24 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -24,6 +24,10 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | ADKami | `dev.endlesssea.ext.adkami` | 2.0.1 (13) | fr | ANIME, SERIES |
 | Anime-Sama | `dev.endlesssea.ext.animesama` | 2.0.0 (17) | fr | ANIME, MOVIE |
 | AnimoFlix | `dev.endlesssea.ext.animoflix` | 2.0.1 (13) | fr | ANIME, SERIES |
+| AnySex 🔞 | `dev.endlesssea.ext.anysex` | 0.2.0 (2) | fr | MOVIE |
+| DrTuber 🔞 | `dev.endlesssea.ext.drtuber` | 0.2.0 (2) | en | MOVIE |
+| Thumbzilla 🔞 | `dev.endlesssea.ext.thumbzilla` | 0.2.0 (2) | en | MOVIE |
+| YouPorn 🔞 | `dev.endlesssea.ext.youporn` | 0.2.0 (2) | en | MOVIE |
 | Beeg 🔞 | `dev.endlesssea.ext.beeg` | 1.0.0 (1) | en | MOVIE |
 | Coflix | `dev.endlesssea.ext.coflix` | 2.0.0 (16) | fr | MOVIE, SERIES, ANIME |
 | CpasMieux | `dev.endlesssea.ext.cpasmieux` | 1.7.0 (16) | fr | MOVIE, SERIES, ANIME |
