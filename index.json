@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 249,
+  "version": 250,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -700,21 +700,21 @@
     {
       "id": "dev.endlesssea.pack.extractors",
       "name": "Pack Extracteurs",
-      "version": 8,
-      "versionName": "1.6.0",
+      "version": 9,
+      "versionName": "1.7.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "293f80584a10456c3619e7ea55296593fbb88ce4e1cc38eda90c161ea5c63a1a",
-      "size": 59075,
+      "sha256": "f57edd4853a55c43f8ec419576b27f31ed152a30047db44264a2ac1a77e9ebe6",
+      "size": 59001,
       "languages": [
         "fr"
       ],
       "types": [],
       "description": {
-        "fr": "44 extracteurs intégrés au registre partagé : les sources leur délèguent automatiquement les lecteurs hébergés, avec repli sur les extracteurs natifs.",
-        "en": "44 extractors integrated into the shared registry: sources automatically delegate hosted players to them, with built-in extractor fallback."
+        "fr": "44 extracteurs intégrés au registre partagé, utilisables pour la lecture et le téléchargement MP4/HLS/DASH avec repli natif.",
+        "en": "44 shared-registry extractors for MP4/HLS/DASH playback and downloads, with built-in fallback."
       },
       "author": {
         "name": "Darkshado4321",

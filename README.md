@@ -45,7 +45,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Movix | `dev.endlesssea.ext.movix` | 2.0.1 (14) | fr | MOVIE, SERIES, ANIME |
 | MuiFlix | `dev.endlesssea.ext.muiflix` | 2.0.0 (5) | fr | MOVIE, SERIES, ANIME |
 | Noodle Magazine 🔞 | `dev.endlesssea.ext.noodlemagazine` | 2.0.0 (11) | en | MOVIE |
-| Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.6.0 (8) | fr | — |
+| Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.7.0 (9) | fr | — |
 | PornHat 🔞 | `dev.endlesssea.ext.pornhat` | 0.2.0 (2) | en | MOVIE |
 | Pornhub 🔞 | `dev.endlesssea.ext.pornhub` | 2.0.0 (10) | en | MOVIE |
 | PornDig 🔞 | `dev.endlesssea.ext.porndig` | 0.2.0 (2) | en | MOVIE |
