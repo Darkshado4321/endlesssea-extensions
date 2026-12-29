@@ -133,6 +133,9 @@ for same_details in detail_fingerprints.values():
 pack = ROOT / "dist" / "extractors-pack.js"
 if pack.is_file():
     source = pack.read_text(encoding="utf-8")
+    extractor_lines = re.findall(r"^\s*//\s*@extractors\s+(\[.+\])\s*$", source, re.MULTILINE)
+    if len(extractor_lines) > 1:
+        fail(f"extractors-pack.js: {len(extractor_lines)} lignes @extractors concurrentes")
     match = re.search(r"^\s*//\s*@extractors\s+(\[.+\])\s*$", source, re.MULTILINE)
     if not match:
         fail("extractors-pack.js: ligne @extractors absente")
@@ -144,8 +147,8 @@ if pack.is_file():
             descriptors = []
         names = [item.get("name") for item in descriptors if isinstance(item, dict)]
         hosts = [host for item in descriptors if isinstance(item, dict) for host in item.get("hosts", [])]
-        if len(descriptors) < 40:
-            fail(f"extractors-pack.js: 40 extracteurs attendus, {len(descriptors)} trouvés")
+        if len(descriptors) != 44:
+            fail(f"extractors-pack.js: 44 extracteurs attendus, {len(descriptors)} trouvés")
         if len(names) != len(set(names)):
             fail("extractors-pack.js: noms d'extracteurs dupliqués")
         if len(hosts) != len(set(hosts)):

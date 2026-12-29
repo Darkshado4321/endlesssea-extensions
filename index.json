@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 244,
+  "version": 245,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -613,21 +613,21 @@
     {
       "id": "dev.endlesssea.pack.extractors",
       "name": "Pack Extracteurs",
-      "version": 7,
-      "versionName": "1.5.0",
+      "version": 8,
+      "versionName": "1.6.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
-      "sha256": "d18fb1d409840f5480dfe838fe5ad13fcc7c9793df1329ca782f5be66d9ee2a5",
-      "size": 64930,
+      "sha256": "293f80584a10456c3619e7ea55296593fbb88ce4e1cc38eda90c161ea5c63a1a",
+      "size": 59075,
       "languages": [
         "fr"
       ],
       "types": [],
       "description": {
-        "fr": "44 extracteurs, dont les serveurs recuperes des extensions Drive (StreamDav, Vido, StreamHide, Embed4Me).",
-        "en": "44 host extractors, including servers recovered from the Drive extension corpus."
+        "fr": "44 extracteurs intégrés au registre partagé : les sources leur délèguent automatiquement les lecteurs hébergés, avec repli sur les extracteurs natifs.",
+        "en": "44 extractors integrated into the shared registry: sources automatically delegate hosted players to them, with built-in extractor fallback."
       },
       "author": {
         "name": "Darkshado4321",

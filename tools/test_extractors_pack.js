@@ -42,6 +42,8 @@ function assert(condition, message) {
 }
 
 (async () => {
+  assert(declared.length === 44, `44 extractors expected, got ${declared.length}`);
+  assert(typeof context.resolveExtractor === "function", "shared resolver is not exported");
   assert(hostsOf("Uqload").includes("uqload.vc"), "Uqload .vc alias missing");
   assert(hostsOf("Voe").includes("derricknationtop.com"), "current VOE aliases missing");
   assert(hostsOf("Smoothpre").includes("vidhigh-play.com"), "current Smoothpre aliases missing");
