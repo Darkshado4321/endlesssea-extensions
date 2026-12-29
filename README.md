@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **43 entrées** : 42 sources de catalogue et un pack d’extracteurs ;
-- **28 sources adultes**, masquées selon les réglages de l’application ;
+- **45 entrées** : 44 sources de catalogue et un pack d’extracteurs ;
+- **30 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -28,6 +28,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | DrTuber 🔞 | `dev.endlesssea.ext.drtuber` | 0.2.0 (2) | en | MOVIE |
 | Sxyprn 🔞 | `dev.endlesssea.ext.sxyprn` | 0.2.0 (2) | en | MOVIE |
 | Thumbzilla 🔞 | `dev.endlesssea.ext.thumbzilla` | 0.2.0 (2) | en | MOVIE |
+| YesPorn 🔞 | `dev.endlesssea.ext.yesporn` | 0.2.0 (2) | en | MOVIE |
+| YouPerv 🔞 | `dev.endlesssea.ext.youperv` | 0.2.0 (2) | en | MOVIE |
 | YouPorn 🔞 | `dev.endlesssea.ext.youporn` | 0.2.0 (2) | en | MOVIE |
 | Beeg 🔞 | `dev.endlesssea.ext.beeg` | 1.0.0 (1) | en | MOVIE |
 | Coflix | `dev.endlesssea.ext.coflix` | 2.0.0 (16) | fr | MOVIE, SERIES, ANIME |

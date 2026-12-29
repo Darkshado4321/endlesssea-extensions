@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 250,
+  "version": 251,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -1222,6 +1222,35 @@
       "sourceUrl": "https://www.xvideos.com"
     },
     {
+      "id": "dev.endlesssea.ext.yesporn",
+      "name": "Yesporn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/yesporn.js",
+      "sha256": "59b33513ab5387eefc44e0de27224292488d61b8775938a1c3994920b17e7236",
+      "size": 79875,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=yesporn.vip&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Yesporn (18+) vérifié : catalogue, recherche, fiche et trois qualités MP4.",
+        "en": "Yesporn (18+) verified: catalog, search, details, and three MP4 qualities."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://yesporn.vip"
+    },
+    {
       "id": "dev.endlesssea.ext.youjizz",
       "name": "YouJizz",
       "version": 2,
@@ -1249,6 +1278,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.youjizz.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.youperv",
+      "name": "Youperv",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/youperv.js",
+      "sha256": "bab08d28502265d5074a2692aa303ed9983b1a554e751b3eeafa6b4c5d6dcd04",
+      "size": 79755,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=youperv.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Youperv (18+) vérifié : catalogue, recherche, fiche et un flux MP4.",
+        "en": "Youperv (18+) verified: catalog, search, details, and one MP4 stream."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://youperv.com"
     },
     {
       "id": "dev.endlesssea.ext.youporn",
