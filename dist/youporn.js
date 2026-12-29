@@ -783,6 +783,7 @@ async function movieBoxLinks(pageUrl, info) {
 
 async function load(url) {
   // Validation directe complète : catalogue, recherche, fiche et médias.
+  if (SITE.id === "dev.endlesssea.ext.youporn") log("fiche youporn");
   const pageUrl = absUrl(url);
   if (SITE.m3uUrl) {
     const m = /\/channel\/(\d+)/.exec(pageUrl);
