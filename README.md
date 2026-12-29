@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v254** ;
-- **49 entrées** : 48 sources de catalogue et un pack d’extracteurs ;
-- **34 sources adultes**, masquées selon les réglages de l’application ;
+- index **v255** ;
+- **50 entrées** : 49 sources de catalogue et un pack d’extracteurs ;
+- **35 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -66,6 +66,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.1.0 (7) | en | MOVIE |
 | Xozilla 🔞 | `dev.endlesssea.ext.xozilla` | 0.2.0 (2) | en | MOVIE |
 | XNXX 🔞 | `dev.endlesssea.ext.xnxx` | 0.2.0 (2) | en | MOVIE |
+| XFantazy 🔞 | `dev.endlesssea.ext.xfantazy` | 0.2.0 (2) | en | MOVIE |
 | XVideos 🔞 | `dev.endlesssea.ext.xvideos` | 2.0.0 (11) | en | MOVIE |
 | YouJizz 🔞 | `dev.endlesssea.ext.youjizz` | 0.2.0 (2) | en | MOVIE |
 | Cinetimes | `dev.endlesssea.ext.cinetimes` | 1.0.0 (1) | fr | MOVIE |

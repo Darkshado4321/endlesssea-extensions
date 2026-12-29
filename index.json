@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 254,
+  "version": 255,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -1220,6 +1220,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://purstream.wiki"
+    },
+    {
+      "id": "dev.endlesssea.ext.xfantazy",
+      "name": "XFantazy",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xfantazy.js",
+      "sha256": "6ef56e87ee4f67965ce6201f1fee14cee80763881579f83f669a5966e87dc56e",
+      "size": 81765,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=x-fantazy.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XFantazy (18+) vérifié : catalogue, recherche, fiche et MP4 360p obtenu par l’API officielle avec jeton client.",
+        "en": "XFantazy (18+) verified: catalog, search, details, and 360p MP4 retrieved through the official API with a client token."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://x-fantazy.com"
     },
     {
       "id": "dev.endlesssea.ext.xhamster",
