@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v259** ;
-- **58 entrées** : 57 sources de catalogue et un pack d’extracteurs ;
-- **43 sources adultes**, masquées selon les réglages de l’application ;
+- index **v260** ;
+- **60 entrées** : 59 sources de catalogue et un pack d’extracteurs ;
+- **45 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -38,10 +38,12 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Coflix | `dev.endlesssea.ext.coflix` | 2.0.0 (16) | fr | MOVIE, SERIES, ANIME |
 | CpasMieux | `dev.endlesssea.ext.cpasmieux` | 1.7.0 (16) | fr | MOVIE, SERIES, ANIME |
 | EPorner 🔞 | `dev.endlesssea.ext.eporner` | 2.0.0 (9) | en | MOVIE |
+| ePawg 🔞 | `dev.endlesssea.ext.epawg` | 0.2.0 (2) | en | MOVIE |
 | EFukt 🔞 | `dev.endlesssea.ext.efukt` | 0.2.0 (2) | en | MOVIE |
 | Frembed | `dev.endlesssea.ext.frembed` | 2.0.0 (6) | fr | MOVIE, SERIES |
 | French-Stream | `dev.endlesssea.ext.frenchstream` | 2.0.1 (13) | fr | MOVIE, SERIES, ANIME |
 | FullPorner 🔞 | `dev.endlesssea.ext.fullporner` | 0.2.0 (2) | en | MOVIE |
+| GFsVids 🔞 | `dev.endlesssea.ext.gfsvids` | 0.2.0 (2) | en | MOVIE |
 | HClips 🔞 | `dev.endlesssea.ext.hclips` | 0.2.0 (2) | en | MOVIE |
 | Hotmovs 🔞 | `dev.endlesssea.ext.hotmovs` | 0.2.0 (2) | en | MOVIE |
 | HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |

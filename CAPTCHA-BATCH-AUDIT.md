@@ -20,6 +20,8 @@ Le dépôt officiel reçoit les extensions vérifiées de la tâche Drive :
 - **Sxyprn 0.2.0** : titres et genres nettoyés, résolution CDN bornée et MP4 HTTP 206 ;
 - **YouPerv 0.2.0** : MP4 HTTP 206 ;
 - **YesPorn 0.2.0** : trois qualités signées HTTP 206, alternatives expirées filtrées ;
+- **ePawg 0.2.0** : MP4 signé HTTP 206 ;
+- **GFsVids 0.2.0** : MP4 HTTP 206 ;
 - **UnusualPornX 0.2.0** : trois MP4 signés HTTP 206 ;
 - **Porn00 0.2.0** : deux MP4 signés HTTP 206, publicités exclues ;
 - **SexU 0.2.0** : MP4 480p HTTP 206 ;
