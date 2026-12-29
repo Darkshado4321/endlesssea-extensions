@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **34 entrées** : 33 sources de catalogue et un pack d’extracteurs ;
-- **19 sources adultes**, masquées selon les réglages de l’application ;
+- **35 entrées** : 34 sources de catalogue et un pack d’extracteurs ;
+- **20 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |

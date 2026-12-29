@@ -9,6 +9,7 @@ Le dépôt officiel reçoit les extensions vérifiées de la tâche Drive :
 - **FullPorner 0.2.0** : catalogue, recherche, fiche et trois flux MP4 480p–1080p répondant HTTP 206 ;
 - **Javtiful 0.2.0** : catalogue, recherche, fiche et flux MP4 répondant HTTP 206 ;
 - **YouJizz 0.2.0** : catalogue lazy-load, recherche, fiche et treize flux MP4/HLS vérifiés ;
+- **FreePornVideos 0.2.0** : genres bornés, publicités exclues et deux redirections CDN MP4 vérifiées HTTP 206 ;
 - **HQPorner 2.1.0** : correction de la propagation du défi anti-robot vers la WebView.
 
 Les autres extensions du lot CAPTCHA restent dans le canal expérimental de
