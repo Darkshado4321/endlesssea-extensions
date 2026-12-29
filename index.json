@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 253,
+  "version": 254,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -280,6 +280,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.drtuber.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.efukt",
+      "name": "EFukt",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/efukt.js",
+      "sha256": "a1f167304ce8a37fb68e58f69f6ee2d9d5043598b13b714b7b5be15263b73544",
+      "size": 79936,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=efukt.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "EFukt (18+) vérifié : catalogue, recherche, affiches CSS, fiche et MP4 direct téléchargeable.",
+        "en": "EFukt (18+) verified: catalog, search, CSS posters, details, and downloadable direct MP4."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://efukt.com"
     },
     {
       "id": "dev.endlesssea.ext.eporner",
