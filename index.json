@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 240,
+  "version": 241,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -312,6 +312,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://fs26.lol"
+    },
+    {
+      "id": "dev.endlesssea.ext.fullporner",
+      "name": "FullPorner",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/fullporner.js",
+      "sha256": "e5f29f97775ae40d195ea194bdaa571e5f9be282020f0a846ecdb4727770dfd4",
+      "size": 79901,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fullporner.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "FullPorner (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture MP4.",
+        "en": "FullPorner (18+) verified end to end on 2026-10-04: catalog, search, details, and MP4 playback."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fullporner.com"
     },
     {
       "id": "dev.endlesssea.ext.hdss",

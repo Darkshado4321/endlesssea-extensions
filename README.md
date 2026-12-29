@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **30 entrées** : 29 sources de catalogue et un pack d’extracteurs ;
-- **15 sources adultes**, masquées selon les réglages de l’application ;
+- **31 entrées** : 30 sources de catalogue et un pack d’extracteurs ;
+- **16 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -30,6 +30,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | EPorner 🔞 | `dev.endlesssea.ext.eporner` | 2.0.0 (9) | en | MOVIE |
 | Frembed | `dev.endlesssea.ext.frembed` | 2.0.0 (6) | fr | MOVIE, SERIES |
 | French-Stream | `dev.endlesssea.ext.frenchstream` | 2.0.1 (13) | fr | MOVIE, SERIES, ANIME |
+| FullPorner 🔞 | `dev.endlesssea.ext.fullporner` | 0.2.0 (2) | en | MOVIE |
 | HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |
 | Hentai VostFR 🔞 | `dev.endlesssea.ext.hentaivostfr` | 2.0.0 (9) | fr | ANIME |
 | HeavyR 🔞 | `dev.endlesssea.ext.heavyr` | 0.2.0 (2) | en | MOVIE |
