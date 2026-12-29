@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v258** ;
-- **57 entrées** : 56 sources de catalogue et un pack d’extracteurs ;
-- **42 sources adultes**, masquées selon les réglages de l’application ;
+- index **v259** ;
+- **58 entrées** : 57 sources de catalogue et un pack d’extracteurs ;
+- **43 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -65,6 +65,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Rule34video 🔞 | `dev.endlesssea.ext.rule34video` | 0.2.0 (2) | en | MOVIE |
 | PornOne 🔞 | `dev.endlesssea.ext.pornone` | 2.0.0 (10) | en | MOVIE |
 | TrendyPorn 🔞 | `dev.endlesssea.ext.trendyporn` | 2.0.0 (10) | en | MOVIE |
+| UnusualPornX 🔞 | `dev.endlesssea.ext.unusualpornx` | 0.2.0 (2) | en | MOVIE |
 | VostFree | `dev.endlesssea.ext.vostfree` | 2.0.0 (13) | fr | ANIME, MOVIE, SERIES |
 | WatchHentai 🔞 | `dev.endlesssea.ext.watchhentai` | 2.0.0 (9) | en | ANIME |
 | Wiflix (Flemmix) | `dev.endlesssea.ext.wiflix` | 2.0.1 (13) | fr | MOVIE, SERIES |

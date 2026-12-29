@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 258,
+  "version": 259,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -1273,6 +1273,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://txxx.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.unusualpornx",
+      "name": "UnusualPornX",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/unusualpornx.js",
+      "sha256": "d1d715fc34a6d3ea884dc52099bb607933ef1e096bff10d8d1b2c54c3e263954",
+      "size": 79939,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=unusualpornx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "UnusualPornX (18+) vérifié : catalogue, recherche, fiche et trois MP4 signés HTTP 206.",
+        "en": "UnusualPornX (18+) verified: catalog, search, details, and three HTTP 206 signed MP4 streams."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://unusualpornx.com"
     },
     {
       "id": "dev.endlesssea.ext.vostfree",
