@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **27 entrées** : 26 sources de catalogue et un pack d’extracteurs ;
-- **12 sources adultes**, masquées selon les réglages de l’application ;
+- **30 entrées** : 29 sources de catalogue et un pack d’extracteurs ;
+- **15 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -32,13 +32,16 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | French-Stream | `dev.endlesssea.ext.frenchstream` | 2.0.1 (13) | fr | MOVIE, SERIES, ANIME |
 | HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |
 | Hentai VostFR 🔞 | `dev.endlesssea.ext.hentaivostfr` | 2.0.0 (9) | fr | ANIME |
-| HQPorner 🔞 | `dev.endlesssea.ext.hqporner` | 2.0.0 (12) | en, fr | MOVIE |
+| HeavyR 🔞 | `dev.endlesssea.ext.heavyr` | 0.2.0 (2) | en | MOVIE |
+| HQPorner 🔞 | `dev.endlesssea.ext.hqporner` | 2.1.0 (13) | en, fr | MOVIE |
 | MissAV 🔞 | `dev.endlesssea.ext.missav` | 2.0.0 (11) | ja, en | MOVIE |
 | Movix | `dev.endlesssea.ext.movix` | 2.0.1 (14) | fr | MOVIE, SERIES, ANIME |
 | MuiFlix | `dev.endlesssea.ext.muiflix` | 2.0.0 (5) | fr | MOVIE, SERIES, ANIME |
 | Noodle Magazine 🔞 | `dev.endlesssea.ext.noodlemagazine` | 2.0.0 (11) | en | MOVIE |
 | Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.2.0 (4) | fr | — |
+| PornHat 🔞 | `dev.endlesssea.ext.pornhat` | 0.2.0 (2) | en | MOVIE |
 | Pornhub 🔞 | `dev.endlesssea.ext.pornhub` | 2.0.0 (10) | en | MOVIE |
+| Rule34video 🔞 | `dev.endlesssea.ext.rule34video` | 0.2.0 (2) | en | MOVIE |
 | PornOne 🔞 | `dev.endlesssea.ext.pornone` | 2.0.0 (10) | en | MOVIE |
 | TrendyPorn 🔞 | `dev.endlesssea.ext.trendyporn` | 2.0.0 (10) | en | MOVIE |
 | VostFree | `dev.endlesssea.ext.vostfree` | 2.0.0 (13) | fr | ANIME, MOVIE, SERIES |

@@ -1,0 +1,15 @@
+# Lot CAPTCHA et promotions vérifiées — 2026-10-04
+
+Le dépôt officiel reçoit les extensions vérifiées de la tâche Drive :
+
+- **PornHat 0.2.0** : catalogue, recherche, fiche et playlist HLS adaptative ;
+- **Rule34video 0.2.0** : catalogue, recherche, fiche et quatre flux MP4 signés ;
+- **HeavyR 0.2.0** : 40 cartes, recherche, fiche et deux flux MP4 répondant HTTP 206 ;
+- **HQPorner 2.1.0** : correction de la propagation du défi anti-robot vers la WebView.
+
+Les autres extensions du lot CAPTCHA restent dans le canal expérimental de
+l’itération Drive. Elles ne seront ajoutées à l’index stable qu’après validation
+de la fiche et d’au moins un flux réel.
+
+Le CAPTCHA n’est pas contourné : Endless Sea ouvre la vérification officielle
+dans sa WebView, conserve localement le cookie et rejoue l’opération.

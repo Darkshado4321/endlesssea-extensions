@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":12,"versionName":"2.0.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos HD pour adultes depuis HQPorner (18+)","en":"HD adult videos from HQPorner (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
+// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":13,"versionName":"2.1.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.","en":"HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
@@ -104,7 +104,7 @@ const ES = (function () {
      * « catalogue indisponible : SourceException$CaptchaRequired ».
      */
     isChallenge(e) {
-      return /verification required|CaptchaRequired/i.test(String((e && e.message) || e || ""));
+      return /verification required|CaptchaRequired|__ES_CAPTCHA__:/i.test(String((e && e.message) || e || ""));
     },
 
     async getOrChallenge(url, referer, extra) {
@@ -137,6 +137,9 @@ const ES = (function () {
           body
         );
       if (code !== 403 && code !== 503) return body;
+      if (isChallenge) {
+        throw new Error("__ES_CAPTCHA__:" + (res.finalUrl || url));
+      }
 
       log(
         (isChallenge ? "défi Cloudflare" : "refus HTTP " + code) +

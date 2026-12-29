@@ -1,9 +1,9 @@
 {
   "name": "Endless Sea — dépôt officiel d'extensions",
-  "description": "Catalogue d'extensions francophones pour Endless Sea : French-Stream, Anime-Sama, AnimoFlix, Afterdark, Wiflix, Movix, ADKami, MovieBox, Coflix, Vostfree, XalaFlix, CpasMieux, HentaiVostFR, WatchHentai et Eporner.",
+  "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 236,
+  "version": 240,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -131,6 +131,35 @@
       "networkHosts": [
         "search.externulls.com"
       ]
+    },
+    {
+      "id": "dev.endlesssea.ext.cinetimes",
+      "name": "Cinetimes",
+      "version": 3,
+      "versionName": "1.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cinetimes.js",
+      "sha256": "ee3d6f0ecbb9baa78dad49119f7bb4ba2965b10120844f55c28de28a710f82ef",
+      "size": 30913,
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Films du domaine public et libres de droits, lus depuis Internet Archive et Wikimedia Commons",
+        "en": "Public-domain and freely licensed films, served from the Internet Archive and Wikimedia Commons"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://cinetimes.org",
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321"
+      }
     },
     {
       "id": "dev.endlesssea.ext.coflix",
@@ -315,6 +344,35 @@
       "sourceUrl": "https://french-stream.cv"
     },
     {
+      "id": "dev.endlesssea.ext.heavyr",
+      "name": "HeavyR",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/heavyr.js",
+      "sha256": "64225505c131e77710f48d522a649cc966f7eec0302fef524dd73c4fe828c0f7",
+      "size": 83463,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.heavy-r.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HeavyR — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HeavyR — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.heavy-r.com"
+    },
+    {
       "id": "dev.endlesssea.ext.hentaivostfr",
       "name": "Hentai VostFR",
       "version": 9,
@@ -346,14 +404,14 @@
     {
       "id": "dev.endlesssea.ext.hqporner",
       "name": "HQPorner",
-      "version": 12,
-      "versionName": "2.0.0",
+      "version": 13,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.js",
-      "sha256": "c3bd40ca0a73ceca226cd3f2fa66b22516dc89e156fe95f57cf558947a8dd089",
-      "size": 34416,
+      "sha256": "e46f9f927fb44e3a21fc6e944185ad211347c730f60fa70a30ef9802087e318d",
+      "size": 34617,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png",
       "languages": [
         "en",
@@ -363,8 +421,8 @@
         "MOVIE"
       ],
       "description": {
-        "fr": "Vidéos HD pour adultes depuis HQPorner (18+)",
-        "en": "HD adult videos from HQPorner (18+)"
+        "fr": "HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.",
+        "en": "HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."
       },
       "author": {
         "name": "Darkshado4321",
@@ -521,6 +579,35 @@
       "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
     },
     {
+      "id": "dev.endlesssea.ext.pornhat",
+      "name": "PornHat",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhat.js",
+      "sha256": "bc558bb7ea7b3c193f5ce24553438e53bb0ba335f50a22c10d523d751f821574",
+      "size": 81931,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.pornhat.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Extension PornHat (18+) vérifiée de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture.",
+        "en": "PornHat extension (18+) verified end to end on 2026-10-04: catalog, search, details, and playback."
+      },
+      "author": {
+        "name": "kerimmkirac (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.pornhat.com"
+    },
+    {
       "id": "dev.endlesssea.ext.pornhub",
       "name": "Pornhub",
       "version": 10,
@@ -577,6 +664,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://pornone.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.rule34video",
+      "name": "Rule34video",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/rule34video.js",
+      "sha256": "4c5889963ee1ae163a6e1204d360e29e928a7b5be2fac93b2917fc19ccedad6b",
+      "size": 81988,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rule34video.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Extension Rule34video (18+) vérifiée de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture.",
+        "en": "Rule34video extension (18+) verified end to end on 2026-10-04: catalog, search, details, and playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://rule34video.com"
     },
     {
       "id": "dev.endlesssea.ext.trendyporn",
@@ -785,35 +901,6 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.xvideos.com"
-    },
-    {
-      "id": "dev.endlesssea.ext.cinetimes",
-      "name": "Cinetimes",
-      "version": 3,
-      "versionName": "1.1.1",
-      "apiVersion": 1,
-      "minAppVersion": 1,
-      "kind": "JS",
-      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cinetimes.js",
-      "sha256": "ee3d6f0ecbb9baa78dad49119f7bb4ba2965b10120844f55c28de28a710f82ef",
-      "size": 30913,
-      "languages": [
-        "fr"
-      ],
-      "types": [
-        "MOVIE",
-        "SERIES"
-      ],
-      "description": {
-        "fr": "Films du domaine public et libres de droits, lus depuis Internet Archive et Wikimedia Commons",
-        "en": "Public-domain and freely licensed films, served from the Internet Archive and Wikimedia Commons"
-      },
-      "nsfw": false,
-      "sourceUrl": "https://cinetimes.org",
-      "author": {
-        "name": "Darkshado4321",
-        "url": "https://github.com/Darkshado4321"
-      }
     }
   ],
   "channel": "STABLE",
