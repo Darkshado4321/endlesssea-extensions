@@ -15,8 +15,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 ## État publié
 
 - index **v224** ;
-- **33 entrées** : 32 sources de catalogue et un pack d’extracteurs ;
-- **18 sources adultes**, masquées selon les réglages de l’application ;
+- **34 entrées** : 33 sources de catalogue et un pack d’extracteurs ;
+- **19 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -53,6 +53,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | XalaFlix (Purstream) | `dev.endlesssea.ext.xalaflix` | 2.0.0 (10) | fr | MOVIE, SERIES, ANIME |
 | xHamster 🔞 | `dev.endlesssea.ext.xhamster` | 2.1.0 (7) | en | MOVIE |
 | XVideos 🔞 | `dev.endlesssea.ext.xvideos` | 2.0.0 (11) | en | MOVIE |
+| YouJizz 🔞 | `dev.endlesssea.ext.youjizz` | 0.2.0 (2) | en | MOVIE |
 | Cinetimes | `dev.endlesssea.ext.cinetimes` | 1.0.0 (1) | fr | MOVIE |
 
 ## Organisation
