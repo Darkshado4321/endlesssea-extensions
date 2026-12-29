@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 247,
+  "version": 248,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -724,6 +724,35 @@
       "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
     },
     {
+      "id": "dev.endlesssea.ext.porndig",
+      "name": "PornDig",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porndig.js",
+      "sha256": "57a0c19fe3c10de01d315225c99b357ddd140e7848d1e8a513be6454fa8de661",
+      "size": 85285,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porndig.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "PornDig (18+) vérifié : catalogue, recherche, fiche et dix flux MP4 directs.",
+        "en": "PornDig (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porndig.com"
+    },
+    {
       "id": "dev.endlesssea.ext.pornhat",
       "name": "PornHat",
       "version": 2,
@@ -840,6 +869,35 @@
       "sourceUrl": "https://www.redgifs.com"
     },
     {
+      "id": "dev.endlesssea.ext.redtube",
+      "name": "RedTube",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/redtube.js",
+      "sha256": "a584eac917e169c7aad35d44e97e631c197f0ecaecec9e517d6cf7294da2ab69",
+      "size": 84171,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fr.redtube.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "RedTube (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "RedTube (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fr.redtube.com"
+    },
+    {
       "id": "dev.endlesssea.ext.rule34video",
       "name": "Rule34video",
       "version": 2,
@@ -925,6 +983,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://www.trendyporn.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.tube8",
+      "name": "Tube8",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/tube8.js",
+      "sha256": "a46e80383a9183fbefec544a9ee0125a317099ad8258f1821c44fe0885d6f8f0",
+      "size": 84172,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.tube8.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Tube8 (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "Tube8 (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.tube8.com"
     },
     {
       "id": "dev.endlesssea.ext.vostfree",
