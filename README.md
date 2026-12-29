@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v257** ;
-- **54 entrées** : 53 sources de catalogue et un pack d’extracteurs ;
-- **39 sources adultes**, masquées selon les réglages de l’application ;
+- index **v258** ;
+- **57 entrées** : 56 sources de catalogue et un pack d’extracteurs ;
+- **42 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -26,6 +26,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | AnimoFlix | `dev.endlesssea.ext.animoflix` | 2.0.1 (13) | fr | ANIME, SERIES |
 | AnySex 🔞 | `dev.endlesssea.ext.anysex` | 0.2.0 (2) | fr | MOVIE |
 | DrTuber 🔞 | `dev.endlesssea.ext.drtuber` | 0.2.0 (2) | en | MOVIE |
+| SexU 🔞 | `dev.endlesssea.ext.sexu` | 0.2.0 (2) | en | MOVIE |
+| SexVid 🔞 | `dev.endlesssea.ext.sexvid` | 0.2.0 (2) | en | MOVIE |
 | Sxyprn 🔞 | `dev.endlesssea.ext.sxyprn` | 0.2.0 (2) | en | MOVIE |
 | Txxx 🔞 | `dev.endlesssea.ext.txxx` | 0.2.0 (2) | en | MOVIE |
 | Thumbzilla 🔞 | `dev.endlesssea.ext.thumbzilla` | 0.2.0 (2) | en | MOVIE |
@@ -52,6 +54,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | MuiFlix | `dev.endlesssea.ext.muiflix` | 2.0.0 (5) | fr | MOVIE, SERIES, ANIME |
 | Noodle Magazine 🔞 | `dev.endlesssea.ext.noodlemagazine` | 2.0.0 (11) | en | MOVIE |
 | Pack Extracteurs | `dev.endlesssea.pack.extractors` | 1.7.0 (9) | fr | — |
+| Porn00 🔞 | `dev.endlesssea.ext.porn00` | 0.2.0 (2) | en | MOVIE |
 | PornHat 🔞 | `dev.endlesssea.ext.pornhat` | 0.2.0 (2) | en | MOVIE |
 | Porn.com 🔞 | `dev.endlesssea.ext.porncom` | 0.2.0 (2) | en | MOVIE |
 | Pornhub 🔞 | `dev.endlesssea.ext.pornhub` | 2.0.0 (10) | en | MOVIE |

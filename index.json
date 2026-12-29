@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 257,
+  "version": 258,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -840,6 +840,35 @@
       "sourceUrl": "https://www.porn.com"
     },
     {
+      "id": "dev.endlesssea.ext.porn00",
+      "name": "Porn00",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porn00.js",
+      "sha256": "f98ff059e1f28d990adc867db29519aa8be269efa9a8b734ef1c085e4c9e3771",
+      "size": 80191,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn00.org&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Porn00 (18+) vérifié : catalogue, recherche, fiche et deux MP4 signés HTTP 206, publicités exclues.",
+        "en": "Porn00 (18+) verified: catalog, search, details, and two HTTP 206 signed MP4 streams with ads excluded."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porn00.org"
+    },
+    {
       "id": "dev.endlesssea.ext.porndig",
       "name": "PornDig",
       "version": 2,
@@ -1041,6 +1070,64 @@
       },
       "nsfw": true,
       "sourceUrl": "https://rule34video.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.sexu",
+      "name": "SexU",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sexu.js",
+      "sha256": "be47b09dfbdcf039746750c142c5c8f613862b13cc09bcdfcc5489fc91d7e3d8",
+      "size": 79601,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sexu.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SexU (18+) vérifié : catalogue, recherche, fiche et MP4 480p HTTP 206.",
+        "en": "SexU (18+) verified: catalog, search, details, and HTTP 206 480p MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://sexu.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.sexvid",
+      "name": "SexVid",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sexvid.js",
+      "sha256": "f77d171c47fcbbf607b7412ab4f3431c438e67e01634fc23d5b0909c8f722f06",
+      "size": 80083,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.sexvid.xxx&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SexVid (18+) vérifié : catalogue, recherche, fiche, catégories et MP4 signé HTTP 206.",
+        "en": "SexVid (18+) verified: catalog, search, details, categories, and HTTP 206 signed MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.sexvid.xxx"
     },
     {
       "id": "dev.endlesssea.ext.sxyprn",
