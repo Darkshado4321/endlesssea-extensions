@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 242,
+  "version": 243,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -459,6 +459,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://hqporner.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.javtiful",
+      "name": "Javtiful",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/javtiful.js",
+      "sha256": "784481b95f33d0329383832b741c5c95ce8432662824766a9710db18bf27c14f",
+      "size": 80159,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=javtiful.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Javtiful (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture MP4.",
+        "en": "Javtiful (18+) verified end to end on 2026-10-04: catalog, search, details, and MP4 playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://javtiful.com"
     },
     {
       "id": "dev.endlesssea.ext.missav",
