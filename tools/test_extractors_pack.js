@@ -18,6 +18,7 @@ const context = {
     async getFull(url) {
       let body = "";
       if (mode === "vtbe") body = '<script>sources:[{file:"https://vtbe.cdn/master.m3u8"}]</script>';
+      if (mode === "generic") body = '<video><source src="https://cdn.example/video-720.mp4" type="video/mp4"></video>';
       if (mode === "gofile-config") body = "appdata.wt = 'website-token';";
       if (mode === "gofile-content") body = JSON.stringify({ data: { children: { a: { type: "file", name: "Film 1080p.mp4", link: "https://gofile.cdn/film.mp4" } } } });
       if (url.includes("config.js")) mode = "gofile-config";
@@ -49,6 +50,22 @@ function assert(condition, message) {
   assert(hostsOf("Uqload").includes("uqload.vc"), "Uqload .vc alias missing");
   assert(hostsOf("Voe").includes("derricknationtop.com"), "current VOE aliases missing");
   assert(hostsOf("Smoothpre").includes("vidhigh-play.com"), "current Smoothpre aliases missing");
+
+  // Every descriptor is callable: a broken name/handler must not make the
+  // shared download registry throw and hide the other servers.
+  mode = "empty";
+  for (const row of declared) {
+    const result = await context.resolveExtractor(row.name, row.mainUrl + "/e/test", "https://source.example/");
+    assert(Array.isArray(result), `${row.name} did not return a link array`);
+  }
+
+  // Hosts handled by the common packed-player path must all yield a direct
+  // downloadable file from ordinary <video>/<source> markup.
+  mode = "generic";
+  for (const name of ["Uqload", "Vidoza", "StreamWish", "Filelions", "LuluStream", "Upstream", "SuperVideo", "Vidzy", "Vidara", "Smoothpre", "FSvid", "Lecteur"]) {
+    const result = await context.resolveExtractor(name, "https://generic.example/e/test", "https://source.example/");
+    assert(result.some((link) => /\.mp4(?:$|\?)/i.test(link.url)), `${name} generic download fixture failed`);
+  }
 
   mode = "vtbe";
   let links = await context.resolveExtractor("Vtbe", "https://vtbe.to/e/abc", null);
