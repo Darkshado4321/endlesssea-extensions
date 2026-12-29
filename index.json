@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 255,
+  "version": 256,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -1220,6 +1220,35 @@
       },
       "nsfw": false,
       "sourceUrl": "https://purstream.wiki"
+    },
+    {
+      "id": "dev.endlesssea.ext.xchina",
+      "name": "XChina",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xchina.js",
+      "sha256": "10eb35507e77eb53ed16dcd7cdecc10eae7f7745dc22030a05dc57d9dbf23077",
+      "size": 80453,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=en.xchina.co&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XChina (18+) vérifié : catalogue, recherche FC2, fiche et HLS 720p avec segment MPEG-TS HTTP 206.",
+        "en": "XChina (18+) verified: catalog, FC2 search, details, and 720p HLS with an HTTP 206 MPEG-TS segment."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://en.xchina.co"
     },
     {
       "id": "dev.endlesssea.ext.xfantazy",
