@@ -26,7 +26,7 @@
 | watchhentai.js | 4 | Non | Correct | Séries, Tendances, Sans censure, 3D |
 | wiflix.js | 8 | Non | Correct | Films — Nouveautés, Séries — Nouveautés, Films exclus, Action, Animation |
 | xalaflix.js | 5 | Non | Correct | Films — ajoutés récemment, Films — sorties récentes, Séries TV — récentes, Animes — récents, Tendances et populaires |
-| xhamster.js | 3 | Non | À enrichir | Les plus récentes, Les meilleures, Tendances |
+| xhamster.js | 6 | Non | Correct | Les plus récentes, Les meilleures, Tendances, Amateur, Couples |
 | xvideos.js | 4 | Non | Correct | Nouveautés, Les meilleures, Amateur, Anal |
 
-Priorité suivante : xhamster.js.
+Priorité suivante : aucune anomalie structurelle de catalogue ouverte. Les vérifications réseau réelles restent distinctes de cet audit local.
