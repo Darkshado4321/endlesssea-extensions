@@ -14,8 +14,8 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v262** ;
-- **62 entrées** : 61 sources de catalogue et un pack d’extracteurs ;
+- index **v263** ;
+- **63 entrées** : 62 sources de catalogue et un pack d’extracteurs ;
 - **46 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
@@ -125,4 +125,5 @@ Ne publie jamais de cookies, jetons, URL vidéo signée ou information de compte
 ## Licence
 
 GPL-3.0.| MovieBox | `dev.endlesssea.ext.moviebox` | 0.2.0 (2) | en | MOVIE, SERIES |
+| SerieStreaming | `dev.endlesssea.ext.seriestreaming` | 0.2.0 (2) | fr | MOVIE |
 
