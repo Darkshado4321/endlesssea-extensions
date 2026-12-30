@@ -14,14 +14,14 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index complet **v265** ;
-- **484 entrées préservées** : les sources validées, partielles, bloquées ou temporairement en panne restent visibles au lieu d’être supprimées ;
-- `index.stable.json` conserve le sous-catalogue vérifié de **64 entrées** ;
+- index principal **v266 STABLE**, limité aux **64 entrées validées** ;
+- `index.full.json` archive séparément les **484 entrées historiques**, sans les proposer toutes d’un coup ni les présenter comme fonctionnelles ;
+- `index.stable.json` reste une copie du sous-catalogue vérifié ;
 - `index.captcha.json` conserve les sources qui demandent le circuit CAPTCHA officiel ;
 - scripts JavaScript contrôlés par taille, syntaxe et empreinte SHA-256 ;
 - état mesuré et motifs disponibles dans `docs/ETAT-DES-LIEUX-v139.md` et `docs/a-faire-v139.csv`.
 
-Une entrée présente dans le catalogue complet n’est pas présentée comme fonctionnelle sans mesure. Le sous-catalogue stable reste la référence des sources validées avec un média réel.
+Une source historique ne revient dans `index.json` qu’après validation réelle avec un média et un serveur utilisables. Les sites de mangas conservés dans l’archive complète ne sont donc pas ajoutés au catalogue vidéo principal.
 
 | Extension | Identifiant | Version | Langues | Types |
 |---|---|---:|---|---|
@@ -91,8 +91,9 @@ Une entrée présente dans le catalogue complet n’est pas présentée comme fo
 
 | Chemin | Contenu |
 |---|---|
-| `index.json` | Catalogue lu par l’application |
-| `dist/*.js` | Extensions et extracteurs JavaScript publiés |
+| `index.json` | Catalogue stable lu par l’application |
+| `index.full.json` | Archive complète non validée, non utilisée par défaut |
+| `dist/*.js` | Extensions et extracteurs JavaScript publiés ou archivés |
 | `icons/*.png` | Icônes utilisées par le catalogue |
 | `tools/validate_repository.py` | Validation hors réseau de l’index, des tailles et des SHA-256 |
 | `.github/workflows/validate.yml` | Contrôle automatique de l’index et de la syntaxe JavaScript |

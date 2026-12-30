@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.json"
 STABLE_INDEX = ROOT / "index.stable.json"
+FULL_INDEX = ROOT / "index.full.json"
 REQUIRED = {
     "id", "name", "version", "versionName", "apiVersion", "minAppVersion",
     "kind", "apkUrl", "size", "sha256", "languages", "types", "description",
@@ -133,9 +134,20 @@ for position, entry in enumerate(entries, 1):
             fingerprint = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
             detail_fingerprints.setdefault(fingerprint, []).append(str(label))
 
+# Le canal principal peut volontairement rester petit. Les scripts historiques
+# ne sont pas des orphelins s'ils sont conservés dans le catalogue FULL séparé,
+# qui n'est jamais présenté comme une validation de fonctionnement.
+archived_scripts: set[Path] = set()
+if FULL_INDEX.is_file():
+    full_data = json.loads(FULL_INDEX.read_text(encoding="utf-8"))
+    for archived in full_data.get("extensions", []):
+        if isinstance(archived, dict):
+            script = local_asset(str(archived.get("apkUrl", "")))
+            if script is not None:
+                archived_scripts.add(script)
 all_scripts = set((ROOT / "dist").glob("*.js"))
-for orphan in sorted(all_scripts - referenced_scripts):
-    fail(f"script orphelin absent de l'index: {orphan.relative_to(ROOT)}")
+for orphan in sorted(all_scripts - referenced_scripts - archived_scripts):
+    fail(f"script orphelin absent des catalogues: {orphan.relative_to(ROOT)}")
 for same_details in detail_fingerprints.values():
     if len(same_details) > 1:
         fail("parseur de fiche générique dupliqué entre : " + ", ".join(same_details))
