@@ -1,0 +1,302 @@
+slug,nom,verdict,flux_mesures,motif,lecteurs_vus,action,effort,gain
+anichi,Anichi,PARTIEL,0,,anichi.cz,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+anikoto,AniKoto,PARTIEL,0,,anikototv.bz,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+animelab,AnimeLab,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",animelab.se,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+animenosub,AnimeNoSub,PARTIEL,0,,animenosub.es,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+animestars,AnimeStars,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",animestars.fun,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+animeworld,AnimeWorld,PARTIEL,0,,animeworld.ac,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+anirex,Anirex,PARTIEL,0,,127.0.0.1:8080,écrire un extracteur pour 127.0.0.1:8080,M,1 source
+aniwatch,AniWatch,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable","mfw09.org, ntwwju5fb.org, playmogo.com","écrire un extracteur pour mfw09.org, ntwwju5fb.org, playmogo.com",M,1 source
+aniworld,Aniworld,PARTIEL,0,"hébergeurs confiés au pack (Vidmoly, Filemoon, Voe) sans flux rendu","filemoon.sx, voe.sx, vidmoly.net","réparer un extracteur existant (l'hôte est couvert, il ne rend rien)",M,1 source
+banglaplex,BanglaPlex,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",plextream.work,écrire un extracteur pour plextream.work,M,1 source
+cinemaflix,CinemaFlix,PARTIEL,0,,cinemaflix.org,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+cinematerial,CineMaterial,PARTIEL,0,,cinematerial.com,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+documentarynet,DocumentaryNet,PARTIEL,0,,documentary.net,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+dorcel,Dorcel,PARTIEL,0,,contentnotif.dorcel.com,écrire un extracteur pour contentnotif.dorcel.com,M,1 source
+familyporn,FamilyPorn,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",watchstreamhd.com,écrire un extracteur pour watchstreamhd.com,M,1 source
+freemusicarchive,Free Music Archive,PARTIEL,0,,freemusicarchive.org,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+fullhdfilmizlesene,FullHDFilmizlesene,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",fullhdfilmizlesene.now,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+hentaimama,HentaiMama,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",hentaimama.xxx,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+hentaitube,HentaiTube,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",hentaitube.online,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+horny69,Horny69,PARTIEL,0,,octastream.online,écrire un extracteur pour octastream.online,M,1 source
+javguru,JavGuru,PARTIEL,0,,jav.guru,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+javmost,JavMost,PARTIEL,0,"PARTIEL : instable — 522 le 30/12 au matin, 26 cartes le 30/12 après-midi",,re-sonder : site qui clignote (404/522 selon l'heure),S,?
+latestpornvideo,LatestPornVideo,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable","playmogo.com, apiguinee.org","écrire un extracteur pour playmogo.com, apiguinee.org",M,1 source
+livetv,LiveTV,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable","livetv954.me, livetv.sx",écrire un extracteur pour livetv954.me,M,1 source
+movies2watch,Movies2Watch,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable","vidy.st, vidcore.io, vidsrc.sh","écrire un extracteur pour vidy.st, vidcore.io, vidsrc.sh",M,1 source
+multimovies,MultiMovies,PARTIEL,0,,movies.multimovies.org,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+pinkueiga,Pinkueiga,PARTIEL,0,,pinkueiga.net,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+putlockers,Putlockers,PARTIEL,0,,moviesapi.to,écrire un extracteur pour moviesapi.to,M,1 source
+rarefilmm,RareFilmm,PARTIEL,0,hébergeurs confiés au pack (OkRu) sans flux rendu,ok.ru,"réparer un extracteur existant (l'hôte est couvert, il ne rend rien)",M,1 source
+rezka,Rezka,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",api.datavex.ws,écrire un extracteur pour api.datavex.ws,M,1 source
+sexfilm,Sexfilm,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable","filmcdm.top, my3cloud.com, voe.sx, eurolive.com","écrire un extracteur pour filmcdm.top, my3cloud.com, eurolive.com",M,1 source
+sxyprn,Sxyprn,PARTIEL,0,"hébergeurs confiés au pack (Vidara, LuluStream, DoodStream) sans flux rendu",,"réparer un extracteur existant (l'hôte est couvert, il ne rend rien)",M,1 source
+xrares,XRares,PARTIEL,0,,xrares.com,boucle auto-embed : l'extension renvoie sa propre page comme lecteur,S,faible
+123movies,123Movies,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+1movies,1Movies,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+1waves,1Waves,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+7digital,7digital,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+adkami,ADKami,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+adn,ADN,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+aki,Aki,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+allmovieland,AllMovieLand,PARTIEL,0,CASSÉ → PARTIEL : catalogue de nouveau lisible (mesure du 2026-12-30),,rien à coder : la page ne publie aucun lecteur,-,aucun
+animecloud,AnimeCloud,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animefreak,AnimeFreak,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animeheaven,AnimeHeaven,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animejoy,AnimeJoy,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animekhor,Animekhor,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animenova,AnimeNova,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animeplay,AnimePlay,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+animesalt,Animesalt,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+animesultra,AnimesUltra,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+aniwaves,AniWaves,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+asurascans,AsuraScans,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+azmovies,AZMovies,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+bflix,Bflix,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+cineb,Cineb,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+cinefreak,Cinefreak,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+cinetimes,Cinetimes,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+documentaryheaven,DocumentaryHeaven,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+documentaryworld,DocumentaryWorld,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+donghuastream,Donghuastream,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+dramacool,DramaCool,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+ehentai,E-Hentai,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+filmsforaction,FilmsForAction,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+filmstreaming,FilmStreaming,PARTIEL,0,Fiches derrière un défi Cloudflare Turnstile (challenges.cloudflare.com) : le lecteur n'est pas accessible sans navigateur. Chef-lieu : sections /torrents-films/ et /torrents-series/.,,rien à coder : la page ne publie aucun lecteur,-,aucun
+flamecomics,FlameComics,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+fmovies,Fmovies,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+fourkhdhub,FourKHDHub,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+freedocumentaryvault,FreeDocumentaryVault,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+frembed,Frembed,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+goojara,Goojara,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+happy2hub,Happy2hub,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+hdhub4u,HDhub4u,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentaibee,HentaiBee,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentaihaven,HentaiHaven,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentaihub,HentaiHub,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentainest,HentaiNest,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentainexus,HentaiNexus,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentaiocean,HentaiOcean,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentairead,HentaiRead,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hentaisun,HentaiSun,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hianime,HiAnime,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hindmoviez,Hindmoviez,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+hstream,HStream,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+idlix,Idlix,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+ivi,IVI,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+kissanime,KissAnime,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+kissasian,KissAsian,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+koreaye,Koreaye,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+latanime,Latanime,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangabat,MangaBat,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangabox,MangaBox,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangafox,MangaFox,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangago,MangaGo,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangahere,MangaHere,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangahill,MangaHill,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangakalot,MangaKalot,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangakawaii,MangaKawaii,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangaowl,MangaOwl,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangapark,MangaPark,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangatop,MangaTop,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mangatown,MangaTown,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+megashare,Megashare,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+mmsvibex,Mmsvibex,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+molotov,Molotov,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+motchill,Motchill,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+moviesdrive,MoviesDrive,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+moviesjoy,MoviesJoy,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+musicbrainz,MusicBrainz,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+myanimelist,MyAnimeList,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+myasiantv,MyAsianTV,PARTIEL,0,"hébergeur hors pack, ou page sans lien exploitable",,rien à coder : la page ne publie aucun lecteur,-,aucun
+netfapx,NetFapX,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+nkiri,Nkiri,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+nyaa,Nyaa,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+oneplay,Oneplay,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+onlyporn,OnlyPorn,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+otakutsu,Otakutsu,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+papadustream,Papadustream,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+pencurimovie,Pencurimovie,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+penthouse,Penthouse,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+perfectgonzo,PerfectGonzo,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+plex,Plex,PARTIEL,0,CASSÉ → PARTIEL : 1 carte (mesure du 2026-12-30),,rien à coder : la page ne publie aucun lecteur,-,aucun
+plutotv,Pluto TV,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+pornokino,PornoKino,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+pornwatch,PornWatch,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+primewire,PrimeWire,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+private,Private,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+qobuz,Qobuz,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+reanime,Reanime,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+rouvideo,RouVideo,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+scanvf,ScanVF,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+sex3,Sex3,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+soundcloud,SoundCloud,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+sportstream,SportStream,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+spotify,Spotify,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+theflixer,TheFlixer,PARTIEL,0,CASSÉ → PARTIEL : 22 cartes + recherche (mesure du 2026-12-30),,rien à coder : la page ne publie aucun lecteur,-,aucun
+topcartoons,TopCartoons,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+topdocumentaryfilms,TopDocumentaryFilms,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+totalsportek,TotalSportek,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+turkporno,TurkPorno,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+vlxx,Vlxx,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+wiflix,Wiflix,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+xchina,XChina,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+xfantazy,XFantazy,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+xnalgas,XNalgas,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+xxxparodyhd,XXXParodyHD,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+ymaal,YMaal,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+yts,YTS,PARTIEL,0,,,rien à coder : la page ne publie aucun lecteur,-,aucun
+aflamk1,Aflamk1,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+anikage,Anikage,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+anilight,AniLight,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animebinge,AnimeBinge,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animedekho,AnimeDekho,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animedubhindi,Animedubhindi,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animeflv,AnimeFLV,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animefox,AnimeFox,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animeko,Animeko,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animepahe,AnimePahe,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animesuge,AnimeSuge,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animevost,AnimeVost,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animevostfr,AnimeVostFR,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animewave,AnimeWave,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+animoflix,AnimoFlix,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+anipm,AniPm,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+anisnatch,AniSnatch,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+anistream,AniStream,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+asianpinay,Asianpinay,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+audius,Audius,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+bandcamp,Bandcamp,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+bangbros,BangBros,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+bapphim,BapPhim,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+brokestraightboys,Brokestraightboys,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+cineby,Cineby,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+cinestream,CineStream,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+cinezone,CineZone,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+comizy,Comizy,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+desicinemas,Desicinemas,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+digitalplayground,DigitalPlayground,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+divicast,Divicast,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+documentaryarea,DocumentaryArea,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+documentarystorm,DocumentaryStorm,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+documentarytube,DocumentaryTube,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+domgrav,Domgrav,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+dulo,Dulo,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+effedupmovies,EffedUpMovies,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+efilm,eFilm,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+empirestreaming,Empire Streaming,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+evilangel,EvilAngel,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+extractors-pack-milly,Pack extracteurs (canal Milly),CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+fapality,Fapality,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+fivemovierulz,Fivemovierulz,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+flemmix,Flemmix,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+fmovies24,FMovies24,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+fmteam,FMTeam,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+fsonline,FSOnline,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+gdriveplayer,GDrivePlayer,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+gotaku,Gotaku,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+gowatch,GoWatch,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hclips,HClips,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hdmovie2,Hdmovie2,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hdtoday,HDToday,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hentaicloud,HentaiCloud,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hentaimouse,HentaiMouse,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hentaitv,HentaiTV,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hentaiwave,HentaiWave,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hitomi,Hitomi,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hotmovs,Hotmovs,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+hurawatch,Hurawatch,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+ixiporn,ixiporn,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+jamendo,Jamendo,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+javhd,JAVHd,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+javseen,Javseen,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+kanopy,Kanopy,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+kickassanime,KickAssAnime,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+kinkyspa,KinkySpa,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+kitsu,Kitsu,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+krx18,KRX18,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+lastfm,Last.fm,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+lookmovie,LookMovie,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+mangafire,MangaFire,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+mangagoat,MangaGoat,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+mangaplus,MangaPlus,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+mofos,Mofos,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+moiflix,Moiflix,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+muiflix,MuiFlix,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+myflixerz,MyFlixerz,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+nubilefilms,NubileFilms,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+nudevista,NudeVista,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+obejrzyjto,ObejrzyjTo,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+okru,Ok.ru,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+onepace,OnePace,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+paradisehill,Paradisehill,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pelisplus,PelisPlus,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+piratexplay,Piratexplay,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+playboy,Playboy,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+playvids,PlayVids,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pmvhaven,PMVHaven,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+porngrey,Porngrey,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pornken,Pornken,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pornl,PornL,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pornolaba,PornoLaba,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+pornotube,PornoTube,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+porntube,PornTube,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+purstream,Purstream,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+rakutentv,Rakuten TV,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+realitykings,RealityKings,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+retrocrush,RetroCrush,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+rusporn,Rusporn,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+sadisflix,SadisFlix,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+scanmanga,ScanManga,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+senpaistream,Senpai Stream,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+spicevids,Spicevids,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+subsplease,SubsPlease,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+tabooporn,Tabooporn,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+tirexo,Tirexo,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+toonstream,Toonstream,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+tubepornclassic,TubePornClassic,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+tubi,Tubi,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+twistys,Twistys,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+txxx,Txxx,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+voirfilm,VoirFilm,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+weebcentral,WeebCentral,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+wicked,Wicked,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+zonetelechargement,ZoneTelechargement,CASSÉ,0,,,"site en panne : re-vérifier plus tard, ne rien coder",S,faible
+allpornstream,Allpornstream,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+animeonsen,AnimeOnsen,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+camwhoresbay,CamwhoresBay,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+cosxplay,CosXPlay,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+discogs,Discogs,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+fapix,Fapix,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+flixtor,FlixTor,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+gomovies,Gomovies,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hahomoe,Hahomoe,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hanimetv,HanimeTV,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hdabla,HdAbla,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hdsstreaming,HDS Streaming,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hqcollect,HQCollect,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+hqporner,HQPorner,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+javsb,JavSB,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+kisskh,Kisskh,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+layarkaca,LayarKaca,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+lelmanga,LelManga,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+mangadex,MangaDex,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+mangastream,MangaStream,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+movies123,Movies123,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+myflixer,MyFlixer,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+naughtyamerica,NaughtyAmerica,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+nhentai,NHentai,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+perverzija,PerverZija,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+porn36,Porn36,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+pornhoarder,Pornhoarder,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+porntrex,Porntrex,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+rophim,RoPhim,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+sexking,SexKing,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+spankbang,SpankBang,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+supjav,SupJav,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+tidal,Tidal,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+topstreamfilm,Topstreamfilm,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+tv5mondeplus,TV5MondePlus,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+uncutmaza,UncutMaza,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+whoreshub,Whoreshub,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun
+yporn,YPorn,BLOQUÉ,0,,,impossible dans le bac à sable (géo / captcha / compte),-,aucun

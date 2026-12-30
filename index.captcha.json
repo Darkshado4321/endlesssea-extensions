@@ -1,0 +1,1134 @@
+{
+  "name": "Endless Sea — lot CAPTCHA expérimental",
+  "description": "Extensions du paquet Drive configurées pour la vérification anti-robot dans la WebView et la reprise automatique. Validation Android interactive encore requise.",
+  "url": "https://raw.githubusercontent.com/TON-COMPTE/endlesssea-extensions/main/index.captcha.json",
+  "version": 1,
+  "channel": "captcha-experimental",
+  "extensions": [
+    {
+      "id": "dev.endlesssea.ext.allpornstream",
+      "name": "Allpornstream",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/allpornstream.js",
+      "sha256": "69b8150ccf36946d5fa9451fb9388e40002500164d0531be9c032fd48dab427c",
+      "size": 83283,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=allpornstream.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Allpornstream — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Allpornstream — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://allpornstream.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.animeonsen",
+      "name": "AnimeOnsen",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animeonsen.js",
+      "sha256": "a05e36d9dd68cf6140bd151cbd79ebf3e3b1409840cb3e3253074326580f661d",
+      "size": 82980,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.animeonsen.xyz&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "AnimeOnsen — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "AnimeOnsen — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.animeonsen.xyz",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.cosxplay",
+      "name": "CosXPlay",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cosxplay.js",
+      "sha256": "453773ec3f44ddce4e9e35d025218fbfa0d30ae0101d5d9c8dfe83526ca0b39d",
+      "size": 82865,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=cosxplay.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "CosXPlay — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "CosXPlay — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://cosxplay.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.documentarytube",
+      "name": "DocumentaryTube",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/documentarytube.js",
+      "sha256": "1c3f153ec3fcec29933f714e4f552dd69e0986635ca5a2cb9089597e70dc1db7",
+      "size": 82974,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.documentarytube.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "DocumentaryTube — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "DocumentaryTube — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://www.documentarytube.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.fapix",
+      "name": "Fapix",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/fapix.js",
+      "sha256": "d250d5656ae51600ae13a80cdb72f20fea5ecba8c77d31a56f5c4abbaaf77b74",
+      "size": 82869,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fapix.porn&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Fapix — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Fapix — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fapix.porn",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.filmstreaming",
+      "name": "FilmStreaming",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/filmstreaming.js",
+      "sha256": "500715174592b1ea8cae637f5c287a77091100b0e0e572406aab97778ecd0ff7",
+      "size": 82955,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=filmstreaming.casa&sz=128",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "FilmStreaming — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "FilmStreaming — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://filmstreaming.casa",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.flixtor",
+      "name": "FlixTor",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/flixtor.js",
+      "sha256": "1f85b6ceec9dfa213fd303032c0ccbb48515e4408255db99ceb4d5cb9b8f25a5",
+      "size": 82888,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=flixtor9.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "FlixTor — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "FlixTor — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://flixtor9.net",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.gomovies",
+      "name": "Gomovies",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/gomovies.js",
+      "sha256": "45b9b859ab8e60aa5423498b7c72a15bcfe928b126d565a09dc881546b6b182a",
+      "size": 82895,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=gomovie.watch&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Gomovies — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Gomovies — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://gomovie.watch",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hahomoe",
+      "name": "Hahomoe",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hahomoe.js",
+      "sha256": "895a0e42c94eedfeb3a46fa113774bec1bf693c46ee7bd458219842d115e87ba",
+      "size": 82950,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=haho.moe&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Hahomoe — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Hahomoe — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://haho.moe",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hanimetv",
+      "name": "HanimeTV",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hanimetv.js",
+      "sha256": "776c328d07dc0e376e3aa928c8d6c342f3266abcc9c5b882abcdfeaf088ef35f",
+      "size": 83456,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hanime.tv&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "HanimeTV — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HanimeTV — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hanime.tv",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hdabla",
+      "name": "HdAbla",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdabla.js",
+      "sha256": "619335fa5ca379aafe32cabdf2a3529fdf581aea336fcde7117af8afabf0ec1c",
+      "size": 82890,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hdabla.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HdAbla — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HdAbla — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hdabla.net",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hdsstreaming",
+      "name": "HDS Streaming",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdsstreaming.js",
+      "sha256": "ba4b85e2ffbcd16238089e134efd3ffece43fbb5f524587ec1471e99ca88bbcb",
+      "size": 82915,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=on4.hds.quest&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HDS Streaming — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HDS Streaming — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://on4.hds.quest",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.heavyr",
+      "name": "HeavyR",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/heavyr.js",
+      "sha256": "1496b929914bf9a7b05e71e8219be7a26c2b5519099d000576f53b144839c9e4",
+      "size": 82915,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.heavy-r.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HeavyR — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HeavyR — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.heavy-r.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hqcollect",
+      "name": "HQCollect",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqcollect.js",
+      "sha256": "61ff2eafa561564fe0d313e5a39d1ad7cb5680ea637a446b3a870f83d2943086",
+      "size": 82906,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hqcollect.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HQCollect — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HQCollect — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hqcollect.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.hqporner",
+      "name": "HQPorner",
+      "version": 13,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.js",
+      "sha256": "e46f9f927fb44e3a21fc6e944185ad211347c730f60fa70a30ef9802087e318d",
+      "size": 34617,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.",
+        "en": "HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hqporner.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.javsb",
+      "name": "JavSB",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/javsb.js",
+      "sha256": "0958a937a25ee7cc10baa3869aca587f0465f265789cd349fd95788c58dc88cf",
+      "size": 82878,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=javsb.siavav.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "JavSB — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "JavSB — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://javsb.siavav.com/en",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.kisskh",
+      "name": "Kisskh",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/kisskh.js",
+      "sha256": "4374770663a2fa2f05eb01983fc95279ea6e79612a07c573e46e119357544569",
+      "size": 82845,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=kisskh.is&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Kisskh — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Kisskh — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://kisskh.is",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.layarkaca",
+      "name": "LayarKaca",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/layarkaca.js",
+      "sha256": "9e47b5399c15a0cb8a99b65ccbbb40245e29529f22714666f2c57dd2c1bc2ab3",
+      "size": 82880,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=tv2.layarkaca21.dad&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "LayarKaca — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "LayarKaca — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://tv2.layarkaca21.dad",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.movies123",
+      "name": "Movies123",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movies123.js",
+      "sha256": "1cf3753f26691ef3829cb71a697207d1cb6911206eb4cb4ed893e1fb41b4c484",
+      "size": 82918,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=movies123.pics&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Movies123 — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Movies123 — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://movies123.pics",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.myflixer",
+      "name": "MyFlixer",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/myflixer.js",
+      "sha256": "7f25ea8210cc4b04a3551ebe2525b79f6072a5fa3d754ac8097c4f673d191451",
+      "size": 82881,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=myflixer-to.site&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "MyFlixer — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "MyFlixer — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://myflixer-to.site",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.nhentai",
+      "name": "NHentai",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/nhentai.js",
+      "sha256": "1fd9ff9a7a907fbd8bd89b0b301d604a5622c24c4d1ed4229a89ab19ba82ff08",
+      "size": 82875,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=nhentai.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "NHentai — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "NHentai — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://nhentai.net",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.perverzija",
+      "name": "PerverZija",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/perverzija.js",
+      "sha256": "feb8018338a9f81d14cfa5ca728a38acea51e22d8d67d4d6008716a0595cf8e6",
+      "size": 82930,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=tube.perverzija.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "PerverZija — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "PerverZija — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://tube.perverzija.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.porn36",
+      "name": "Porn36",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porn36.js",
+      "sha256": "aecb8cdc12e13dd268e687af50799ce5c1ca1b3a284f8ab3f8e375b98fef3730",
+      "size": 83057,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn36.com&sz=128",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Porn36 — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Porn36 — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porn36.com/fr",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.pornhoarder",
+      "name": "Pornhoarder",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhoarder.js",
+      "sha256": "32ff8d0764b8c9f7c4cd51fc75909d93a9bfa808288d2cfb87f5e6457dd9dda8",
+      "size": 82947,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=ww8.pornhoarder.org&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Pornhoarder — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Pornhoarder — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://ww8.pornhoarder.org",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.porntube",
+      "name": "PornTube",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porntube.js",
+      "sha256": "f133c4b5aa013a279a539f1f449960447fd9cde25bf25b70ccd1f6ab7145490e",
+      "size": 82926,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porntube.com&sz=128",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "PornTube — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "PornTube — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porntube.com/fr",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.rophim",
+      "name": "RoPhim",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/rophim.js",
+      "sha256": "ea13c35f9e03fa2b71b87e5b5edcbc268dc27a786a47d3e6d7171ce229813e54",
+      "size": 82848,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rophim.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "RoPhim — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "RoPhim — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://rophim.net",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.seriestreaming",
+      "name": "SerieStreaming",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/seriestreaming.js",
+      "sha256": "e940a01ea8b4984da84021c7f3c5ca94ee4c0dfb3eae1a609c74abd614f3b471",
+      "size": 82946,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=seriestreaming.top&sz=128",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SerieStreaming — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "SerieStreaming — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://seriestreaming.top",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.sexking",
+      "name": "SexKing",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sexking.js",
+      "sha256": "0e36b50406a1d3804a9c0360075765595014383b6a276d468e357867c370c00b",
+      "size": 82873,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sexking3.site&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SexKing — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "SexKing — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://sexking3.site",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.spankbang",
+      "name": "SpankBang",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/spankbang.js",
+      "sha256": "9408105e2f807acf803a369e3c1d79bf37d004c0ec880b86566f08c9ae7e12a4",
+      "size": 83128,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=spankbang.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SpankBang — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "SpankBang — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://spankbang.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.supjav",
+      "name": "SupJav",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/supjav.js",
+      "sha256": "188d29716b8e30ea3d91b39b49f5cb62db6e17c3573270437cd59e7b96ab5e3f",
+      "size": 82888,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=supjav.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SupJav — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "SupJav — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://supjav.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.topstreamfilm",
+      "name": "Topstreamfilm",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/topstreamfilm.js",
+      "sha256": "345d47fd63b4c6e97d4a78751535ab93bd5b979320d180b9bc8431bc3d049089",
+      "size": 82945,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=topstreamfilm.best&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Topstreamfilm — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "Topstreamfilm — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://topstreamfilm.best",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.uncutmaza",
+      "name": "UncutMaza",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/uncutmaza.js",
+      "sha256": "5d377e916f09c72cfd2ad397af1db9926b9f725833bd268f0a23c26417ad8afb",
+      "size": 82856,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=uncutmaza.cc&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "UncutMaza — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "UncutMaza — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://uncutmaza.cc",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.yporn",
+      "name": "YPorn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/yporn.js",
+      "sha256": "f24a2f85b380425229106c5ded2b3d70cefbf991d552c28167649c4c8baad059",
+      "size": 82851,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.yporn.tv&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "YPorn — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "YPorn — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.yporn.tv",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBVIEW"
+      ]
+    }
+  ],
+  "generatedAt": "2026-10-04",
+  "requiresUserInteraction": true
+}

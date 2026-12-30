@@ -10,12 +10,13 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "index.json"
+STABLE_INDEX = ROOT / "index.stable.json"
 REQUIRED = {
     "id", "name", "version", "versionName", "apiVersion", "minAppVersion",
     "kind", "apkUrl", "size", "sha256", "languages", "types", "description",
     "nsfw", "sourceUrl",
 }
-ALLOWED_TYPES = {"MOVIE", "SERIES", "ANIME", "LIVE", "OTHER"}
+ALLOWED_TYPES = {"MOVIE", "SERIES", "ANIME", "LIVE", "MUSIC", "PACK", "OTHER"}
 
 
 def fail(message: str) -> None:
@@ -38,13 +39,23 @@ version = data.get("version")
 entries = data.get("extensions")
 if not isinstance(version, int) or version < 1:
     fail("index.version doit être un entier positif")
-if data.get("channel") != "STABLE":
-    fail("index.channel doit valoir STABLE sur la branche main")
+if data.get("channel") not in {"STABLE", "FULL"}:
+    fail("index.channel doit valoir STABLE ou FULL sur la branche main")
 if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(data.get("verifiedAt", ""))):
     fail("index.verifiedAt doit être une date ISO YYYY-MM-DD")
 if not isinstance(entries, list) or not entries:
     fail("index.extensions doit être une liste non vide")
     entries = []
+
+# Le catalogue complet préserve aussi les sources partielles, bloquées ou
+# temporairement en panne. Les contrôles structurels, tailles et empreintes
+# s'appliquent à toutes ; les exigences de parseur spécifique ne concernent
+# que le sous-ensemble effectivement validé dans index.stable.json.
+stable_data = json.loads(STABLE_INDEX.read_text(encoding="utf-8")) if STABLE_INDEX.is_file() else data
+stable_ids = {
+    entry.get("id") for entry in stable_data.get("extensions", [])
+    if isinstance(entry, dict) and isinstance(entry.get("id"), str)
+}
 
 seen_ids: set[str] = set()
 referenced_scripts: set[Path] = set()
@@ -75,8 +86,10 @@ for position, entry in enumerate(entries, 1):
     if not isinstance(types, list) or any(t not in ALLOWED_TYPES for t in types):
         fail(f"{label}: types invalides: {types!r}")
     source_url = entry.get("sourceUrl", "")
-    if urlsplit(source_url).scheme != "https" or not urlsplit(source_url).hostname:
-        fail(f"{label}: sourceUrl doit être une URL https")
+    parsed_source = urlsplit(source_url)
+    allowed_schemes = {"https"} if ext_id in stable_ids else {"http", "https"}
+    if parsed_source.scheme not in allowed_schemes or not parsed_source.hostname:
+        fail(f"{label}: sourceUrl invalide")
 
     script = local_asset(str(entry.get("apkUrl", "")))
     if script is None or script.parent != ROOT / "dist" or script.suffix != ".js":
@@ -93,9 +106,9 @@ for position, entry in enumerate(entries, 1):
     if entry.get("sha256") != actual_hash:
         fail(f"{label}: sha256 ne correspond pas au script publié")
 
-    # Une source média doit être un véritable adaptateur du site, pas une
-    # configuration générique copiée sur des centaines de domaines.
-    if types:
+    # Une source du canal stable doit être un véritable adaptateur du site,
+    # pas une configuration générique copiée sur des centaines de domaines.
+    if types and ext_id in stable_ids:
         text = payload.decode("utf-8", errors="replace")
         for exported in ("categories", "getMainPage", "search", "load", "loadLinks"):
             if not re.search(rf"async function {exported}\s*\(", text):

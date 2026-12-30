@@ -14,10 +14,14 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v264** ;
-- **64 entrées** : 63 sources de catalogue et un pack d’extracteurs ;
-- **47 sources adultes**, masquées selon les réglages de l’application ;
-- scripts JavaScript contrôlés par taille et empreinte SHA-256.
+- index complet **v265** ;
+- **484 entrées préservées** : les sources validées, partielles, bloquées ou temporairement en panne restent visibles au lieu d’être supprimées ;
+- `index.stable.json` conserve le sous-catalogue vérifié de **64 entrées** ;
+- `index.captcha.json` conserve les sources qui demandent le circuit CAPTCHA officiel ;
+- scripts JavaScript contrôlés par taille, syntaxe et empreinte SHA-256 ;
+- état mesuré et motifs disponibles dans `docs/ETAT-DES-LIEUX-v139.md` et `docs/a-faire-v139.csv`.
+
+Une entrée présente dans le catalogue complet n’est pas présentée comme fonctionnelle sans mesure. Le sous-catalogue stable reste la référence des sources validées avec un média réel.
 
 | Extension | Identifiant | Version | Langues | Types |
 |---|---|---:|---|---|

@@ -1,0 +1,1894 @@
+{
+  "name": "Endless Sea — dépôt officiel d'extensions",
+  "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
+  "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
+  "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
+  "version": 264,
+  "extensions": [
+    {
+      "id": "dev.endlesssea.ext.adkami",
+      "name": "ADKami",
+      "version": 14,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.js",
+      "sha256": "7de587d18c416f74531590b6cfcbfa679c3daf11f2a64ea7f1d6bfb325aa19b4",
+      "size": 35514,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Animes, dramas et series animees en VF et VOSTFR depuis ADKami",
+        "en": "Anime, dramas and animated series in French from ADKami"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://www.adkami.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.animesama",
+      "name": "Anime-Sama",
+      "version": 19,
+      "versionName": "2.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anime-sama.js",
+      "sha256": "c16ace6539a6e481242c2ac77b7253443bfaeee4d63991478f135f06236496dc",
+      "size": 58794,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/anime-sama.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME",
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Catalogue complet d'animes et films d'animation en VOSTFR et VF depuis Anime-Sama, enrichi par AniList",
+        "en": "Full anime and animated movie catalogue in French from Anime-Sama, enriched with AniList"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://anime-sama.to"
+    },
+    {
+      "id": "dev.endlesssea.ext.animoflix",
+      "name": "AnimoFlix",
+      "version": 15,
+      "versionName": "2.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
+      "sha256": "54cbd81a2497ce7181bf073df4ab0bd105c803989b556b48158e3b0a534dce1f",
+      "size": 34092,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Animes en VF et VOSTFR depuis AnimoFlix",
+        "en": "Anime in French and subtitled from AnimoFlix"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://animoflix.to"
+    },
+    {
+      "id": "dev.endlesssea.ext.anysex",
+      "name": "AnySex",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/anysex.js",
+      "sha256": "a52c0e9ee3dc129abb769b8a855d090d6d3efe745855c31e6bd2673da0aa7607",
+      "size": 84149,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fr.anysex.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "AnySex (18+) vérifié : catalogue, recherche, fiche et cinq flux MP4 directs.",
+        "en": "AnySex (18+) verified: catalog, search, details, and five direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fr.anysex.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.beeg",
+      "name": "Beeg",
+      "version": 3,
+      "versionName": "1.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 130,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/beeg.js",
+      "sha256": "7f5e9d5734cee79884b6764db93309840246b513b4ace8b5b7ad922743d9916c",
+      "size": 39247,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis Beeg (18+)",
+        "en": "Adult videos from Beeg (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://beeg.com",
+      "permissions": [
+        "INTERNET",
+        "DOWNLOAD",
+        "WEBSOCKET"
+      ],
+      "networkHosts": [
+        "search.externulls.com"
+      ]
+    },
+    {
+      "id": "dev.endlesssea.ext.cinetimes",
+      "name": "Cinetimes",
+      "version": 3,
+      "versionName": "1.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cinetimes.js",
+      "sha256": "ee3d6f0ecbb9baa78dad49119f7bb4ba2965b10120844f55c28de28a710f82ef",
+      "size": 30913,
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Films du domaine public et libres de droits, lus depuis Internet Archive et Wikimedia Commons",
+        "en": "Public-domain and freely licensed films, served from the Internet Archive and Wikimedia Commons"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://cinetimes.org",
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321"
+      }
+    },
+    {
+      "id": "dev.endlesssea.ext.coflix",
+      "name": "Coflix",
+      "version": 17,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/coflix.js",
+      "sha256": "d36d2b64dd61f524ed5e2cf2090bb8672820cfae2a5317f378c0c79f15540370",
+      "size": 38342,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4",
+        "en": "Movies, series and anime in French from Coflix, direct MP4 playback"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://coflix.cx"
+    },
+    {
+      "id": "dev.endlesssea.ext.cpasmieux",
+      "name": "CpasMieux",
+      "version": 17,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/cpasmieux.js",
+      "sha256": "d220c3da7771a2abaf0e3b601fd78a207a351721e90d3d05fe454aec3185c2bb",
+      "size": 36133,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/cpasmieux.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films, series et animes en streaming VF et VOSTFR depuis CpasMieux",
+        "en": "Movies, series and anime in French from CpasMieux"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://www.cpasmieux.is"
+    },
+    {
+      "id": "dev.endlesssea.ext.drtuber",
+      "name": "DrTuber",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/drtuber.js",
+      "sha256": "1ee989cc4f0c2cc3d428f5cd1a11278228246df228d7884a9132765672983952",
+      "size": 84176,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.drtuber.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "DrTuber (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "DrTuber (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.drtuber.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.efukt",
+      "name": "EFukt",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/efukt.js",
+      "sha256": "a1f167304ce8a37fb68e58f69f6ee2d9d5043598b13b714b7b5be15263b73544",
+      "size": 79936,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=efukt.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "EFukt (18+) vérifié : catalogue, recherche, affiches CSS, fiche et MP4 direct téléchargeable.",
+        "en": "EFukt (18+) verified: catalog, search, CSS posters, details, and downloadable direct MP4."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://efukt.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.epawg",
+      "name": "ePawg",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/epawg.js",
+      "sha256": "4f9a25a6ebe72691dda75ad936627df7ce59307a072d00318073195dba8f26a6",
+      "size": 79823,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=epawg.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "ePawg (18+) vérifié : catalogue, recherche, fiche et MP4 signé HTTP 206.",
+        "en": "ePawg (18+) verified: catalog, search, details, and HTTP 206 signed MP4."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://epawg.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.eporner",
+      "name": "EPorner",
+      "version": 9,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/eporner.js",
+      "sha256": "c1feac35a5976fc5d1d0aebe53e03ef9c34cb0ff467c9572a0ffbf5ca9b04296",
+      "size": 29027,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/eporner.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis EPorner (18+)",
+        "en": "Adult videos from EPorner (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.eporner.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.freepornvideos",
+      "name": "FreePornVideos",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/freepornvideos.js",
+      "sha256": "fb275dcdeae2e5dc2c219c75f62e17568d741cedd0a944ceca9f51d1a70a0b66",
+      "size": 81045,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.freepornvideos.xxx&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "FreePornVideos (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et deux flux MP4 directs.",
+        "en": "FreePornVideos (18+) verified end to end on 2026-10-04: catalog, search, details, and two direct MP4 streams."
+      },
+      "author": {
+        "name": "kerimmkirac (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.freepornvideos.xxx/fr"
+    },
+    {
+      "id": "dev.endlesssea.ext.frembed",
+      "name": "Frembed",
+      "version": 8,
+      "versionName": "2.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
+      "sha256": "44ab6317df70d4471f06498f4f007d5f8c4c0ab1f86431ff4448b11c93c72cfe",
+      "size": 38256,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)",
+        "en": "Movies and series in French from Frembed"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://frembed.rest"
+    },
+    {
+      "id": "dev.endlesssea.ext.frenchstream",
+      "name": "French-Stream",
+      "version": 14,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/french-stream.js",
+      "sha256": "227323a9fefc1f6869f7932bf8268d2548d61820a1a2d8d3f15460c4f5b08bd0",
+      "size": 48411,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream",
+        "en": "Movies, series and anime in French from French-Stream"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://fs26.lol"
+    },
+    {
+      "id": "dev.endlesssea.ext.fullporner",
+      "name": "FullPorner",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/fullporner.js",
+      "sha256": "e5f29f97775ae40d195ea194bdaa571e5f9be282020f0a846ecdb4727770dfd4",
+      "size": 79901,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fullporner.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "FullPorner (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture MP4.",
+        "en": "FullPorner (18+) verified end to end on 2026-10-04: catalog, search, details, and MP4 playback."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fullporner.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.gfsvids",
+      "name": "GFsVids",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/gfsvids.js",
+      "sha256": "44fa7bff37c455fae14be62fff496005f8f07a37db5a5f43d668d52efc92aa0f",
+      "size": 79750,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.gfsvideos.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "GFsVids (18+) vérifié : catalogue, recherche, fiche et MP4 HTTP 206.",
+        "en": "GFsVids (18+) verified: catalog, search, details, and HTTP 206 MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.gfsvideos.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hclips",
+      "name": "HClips",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hclips.js",
+      "sha256": "31753bad66e84c9b71a9791dfdd982a3047d9b998049de8f8dd4a9de5879ed34",
+      "size": 84333,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hclips.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HClips (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "HClips (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hclips.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hdss",
+      "name": "HDSS (French-Stream)",
+      "version": 8,
+      "versionName": "2.0.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdss.js",
+      "sha256": "c003ccb6369f746af26c5bf4b3cd6fb61debb8226c2ef6d90fcb1754660f72b4",
+      "size": 35136,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc",
+        "en": "French movies and series from HDSS, hosters resolved through frvideosrc"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://french-stream.cv"
+    },
+    {
+      "id": "dev.endlesssea.ext.heavyr",
+      "name": "HeavyR",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/heavyr.js",
+      "sha256": "64225505c131e77710f48d522a649cc966f7eec0302fef524dd73c4fe828c0f7",
+      "size": 83463,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.heavy-r.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HeavyR — extension avec vérification anti-robot WebView et reprise automatique (lot CAPTCHA expérimental).",
+        "en": "HeavyR — extension with WebView anti-bot verification and automatic retry (experimental CAPTCHA batch)."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.heavy-r.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hentaivostfr",
+      "name": "Hentai VostFR",
+      "version": 9,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hentaivostfr.js",
+      "sha256": "4c908184c67e8b99bc1c552aa4e0acb11b094df80198c7bf3368cefe9317c78e",
+      "size": 28736,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hentaivostfr.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Hentai en VOSTFR depuis Hentai-VostFR (18+)",
+        "en": "Hentai subtitled in French (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hentai-vostfr.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hentaiworld",
+      "name": "HentaiWorld",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hentaiworld.js",
+      "sha256": "b80032e9a37ce47ba6a8487f726e29943e208faa757245ac920f604a40355f7c",
+      "size": 79687,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hentaiworld.tv&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "HentaiWorld (18+) vérifié : catalogue, recherche, fiche, HLS et MP4 HTTP 206.",
+        "en": "HentaiWorld (18+) verified: catalog, search, details, HLS, and HTTP 206 MP4."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hentaiworld.tv"
+    },
+    {
+      "id": "dev.endlesssea.ext.hotmovs",
+      "name": "Hotmovs",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hotmovs.js",
+      "sha256": "29d809d91ca91f1a1f9e98246d9aa848f5c5dd46a839b4848b1473c5785f3d77",
+      "size": 84351,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=hotmovs.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Hotmovs (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "Hotmovs (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hotmovs.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.hqporner",
+      "name": "HQPorner",
+      "version": 13,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hqporner.js",
+      "sha256": "e46f9f927fb44e3a21fc6e944185ad211347c730f60fa70a30ef9802087e318d",
+      "size": 34617,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png",
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.",
+        "en": "HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://hqporner.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.javtiful",
+      "name": "Javtiful",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/javtiful.js",
+      "sha256": "784481b95f33d0329383832b741c5c95ce8432662824766a9710db18bf27c14f",
+      "size": 80159,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=javtiful.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Javtiful (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture MP4.",
+        "en": "Javtiful (18+) verified end to end on 2026-10-04: catalog, search, details, and MP4 playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://javtiful.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.maheir",
+      "name": "Maheir",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/maheir.js",
+      "sha256": "34d6b9309de2a3d054adc3013fb8264011b294ad61cd5cc2cb9299099c7dfdc7",
+      "size": 79752,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=maheir.com&sz=128",
+      "languages": [
+        "tr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Maheir (18+) vérifié : catalogue, recherche, fiche et HLS adaptatif dont les segments MPEG-TS répondent HTTP 206.",
+        "en": "Maheir (18+) verified: catalog, search, details, and adaptive HLS with HTTP 206 MPEG-TS segments."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://maheir.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.missav",
+      "name": "MissAV",
+      "version": 11,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/missav.js",
+      "sha256": "8412d34ca9b87dd3b4d2d33d5ffed8f265b32a1f1e74d562ac08b645d9763988",
+      "size": 30763,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/missav.png",
+      "languages": [
+        "ja",
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos JAV depuis MissAV (18+)",
+        "en": "JAV videos from MissAV (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://missav.live"
+    },
+    {
+      "id": "dev.endlesssea.ext.moviebox",
+      "name": "MovieBox",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/moviebox.js",
+      "sha256": "c6eaaccada0a32a28e6a1db06c1da50d1f4c0d16f4d803ade3abf15f6ae6994e",
+      "size": 82203,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=movieboxhd.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "MovieBox vérifié : catalogue, recherche, fiche et MP4 direct confirmé HTTP 206.",
+        "en": "MovieBox verified: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://movieboxhd.net"
+    },
+    {
+      "id": "dev.endlesssea.ext.movix",
+      "name": "Movix",
+      "version": 14,
+      "versionName": "2.0.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movix.js",
+      "sha256": "11d32530adb240ee4983038ebed19ba2a4e1a223aded39c8762eb9615f7a7c4c",
+      "size": 33360,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB",
+        "en": "HD movies and series in French through the Movix API, TMDB catalogue"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://movix.free"
+    },
+    {
+      "id": "dev.endlesssea.ext.muiflix",
+      "name": "MuiFlix",
+      "version": 5,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/muiflix.js",
+      "sha256": "9a3d91df9e5f38f0b4214073acccac33d20d35f5792db955a99c21c984a6eabd",
+      "size": 31894,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/muiflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films, séries et animes en VF et VOSTFR depuis MuiFlix",
+        "en": "Movies, series and anime in French from MuiFlix"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://muiflix.org"
+    },
+    {
+      "id": "dev.endlesssea.ext.noodlemagazine",
+      "name": "Noodle Magazine",
+      "version": 11,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/noodlemagazine.js",
+      "sha256": "c6b6666332c9e4024bcc50485ac5a26bfebfc9b67d6b5651f22e7a5672992313",
+      "size": 29763,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/noodlemagazine.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis Noodle Magazine (18+)",
+        "en": "Adult videos from Noodle Magazine (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://noodlemagazine.com"
+    },
+    {
+      "id": "dev.endlesssea.pack.extractors",
+      "name": "Pack Extracteurs",
+      "version": 9,
+      "versionName": "1.7.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/extractors-pack.js",
+      "sha256": "f57edd4853a55c43f8ec419576b27f31ed152a30047db44264a2ac1a77e9ebe6",
+      "size": 59001,
+      "languages": [
+        "fr"
+      ],
+      "types": [],
+      "description": {
+        "fr": "44 extracteurs intégrés au registre partagé, utilisables pour la lecture et le téléchargement MP4/HLS/DASH avec repli natif.",
+        "en": "44 shared-registry extractors for MP4/HLS/DASH playback and downloads, with built-in fallback."
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://github.com/Darkshado4321/endlesssea-extensions"
+    },
+    {
+      "id": "dev.endlesssea.ext.porncom",
+      "name": "Porn.com",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porncom.js",
+      "sha256": "929f3d396dd798e1cfbb72b8b97344f41bd6a420a8aa2a7cb5e58c96516eb2dd",
+      "size": 79933,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Porn.com (18+) vérifié : catalogue, recherche, fiche et flux HLS/MP4 directs téléchargeables.",
+        "en": "Porn.com (18+) verified: catalog, search, details, and downloadable direct HLS/MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porn.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.porn00",
+      "name": "Porn00",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porn00.js",
+      "sha256": "f98ff059e1f28d990adc867db29519aa8be269efa9a8b734ef1c085e4c9e3771",
+      "size": 80191,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porn00.org&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Porn00 (18+) vérifié : catalogue, recherche, fiche et deux MP4 signés HTTP 206, publicités exclues.",
+        "en": "Porn00 (18+) verified: catalog, search, details, and two HTTP 206 signed MP4 streams with ads excluded."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porn00.org"
+    },
+    {
+      "id": "dev.endlesssea.ext.porndig",
+      "name": "PornDig",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/porndig.js",
+      "sha256": "57a0c19fe3c10de01d315225c99b357ddd140e7848d1e8a513be6454fa8de661",
+      "size": 85285,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.porndig.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "PornDig (18+) vérifié : catalogue, recherche, fiche et dix flux MP4 directs.",
+        "en": "PornDig (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.porndig.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.pornhat",
+      "name": "PornHat",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhat.js",
+      "sha256": "bc558bb7ea7b3c193f5ce24553438e53bb0ba335f50a22c10d523d751f821574",
+      "size": 81931,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.pornhat.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Extension PornHat (18+) vérifiée de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture.",
+        "en": "PornHat extension (18+) verified end to end on 2026-10-04: catalog, search, details, and playback."
+      },
+      "author": {
+        "name": "kerimmkirac (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.pornhat.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.pornhub",
+      "name": "Pornhub",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornhub.js",
+      "sha256": "37d3ed543ed4f76a8a98bd4e86a73baccdce89539943750d258be4fb5bad77fd",
+      "size": 30282,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis Pornhub (18+)",
+        "en": "Adult videos from Pornhub (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.pornhub.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.pornone",
+      "name": "PornOne",
+      "version": 12,
+      "versionName": "2.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/pornone.js",
+      "sha256": "125f5f3e618d9af0a16f092e6982354fc8b56514c48dadf236cb7b43a187a959",
+      "size": 31404,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis PornOne (18+)",
+        "en": "Adult videos from PornOne (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://pornone.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.redgifs",
+      "name": "Redgifs",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/redgifs.js",
+      "sha256": "1994981a33261dd1be402b6853b555dfe42de16822d24ec36b702b217fb8e1c8",
+      "size": 79988,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.redgifs.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "RedGIFs (18+) vérifié de bout en bout le 2026-10-04 : API, recherche, fiche et lecture HD/SD.",
+        "en": "RedGIFs (18+) verified end to end on 2026-10-04: API, search, details, and HD/SD playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.redgifs.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.redtube",
+      "name": "RedTube",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/redtube.js",
+      "sha256": "a584eac917e169c7aad35d44e97e631c197f0ecaecec9e517d6cf7294da2ab69",
+      "size": 84171,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=fr.redtube.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "RedTube (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "RedTube (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://fr.redtube.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.rule34video",
+      "name": "Rule34video",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/rule34video.js",
+      "sha256": "4c5889963ee1ae163a6e1204d360e29e928a7b5be2fac93b2917fc19ccedad6b",
+      "size": 81988,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=rule34video.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Extension Rule34video (18+) vérifiée de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture.",
+        "en": "Rule34video extension (18+) verified end to end on 2026-10-04: catalog, search, details, and playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://rule34video.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.seriestreaming",
+      "name": "SerieStreaming",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/seriestreaming.js",
+      "sha256": "7652afb506ba8c8e2dc0c3a91911551343d4ed9110e5238b94b35ed1357dcf13",
+      "size": 80402,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=seriestreaming.top&sz=128",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SerieStreaming vérifié : catalogue, recherche réelle, fiches et HLS Vidzy multi-audio VF/VO téléchargeable.",
+        "en": "SerieStreaming verified: catalog, real search, details, and downloadable Vidzy HLS with French/original audio."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://seriestreaming.top"
+    },
+    {
+      "id": "dev.endlesssea.ext.sexu",
+      "name": "SexU",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sexu.js",
+      "sha256": "be47b09dfbdcf039746750c142c5c8f613862b13cc09bcdfcc5489fc91d7e3d8",
+      "size": 79601,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sexu.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SexU (18+) vérifié : catalogue, recherche, fiche et MP4 480p HTTP 206.",
+        "en": "SexU (18+) verified: catalog, search, details, and HTTP 206 480p MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://sexu.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.sexvid",
+      "name": "SexVid",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sexvid.js",
+      "sha256": "f77d171c47fcbbf607b7412ab4f3431c438e67e01634fc23d5b0909c8f722f06",
+      "size": 80083,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.sexvid.xxx&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "SexVid (18+) vérifié : catalogue, recherche, fiche, catégories et MP4 signé HTTP 206.",
+        "en": "SexVid (18+) verified: catalog, search, details, categories, and HTTP 206 signed MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.sexvid.xxx"
+    },
+    {
+      "id": "dev.endlesssea.ext.sxyprn",
+      "name": "Sxyprn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/sxyprn.js",
+      "sha256": "3fadb29db24a5216fc9f2037af1582ccb067b57d12e648d8837bf13d17a07c2c",
+      "size": 80626,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=sxyprn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Sxyprn (18+) vérifié : catalogue, recherche, métadonnées nettoyées et flux MP4 CDN.",
+        "en": "Sxyprn (18+) verified: catalog, search, cleaned metadata, and CDN MP4 playback."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://sxyprn.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.thumbzilla",
+      "name": "Thumbzilla",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/thumbzilla.js",
+      "sha256": "df9059c635fd768eaa008392070253c624bf47334614e0af05b974a9ec28998a",
+      "size": 84236,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.thumbzilla.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Thumbzilla (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "Thumbzilla (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.thumbzilla.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.trendyporn",
+      "name": "TrendyPorn",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/trendyporn.js",
+      "sha256": "0e54657771e598d682c6d9e650a02debfc74e232e80eaeafbba6366431d6f48a",
+      "size": 30093,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis TrendyPorn (18+)",
+        "en": "Adult videos from TrendyPorn (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.trendyporn.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.tube8",
+      "name": "Tube8",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/tube8.js",
+      "sha256": "a46e80383a9183fbefec544a9ee0125a317099ad8258f1821c44fe0885d6f8f0",
+      "size": 84172,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.tube8.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Tube8 (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "Tube8 (18+) verified end to end with direct MP4 playback."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.tube8.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.txxx",
+      "name": "Txxx",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/txxx.js",
+      "sha256": "5fce2741dc9c536638c70e4991a47a2e59b354130036f46d2c8a80f025035188",
+      "size": 84328,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=txxx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Txxx (18+) vérifié via API : catalogue, recherche, fiche et MP4 direct HTTP 206.",
+        "en": "Txxx (18+) verified through its API: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://txxx.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.unusualpornx",
+      "name": "UnusualPornX",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/unusualpornx.js",
+      "sha256": "d1d715fc34a6d3ea884dc52099bb607933ef1e096bff10d8d1b2c54c3e263954",
+      "size": 79939,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=unusualpornx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "UnusualPornX (18+) vérifié : catalogue, recherche, fiche et trois MP4 signés HTTP 206.",
+        "en": "UnusualPornX (18+) verified: catalog, search, details, and three HTTP 206 signed MP4 streams."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://unusualpornx.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.vostfree",
+      "name": "VostFree",
+      "version": 15,
+      "versionName": "2.1.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/vostfree.js",
+      "sha256": "0b883fbc7f0626e0c729f45521a35550c7c81d095ae202fbe4a15151dec2e397",
+      "size": 33571,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "ANIME",
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Animes et films en VF et VOSTFR depuis VostFree",
+        "en": "Anime and movies in French from VostFree"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://vostfree.ws"
+    },
+    {
+      "id": "dev.endlesssea.ext.watchhentai",
+      "name": "WatchHentai",
+      "version": 9,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/watchhentai.js",
+      "sha256": "67543fabd75dae7af13be53fc89df866c4c605b9230a570b1a952c94bdae07fb",
+      "size": 30202,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/watchhentai.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Hentai en VOSTEN depuis WatchHentai (18+)",
+        "en": "Hentai from WatchHentai (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://watchhentai.net"
+    },
+    {
+      "id": "dev.endlesssea.ext.wiflix",
+      "name": "Wiflix (Flemmix)",
+      "version": 13,
+      "versionName": "2.0.1",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/wiflix.js",
+      "sha256": "a24420125cbf77a6e244e7bfc0dea6643d09bb8ad1e3afe64a6d44ec9fd16e58",
+      "size": 38613,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/wiflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES"
+      ],
+      "description": {
+        "fr": "Films et series en VF et VOSTFR depuis Wiflix (Flemmix)",
+        "en": "Movies and series in French from Wiflix (Flemmix)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://flemmix.bio"
+    },
+    {
+      "id": "dev.endlesssea.ext.xalaflix",
+      "name": "XalaFlix (Purstream)",
+      "version": 10,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xalaflix.js",
+      "sha256": "898c7f19014ed33039090ba02739c7c77144db63fa4cde8d5a5895deb075d81c",
+      "size": 32490,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xalaflix.png",
+      "languages": [
+        "fr"
+      ],
+      "types": [
+        "MOVIE",
+        "SERIES",
+        "ANIME"
+      ],
+      "description": {
+        "fr": "Films, series et animes en VF et VOSTFR depuis Purstream, en lecture directe",
+        "en": "Movies, series and anime in French from Purstream, direct playback"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://purstream.wiki"
+    },
+    {
+      "id": "dev.endlesssea.ext.xchina",
+      "name": "XChina",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xchina.js",
+      "sha256": "10eb35507e77eb53ed16dcd7cdecc10eae7f7745dc22030a05dc57d9dbf23077",
+      "size": 80453,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=en.xchina.co&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XChina (18+) vérifié : catalogue, recherche FC2, fiche et HLS 720p avec segment MPEG-TS HTTP 206.",
+        "en": "XChina (18+) verified: catalog, FC2 search, details, and 720p HLS with an HTTP 206 MPEG-TS segment."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://en.xchina.co"
+    },
+    {
+      "id": "dev.endlesssea.ext.xfantazy",
+      "name": "XFantazy",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xfantazy.js",
+      "sha256": "6ef56e87ee4f67965ce6201f1fee14cee80763881579f83f669a5966e87dc56e",
+      "size": 81765,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=x-fantazy.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XFantazy (18+) vérifié : catalogue, recherche, fiche et MP4 360p obtenu par l’API officielle avec jeton client.",
+        "en": "XFantazy (18+) verified: catalog, search, details, and 360p MP4 retrieved through the official API with a client token."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://x-fantazy.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.xhamster",
+      "name": "xHamster",
+      "version": 7,
+      "versionName": "2.1.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xhamster.js",
+      "sha256": "9aefd767aadd7f7447569223468ce7c2f4f739f9f99629d2a09c6a4daa367ee7",
+      "size": 30322,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xhamster.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis xHamster (18+)",
+        "en": "Adult videos from xHamster (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://xhamster.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.xnxx",
+      "name": "XNXX",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xnxx.js",
+      "sha256": "af8c408970b6b95c7570ad15b880c5aa0e779b3a97f8e83440118a5923375381",
+      "size": 79787,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.xnxx.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "XNXX (18+) vérifié : catalogue Best, recherche, fiche et flux HLS/MP4 directs téléchargeables.",
+        "en": "XNXX (18+) verified: Best catalog, search, details, and downloadable direct HLS/MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.xnxx.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.xozilla",
+      "name": "Xozilla",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xozilla.js",
+      "sha256": "de926fa15ec497af9b482217a01311bacdd127658b55b3995d0b2cf0c6de7a48",
+      "size": 79866,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.xozilla.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Xozilla (18+) vérifié : catalogue, recherche, fiche et quatre MP4 directs sans médias publicitaires.",
+        "en": "Xozilla (18+) verified: catalog, search, details, and four direct MP4 streams without ad media."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.xozilla.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.xvideos",
+      "name": "XVideos",
+      "version": 11,
+      "versionName": "2.0.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/xvideos.js",
+      "sha256": "e60cf76b0c5f6b02d6e2f1e2a7c383b944487a72c7c1798359e870a8025b9833",
+      "size": 29737,
+      "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xvideos.png",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Vidéos pour adultes depuis XVideos (18+)",
+        "en": "Adult videos from XVideos (18+)"
+      },
+      "author": {
+        "name": "Darkshado4321",
+        "url": "https://github.com/Darkshado4321/endlesssea-extensions"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.xvideos.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.yesporn",
+      "name": "Yesporn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/yesporn.js",
+      "sha256": "59b33513ab5387eefc44e0de27224292488d61b8775938a1c3994920b17e7236",
+      "size": 79875,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=yesporn.vip&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Yesporn (18+) vérifié : catalogue, recherche, fiche et trois qualités MP4.",
+        "en": "Yesporn (18+) verified: catalog, search, details, and three MP4 qualities."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://yesporn.vip"
+    },
+    {
+      "id": "dev.endlesssea.ext.youjizz",
+      "name": "YouJizz",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/youjizz.js",
+      "sha256": "aebaa2e52b1cf60f42398c02017592e19d0a888ca0eafb79aed8993b10dec6ac",
+      "size": 84429,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.youjizz.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "YouJizz (18+) vérifié de bout en bout le 2026-10-04 : catalogue, recherche, fiche et lecture MP4/HLS.",
+        "en": "YouJizz (18+) verified end to end on 2026-10-04: catalog, search, details, and MP4/HLS playback."
+      },
+      "author": {
+        "name": "kraptor (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.youjizz.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.youperv",
+      "name": "Youperv",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/youperv.js",
+      "sha256": "bab08d28502265d5074a2692aa303ed9983b1a554e751b3eeafa6b4c5d6dcd04",
+      "size": 79755,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=youperv.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Youperv (18+) vérifié : catalogue, recherche, fiche et un flux MP4.",
+        "en": "Youperv (18+) verified: catalog, search, details, and one MP4 stream."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://youperv.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.youporn",
+      "name": "YouPorn",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/youporn.js",
+      "sha256": "9beb9a403af27e8cfd479d18a65f392e4d314fdaefc2204a81ba608d1c1435f7",
+      "size": 84188,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=www.youporn.com&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "YouPorn (18+) vérifié : catalogue, recherche, fiche et douze flux MP4 directs.",
+        "en": "YouPorn (18+) verified: catalog, search, details, and twelve direct MP4 streams."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://www.youporn.com"
+    }
+  ],
+  "channel": "STABLE",
+  "verifiedAt": "2026-10-04"
+}
