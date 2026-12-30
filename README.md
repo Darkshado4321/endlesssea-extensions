@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v261** ;
-- **61 entrées** : 60 sources de catalogue et un pack d’extracteurs ;
-- **45 sources adultes**, masquées selon les réglages de l’application ;
+- index **v262** ;
+- **62 entrées** : 61 sources de catalogue et un pack d’extracteurs ;
+- **46 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -45,6 +45,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | FullPorner 🔞 | `dev.endlesssea.ext.fullporner` | 0.2.0 (2) | en | MOVIE |
 | GFsVids 🔞 | `dev.endlesssea.ext.gfsvids` | 0.2.0 (2) | en | MOVIE |
 | HClips 🔞 | `dev.endlesssea.ext.hclips` | 0.2.0 (2) | en | MOVIE |
+| HentaiWorld 🔞 | `dev.endlesssea.ext.hentaiworld` | 0.2.0 (2) | en | MOVIE |
 | Hotmovs 🔞 | `dev.endlesssea.ext.hotmovs` | 0.2.0 (2) | en | MOVIE |
 | HDSS (French-Stream) | `dev.endlesssea.ext.hdss` | 2.0.1 (8) | fr | MOVIE, SERIES |
 | Hentai VostFR 🔞 | `dev.endlesssea.ext.hentaivostfr` | 2.0.0 (9) | fr | ANIME |
