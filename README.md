@@ -14,9 +14,9 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 
 ## État publié
 
-- index **v263** ;
-- **63 entrées** : 62 sources de catalogue et un pack d’extracteurs ;
-- **46 sources adultes**, masquées selon les réglages de l’application ;
+- index **v264** ;
+- **64 entrées** : 63 sources de catalogue et un pack d’extracteurs ;
+- **47 sources adultes**, masquées selon les réglages de l’application ;
 - scripts JavaScript contrôlés par taille et empreinte SHA-256.
 
 | Extension | Identifiant | Version | Langues | Types |
@@ -52,6 +52,7 @@ L’application lit l’index, affiche le catalogue et installe ou met à jour c
 | Javtiful 🔞 | `dev.endlesssea.ext.javtiful` | 0.2.0 (2) | en | MOVIE |
 | HeavyR 🔞 | `dev.endlesssea.ext.heavyr` | 0.2.0 (2) | en | MOVIE |
 | HQPorner 🔞 | `dev.endlesssea.ext.hqporner` | 2.1.0 (13) | en, fr | MOVIE |
+| Maheir 🔞 | `dev.endlesssea.ext.maheir` | 0.2.0 (2) | tr | MOVIE |
 | MissAV 🔞 | `dev.endlesssea.ext.missav` | 2.0.0 (11) | ja, en | MOVIE |
 | Movix | `dev.endlesssea.ext.movix` | 2.0.1 (14) | fr | MOVIE, SERIES, ANIME |
 | MuiFlix | `dev.endlesssea.ext.muiflix` | 2.0.0 (5) | fr | MOVIE, SERIES, ANIME |

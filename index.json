@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 263,
+  "version": 264,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -749,6 +749,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://javtiful.com"
+    },
+    {
+      "id": "dev.endlesssea.ext.maheir",
+      "name": "Maheir",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/maheir.js",
+      "sha256": "34d6b9309de2a3d054adc3013fb8264011b294ad61cd5cc2cb9299099c7dfdc7",
+      "size": 79752,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=maheir.com&sz=128",
+      "languages": [
+        "tr"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "Maheir (18+) vérifié : catalogue, recherche, fiche et HLS adaptatif dont les segments MPEG-TS répondent HTTP 206.",
+        "en": "Maheir (18+) verified: catalog, search, details, and adaptive HLS with HTTP 206 MPEG-TS segments."
+      },
+      "author": {
+        "name": "ByAyzen (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": true,
+      "sourceUrl": "https://maheir.com"
     },
     {
       "id": "dev.endlesssea.ext.missav",
