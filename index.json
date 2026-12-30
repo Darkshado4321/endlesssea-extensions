@@ -3,7 +3,7 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 260,
+  "version": 261,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
@@ -750,6 +750,35 @@
       },
       "nsfw": true,
       "sourceUrl": "https://missav.live"
+    },
+    {
+      "id": "dev.endlesssea.ext.moviebox",
+      "name": "MovieBox",
+      "version": 2,
+      "versionName": "0.2.0",
+      "apiVersion": 1,
+      "minAppVersion": 1,
+      "kind": "JS",
+      "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/moviebox.js",
+      "sha256": "c6eaaccada0a32a28e6a1db06c1da50d1f4c0d16f4d803ade3abf15f6ae6994e",
+      "size": 82203,
+      "iconUrl": "https://www.google.com/s2/favicons?domain=movieboxhd.net&sz=128",
+      "languages": [
+        "en"
+      ],
+      "types": [
+        "MOVIE"
+      ],
+      "description": {
+        "fr": "MovieBox vérifié : catalogue, recherche, fiche et MP4 direct confirmé HTTP 206.",
+        "en": "MovieBox verified: catalog, search, details, and HTTP 206 direct MP4."
+      },
+      "author": {
+        "name": "Milly (portage Endless Sea)",
+        "url": "https://github.com/Kraptor123/Cs-GizliKeyif"
+      },
+      "nsfw": false,
+      "sourceUrl": "https://movieboxhd.net"
     },
     {
       "id": "dev.endlesssea.ext.movix",
