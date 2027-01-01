@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.beeg","name":"Beeg","version":3,"versionName":"1.2.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBSOCKET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Beeg (18+)","en":"Adult videos from Beeg (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png","sourceUrl":"https://beeg.com","networkHosts":["search.externulls.com"]}
+// @manifest {"id": "dev.endlesssea.ext.beeg", "name": "Beeg", "version": 4, "versionName": "1.2.1", "apiVersion": 1, "languages": ["en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD", "WEBSOCKET"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Vidéos pour adultes depuis Beeg (18+)", "en": "Adult videos from Beeg (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/beeg.png", "sourceUrl": "https://beeg.com", "networkHosts": ["search.externulls.com"]}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

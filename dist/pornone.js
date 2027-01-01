@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.pornone","name":"PornOne","version":12,"versionName":"2.1.1","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis PornOne (18+)","en":"Adult videos from PornOne (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png","sourceUrl":"https://pornone.com"}
+// @manifest {"id": "dev.endlesssea.ext.pornone", "name": "PornOne", "version": 13, "versionName": "2.1.2", "apiVersion": 1, "languages": ["en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Vidéos pour adultes depuis PornOne (18+)", "en": "Adult videos from PornOne (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornone.png", "sourceUrl": "https://pornone.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

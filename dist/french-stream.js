@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.frenchstream","name":"French-Stream","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream","en":"Movies, series and anime in French from French-Stream"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png","sourceUrl":"https://fs3.site"}
+// @manifest {"id": "dev.endlesssea.ext.frenchstream", "name": "French-Stream", "version": 15, "versionName": "2.1.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES", "ANIME"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films, series et animes en VF, VFF, VFQ et VOSTFR depuis French-Stream", "en": "Movies, series and anime in French from French-Stream"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/french-stream.png", "sourceUrl": "https://fs3.site"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

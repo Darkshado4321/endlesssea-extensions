@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.hdss","name":"HDSS (French-Stream)","version":8,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc","en":"French movies and series from HDSS, hosters resolved through frvideosrc"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png","sourceUrl":"https://hdss.now"}
+// @manifest {"id": "dev.endlesssea.ext.hdss", "name": "HDSS (French-Stream)", "version": 10, "versionName": "2.1.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films et series en VF et VOSTFR depuis HDSS, hebergeurs resolus via frvideosrc", "en": "French movies and series from HDSS, hosters resolved through frvideosrc"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png", "sourceUrl": "https://hdss.now"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

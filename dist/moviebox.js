@@ -1,4 +1,4 @@
-// @manifest {"id":"dev.endlesssea.ext.moviebox","name":"MovieBox","version":2,"versionName":"0.2.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Milly (portage Endless Sea)","url":"https://github.com/Kraptor123/Cs-GizliKeyif"},"description":{"fr":"MovieBox vérifié : catalogue, recherche, fiche et MP4 direct confirmé HTTP 206.","en":"MovieBox verified: catalog, search, details, and HTTP 206 direct MP4."},"nsfw":false,"iconUrl":"https://www.google.com/s2/favicons?domain=movieboxhd.net&sz=128","sourceUrl":"https://movieboxhd.net"}
+// @manifest {"id": "dev.endlesssea.ext.moviebox", "name": "MovieBox", "version": 3, "versionName": "0.2.1", "apiVersion": 1, "languages": ["en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Milly (portage Endless Sea)", "url": "https://github.com/Kraptor123/Cs-GizliKeyif"}, "description": {"fr": "Films et séries MovieBox. 0.2.1 : subjectId retrouvé par la recherche du site quand le paramètre id manque, base d'API suivant le domaine réel (moviebox26.com), plus de plantage sur le chemin générique.", "en": "MovieBox movies and series. 0.2.1: subjectId resolved through the site search when the id parameter is missing, API base follows the real domain, no crash on the generic path."}, "nsfw": false, "iconUrl": "https://www.google.com/s2/favicons?domain=movieboxhd.net&sz=128", "sourceUrl": "https://movieboxhd.net"}
 // Moteur commun des extensions Endless Sea portées depuis CloudStream.
 // La configuration propre à chaque site est injectée dans SITE par le
 // générateur (tools/generate.py) : domaine, rubriques, motifs de
@@ -754,16 +754,57 @@ function cardsFromDataId(page, pageUrl) {
 }
 
 // MovieBox : API du site (detail + subject/play), genres et saisons réels.
-function isMovieBox() { return /movieboxhd\.net/i.test(SITE.base); }
+function isMovieBox() { return /moviebox/i.test(SITE.base); }
+/* Base d'API : le site change de domaine (movieboxhd.net -> moviebox26.com) et
+ * redirige ; les API `wefeed-h5api-bff` répondent alors sur le domaine de la
+ * page. On prend donc l'hôte réel de la fiche, pas la constante SITE. */
+function movieBoxApiBase(pageUrl) {
+  try {
+    const h = new URL(String(pageUrl)).host;
+    if (/moviebox/i.test(h)) return "https://" + h;
+  } catch (e) {}
+  return SITE.base;
+}
 function movieBoxIds(pageUrl) {
-  const slug = (String(pageUrl).split("/play/")[1] || "").split(/[/?#]/)[0];
-  const id = ((/[?&]id=(\d+)/.exec(pageUrl) || [])[1] || "");
+  const brut = String(pageUrl);
+  const slug = (brut.split("/play/")[1] || "").split(/[/?#]/)[0];
+  let id = ((/[?&](?:amp;)?id=(\d+)/.exec(brut) || [])[1] || "");
   return { slug: slug, id: id };
 }
-async function movieBoxLoad(pageUrl) {
+/* Le paramètre `id` est parfois perdu (lien recopié, redirection courte) : la
+ * fiche s'ouvre alors sans aucun serveur. On retrouve le subjectId par le
+ * moteur de recherche du site, en comparant le slug de la fiche. */
+async function movieBoxIdsComplets(pageUrl) {
   const ids = movieBoxIds(pageUrl);
+  if (ids.id && ids.slug) return ids;
+  const base = movieBoxApiBase(pageUrl);
+  try {
+    if (ids.slug) {
+      const mots = ids.slug.replace(/-[A-Za-z0-9]{8,16}$/, "").replace(/-+/g, " ").trim();
+      const html = await fetchPage(base + "/web/searchResult?keyword=" + encodeURIComponent(mots), pageUrl);
+      const re = /href="([^"]*\/play\/[^"]*)"/g;
+      let m;
+      while ((m = re.exec(html || "")) !== null) {
+        const url = m[1].replace(/&amp;/g, "&");
+        const slug2 = (url.split("/play/")[1] || "").split(/[/?#]/)[0];
+        const id2 = (/[?&]id=(\d+)/.exec(url) || [])[1] || "";
+        if (id2 && slug2 === ids.slug) { ids.id = id2; return ids; }
+      }
+    }
+    // Dernier recours : la page elle-même porte parfois son subjectId.
+    if (!ids.id) {
+      const page = await fetchPage(pageUrl, pageUrl);
+      const cands = [...String(page || "").matchAll(/"subjectId"\s*:\s*"?(\d{8,})"?/g)].map(function (x) { return x[1]; });
+      if (cands.length) ids.id = cands.sort(function (a, b) { return b.length - a.length; })[0];
+    }
+  } catch (e) {}
+  return ids;
+}
+async function movieBoxLoad(pageUrl) {
+  const ids = await movieBoxIdsComplets(pageUrl);
   if (!ids.id || !ids.slug) return null;
-  const api = SITE.base + "/wefeed-h5api-bff/detail?subjectId=" + ids.id +
+  const base = movieBoxApiBase(pageUrl);
+  const api = base + "/wefeed-h5api-bff/detail?subjectId=" + ids.id +
     "&detailPath=" + encodeURIComponent(ids.slug);
   const data = (JSON.parse(await fetchPage(api, pageUrl)) || {}).data || {};
   const sub = data.subject || {};
@@ -794,14 +835,15 @@ async function movieBoxLoad(pageUrl) {
     seasons: seasons };
 }
 async function movieBoxLinks(pageUrl, info) {
-  const ids = movieBoxIds(pageUrl);
+  const ids = await movieBoxIdsComplets(pageUrl);
   if (!ids.id || !ids.slug) return [];
+  const base = movieBoxApiBase(pageUrl);
   const se = info && info.se != null ? info.se : 0;
   const ep = info && info.ep != null ? info.ep : 0;
   let data = {};
   // Films : se=0/ep=0 ; séries : saison/épisode réels. Essayer les deux.
   for (const pair of [[se, ep], [0, 0], [1, 1]]) {
-    const api = SITE.base + "/wefeed-h5api-bff/subject/play?subjectId=" + ids.id +
+    const api = base + "/wefeed-h5api-bff/subject/play?subjectId=" + ids.id +
       "&se=" + pair[0] + "&ep=" + pair[1] + "&detailPath=" + encodeURIComponent(ids.slug) +
       "&streamSignType=1&supportCodecs%5Bh264%5D=1&supportCodecs%5Bhevc%5D=2";
     data = (JSON.parse(await fetchPage(api, pageUrl)) || {}).data || {};

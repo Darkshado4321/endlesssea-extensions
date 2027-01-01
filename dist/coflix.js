@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.coflix","name":"Coflix","version":17,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4","en":"Movies, series and anime in French from Coflix, direct MP4 playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png","sourceUrl":"https://coflix.cards"}
+// @manifest {"id": "dev.endlesssea.ext.coflix", "name": "Coflix", "version": 18, "versionName": "2.1.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES", "ANIME"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films, series et animes en VF et VOSTFR depuis Coflix, en lecture directe MP4", "en": "Movies, series and anime in French from Coflix, direct MP4 playback"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/coflix.png", "sourceUrl": "https://coflix.cards"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

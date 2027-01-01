@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.frembed","name":"Frembed","version":8,"versionName":"2.1.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)","en":"Movies and series in French from Frembed"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png","sourceUrl":"https://frembed.rest"}
+// @manifest {"id": "dev.endlesssea.ext.frembed", "name": "Frembed", "version": 10, "versionName": "2.2.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films et séries en VF et VOSTFR depuis Frembed (29 000 films, 102 000 épisodes)", "en": "Movies and series in French from Frembed"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png", "sourceUrl": "https://frembed.rest"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

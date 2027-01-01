@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.movix","name":"Movix","version":14,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB","en":"HD movies and series in French through the Movix API, TMDB catalogue"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png","sourceUrl":"https://movix.ninja"}
+// @manifest {"id": "dev.endlesssea.ext.movix", "name": "Movix", "version": 16, "versionName": "2.1.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films et series HD en VF, VFQ et VOSTFR via l'API Movix, catalogue TMDB", "en": "HD movies and series in French through the Movix API, TMDB catalogue"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png", "sourceUrl": "https://movix.ninja"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.missav","name":"MissAV","version":11,"versionName":"2.0.0","apiVersion":1,"languages":["ja","en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos JAV depuis MissAV (18+)","en":"JAV videos from MissAV (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/missav.png","sourceUrl":"https://missav.live"}
+// @manifest {"id": "dev.endlesssea.ext.missav", "name": "MissAV", "version": 12, "versionName": "2.0.1", "apiVersion": 1, "languages": ["ja", "en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Vidéos JAV depuis MissAV (18+)", "en": "JAV videos from MissAV (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/missav.png", "sourceUrl": "https://missav.live"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

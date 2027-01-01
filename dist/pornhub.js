@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.pornhub","name":"Pornhub","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis Pornhub (18+)","en":"Adult videos from Pornhub (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png","sourceUrl":"https://www.pornhub.com"}
+// @manifest {"id": "dev.endlesssea.ext.pornhub", "name": "Pornhub", "version": 11, "versionName": "2.0.1", "apiVersion": 1, "languages": ["en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Vidéos pour adultes depuis Pornhub (18+)", "en": "Adult videos from Pornhub (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/pornhub.png", "sourceUrl": "https://www.pornhub.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

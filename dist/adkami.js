@@ -1,4 +1,18 @@
-// @manifest {"id":"dev.endlesssea.ext.adkami","name":"ADKami","version":14,"versionName":"2.1.0","apiVersion":1,"languages":["fr"],"types":["ANIME","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes, dramas et series animees en VF et VOSTFR depuis ADKami","en":"Anime, dramas and animated series in French from ADKami"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png","sourceUrl":"https://www.adkami.com"}
+// @manifest {"id": "dev.endlesssea.ext.adkami", "name": "ADKami", "version": 16, "versionName": "2.2.1", "apiVersion": 1, "languages": ["fr"], "types": ["ANIME", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Animes, dramas et series animees en VF et VOSTFR depuis ADKami", "en": "Anime, dramas and animated series in French from ADKami"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png", "sourceUrl": "https://www.adkami.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
+function attrOf(tag, name) {
+  const re = new RegExp(
+    name + "\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)'|([^\\s>]+))",
+    "i"
+  );
+  const m = re.exec(String(tag || ""));
+  if (!m) return "";
+  return m[1] || m[2] || m[3] || "";
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

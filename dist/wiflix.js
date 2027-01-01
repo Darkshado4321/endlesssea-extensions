@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.wiflix","name":"Wiflix","version":13,"versionName":"2.0.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films et series en VF et VOSTFR depuis Wiflix (Flemmix)","en":"Movies and series in French from Wiflix (Flemmix)"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/wiflix.png","sourceUrl":"https://flemmix.bio"}
+// @manifest {"id": "dev.endlesssea.ext.wiflix", "name": "Wiflix", "version": 14, "versionName": "2.0.2", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films et series en VF et VOSTFR depuis Wiflix (Flemmix)", "en": "Movies and series in French from Wiflix (Flemmix)"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/wiflix.png", "sourceUrl": "https://flemmix.bio"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

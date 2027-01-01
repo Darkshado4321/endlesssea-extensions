@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.trendyporn","name":"TrendyPorn","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Vidéos pour adultes depuis TrendyPorn (18+)","en":"Adult videos from TrendyPorn (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png","sourceUrl":"https://www.trendyporn.com"}
+// @manifest {"id": "dev.endlesssea.ext.trendyporn", "name": "TrendyPorn", "version": 11, "versionName": "2.0.1", "apiVersion": 1, "languages": ["en"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Vidéos pour adultes depuis TrendyPorn (18+)", "en": "Adult videos from TrendyPorn (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/trendyporn.png", "sourceUrl": "https://www.trendyporn.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

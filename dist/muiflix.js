@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.muiflix","name":"MuiFlix","version":5,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, séries et animes en VF et VOSTFR depuis MuiFlix","en":"Movies, series and anime in French from MuiFlix"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/muiflix.png","sourceUrl":"https://muiflix.org"}
+// @manifest {"id": "dev.endlesssea.ext.muiflix", "name": "MuiFlix", "version": 6, "versionName": "2.0.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES", "ANIME"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films, séries et animes en VF et VOSTFR depuis MuiFlix", "en": "Movies, series and anime in French from MuiFlix"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/muiflix.png", "sourceUrl": "https://muiflix.org"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

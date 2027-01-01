@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.hentaivostfr","name":"Hentai VostFR","version":9,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["ANIME"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Hentai en VOSTFR depuis Hentai-VostFR (18+)","en":"Hentai subtitled in French (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hentaivostfr.png","sourceUrl":"https://hentai-vostfr.com"}
+// @manifest {"id": "dev.endlesssea.ext.hentaivostfr", "name": "Hentai VostFR", "version": 10, "versionName": "2.0.1", "apiVersion": 1, "languages": ["fr"], "types": ["ANIME"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Hentai en VOSTFR depuis Hentai-VostFR (18+)", "en": "Hentai subtitled in French (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hentaivostfr.png", "sourceUrl": "https://hentai-vostfr.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.watchhentai","name":"WatchHentai","version":9,"versionName":"2.0.0","apiVersion":1,"languages":["en"],"types":["ANIME"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Hentai en VOSTEN depuis WatchHentai (18+)","en":"Hentai from WatchHentai (18+)"},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/watchhentai.png","sourceUrl":"https://watchhentai.net"}
+// @manifest {"id": "dev.endlesssea.ext.watchhentai", "name": "WatchHentai", "version": 10, "versionName": "2.0.1", "apiVersion": 1, "languages": ["en"], "types": ["ANIME"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Hentai en VOSTEN depuis WatchHentai (18+)", "en": "Hentai from WatchHentai (18+)"}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/watchhentai.png", "sourceUrl": "https://watchhentai.net"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

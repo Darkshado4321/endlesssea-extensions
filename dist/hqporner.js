@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.hqporner","name":"HQPorner","version":13,"versionName":"2.1.0","apiVersion":1,"languages":["en","fr"],"types":["MOVIE"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.","en":"HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."},"nsfw":true,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png","sourceUrl":"https://hqporner.com"}
+// @manifest {"id": "dev.endlesssea.ext.hqporner", "name": "HQPorner", "version": 14, "versionName": "2.1.1", "apiVersion": 1, "languages": ["en", "fr"], "types": ["MOVIE"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "HQPorner (18+) — vérification anti-robot WebView et reprise automatique explicites.", "en": "HQPorner (18+) — explicit WebView anti-bot verification and automatic retry."}, "nsfw": true, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hqporner.png", "sourceUrl": "https://hqporner.com"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.cinetimes","name":"Cinetimes","version":3,"versionName":"1.1.1","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES"],"permissions":["INTERNET"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films du domaine public et libres de droits, lus depuis Internet Archive","en":"Public-domain and freely licensed films, served from the Internet Archive"},"nsfw":false,"sourceUrl":"https://cinetimes.org"}
+// @manifest {"id": "dev.endlesssea.ext.cinetimes", "name": "Cinetimes", "version": 4, "versionName": "1.1.2", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES"], "permissions": ["INTERNET"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films du domaine public et libres de droits, lus depuis Internet Archive", "en": "Public-domain and freely licensed films, served from the Internet Archive"}, "nsfw": false, "sourceUrl": "https://cinetimes.org"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

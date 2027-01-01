@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.xalaflix","name":"XalaFlix (Purstream)","version":10,"versionName":"2.0.0","apiVersion":1,"languages":["fr"],"types":["MOVIE","SERIES","ANIME"],"permissions":["INTERNET","DOWNLOAD"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Films, series et animes en VF et VOSTFR depuis Purstream, en lecture directe","en":"Movies, series and anime in French from Purstream, direct playback"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xalaflix.png","sourceUrl":"https://purstream.wiki"}
+// @manifest {"id": "dev.endlesssea.ext.xalaflix", "name": "XalaFlix (Purstream)", "version": 11, "versionName": "2.0.1", "apiVersion": 1, "languages": ["fr"], "types": ["MOVIE", "SERIES", "ANIME"], "permissions": ["INTERNET", "DOWNLOAD"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Films, series et animes en VF et VOSTFR depuis Purstream, en lecture directe", "en": "Movies, series and anime in French from Purstream, direct playback"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/xalaflix.png", "sourceUrl": "https://purstream.wiki"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script

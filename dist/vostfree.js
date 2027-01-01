@@ -1,4 +1,9 @@
-// @manifest {"id":"dev.endlesssea.ext.vostfree","name":"VostFree","version":15,"versionName":"2.1.1","apiVersion":1,"languages":["fr"],"types":["ANIME","MOVIE","SERIES"],"permissions":["INTERNET","DOWNLOAD","WEBVIEW"],"author":{"name":"Darkshado4321","url":"https://github.com/Darkshado4321/endlesssea-extensions"},"description":{"fr":"Animes et films en VF et VOSTFR depuis VostFree","en":"Anime and movies in French from VostFree"},"nsfw":false,"iconUrl":"https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png","sourceUrl":"https://vostfree.ws"}
+// @manifest {"id": "dev.endlesssea.ext.vostfree", "name": "VostFree", "version": 16, "versionName": "2.1.2", "apiVersion": 1, "languages": ["fr"], "types": ["ANIME", "MOVIE", "SERIES"], "permissions": ["INTERNET", "DOWNLOAD", "WEBVIEW"], "author": {"name": "Darkshado4321", "url": "https://github.com/Darkshado4321/endlesssea-extensions"}, "description": {"fr": "Animes et films en VF et VOSTFR depuis VostFree", "en": "Anime and movies in French from VostFree"}, "nsfw": false, "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/vostfree.png", "sourceUrl": "https://vostfree.ws"}
+function isChallenge(e) {
+  return /verification required|CaptchaRequired|captcha/i.test(
+    String((e && e.message) || e || "")
+  );
+}
 // ---- genere par build.sh, ne pas editer a la main ----
 // =====================================================================
 // es-runtime.js — bibliotheque partagee des sources Endless Sea en script
