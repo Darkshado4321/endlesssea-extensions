@@ -892,13 +892,19 @@ async function loadLinks(payloadJson) {
   const lang = obj.lang || "VF";
   const out = [];
 
-  for (const s of obj.s || []) {
-    let links = [];
-    try {
-      links = (await ES.resolveAll(s.u, ref)) || [];
-    } catch (e) {
-      links = [];
-    }
+  // §vitesse : les serveurs etaient resolus L'UN APRES L'AUTRE (jusqu'a 5 s pour
+  // une fiche). Par paquets de quatre, et on s'arrete des qu'on a de quoi lire.
+  const serveurs = (obj.s || []).filter(function (s) { return s && s.u; });
+  for (let debut = 0; debut < serveurs.length; debut += 4) {
+    const lot = serveurs.slice(debut, debut + 4);
+    const parServeur = await Promise.all(lot.map(async function (s) {
+      try {
+        return { s: s, links: (await ES.resolveAll(s.u, ref)) || [] };
+      } catch (e) {
+        return { s: s, links: [] };
+      }
+    }));
+    for (const { s, links } of parServeur) {
     for (const l of links) {
       if (!l || !l.url) continue;
       out.push({
@@ -911,6 +917,8 @@ async function loadLinks(payloadJson) {
         audioLang: lang,
       });
     }
+    }
+    if (out.length >= 3) break;   // deux-trois serveurs suffisent pour lire
   }
   return out;
 }

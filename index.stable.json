@@ -3,19 +3,19 @@
   "description": "Catalogue officiel d’extensions JavaScript vérifiées pour Endless Sea, avec sources généralistes, anime et adultes.",
   "url": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/index.json",
   "iconUrl": "https://raw.githubusercontent.com/j97970293-lang/endlesssea-extensions/main/icons/french-stream.png",
-  "version": 264,
+  "version": 265,
   "extensions": [
     {
       "id": "dev.endlesssea.ext.adkami",
       "name": "ADKami",
-      "version": 14,
-      "versionName": "2.1.0",
+      "version": 15,
+      "versionName": "2.2.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/adkami.js",
-      "sha256": "7de587d18c416f74531590b6cfcbfa679c3daf11f2a64ea7f1d6bfb325aa19b4",
-      "size": 35514,
+      "sha256": "38ce768dc989786547b2961beeeb267731f88d7972d1337c099b52a80252c84b",
+      "size": 36082,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/adkami.png",
       "languages": [
         "fr"
@@ -68,14 +68,14 @@
     {
       "id": "dev.endlesssea.ext.animoflix",
       "name": "AnimoFlix",
-      "version": 15,
-      "versionName": "2.1.1",
+      "version": 16,
+      "versionName": "2.2.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/animoflix.js",
-      "sha256": "54cbd81a2497ce7181bf073df4ab0bd105c803989b556b48158e3b0a534dce1f",
-      "size": 34092,
+      "sha256": "6dfbbd489da18c9bbc3b7db2b1279472984cd8380d6171656d2bc099f8490232",
+      "size": 34355,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/animoflix.png",
       "languages": [
         "fr"
@@ -400,14 +400,14 @@
     {
       "id": "dev.endlesssea.ext.frembed",
       "name": "Frembed",
-      "version": 8,
-      "versionName": "2.1.1",
+      "version": 9,
+      "versionName": "2.2.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/frembed.js",
-      "sha256": "44ab6317df70d4471f06498f4f007d5f8c4c0ab1f86431ff4448b11c93c72cfe",
-      "size": 38256,
+      "sha256": "7bfc8fc4d212e6c7d82acadee59da1faacc68ae29f5106bf07b7ddb40cb65a5c",
+      "size": 39225,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/frembed.png",
       "languages": [
         "fr"
@@ -548,14 +548,14 @@
     {
       "id": "dev.endlesssea.ext.hdss",
       "name": "HDSS (French-Stream)",
-      "version": 8,
-      "versionName": "2.0.1",
+      "version": 9,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/hdss.js",
-      "sha256": "c003ccb6369f746af26c5bf4b3cd6fb61debb8226c2ef6d90fcb1754660f72b4",
-      "size": 35136,
+      "sha256": "572b3f5249bba68ea0b52d558fef71ec52bb4a58c486d3bceb6acf57b48f06df",
+      "size": 35683,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/hdss.png",
       "languages": [
         "fr"
@@ -841,14 +841,14 @@
     {
       "id": "dev.endlesssea.ext.movix",
       "name": "Movix",
-      "version": 14,
-      "versionName": "2.0.1",
+      "version": 15,
+      "versionName": "2.1.0",
       "apiVersion": 1,
       "minAppVersion": 1,
       "kind": "JS",
       "apkUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/dist/movix.js",
-      "sha256": "11d32530adb240ee4983038ebed19ba2a4e1a223aded39c8762eb9615f7a7c4c",
-      "size": 33360,
+      "sha256": "501005dbb225ab6aae5b408df62d6031a9bbe8ef1edc2f621639206f020092e6",
+      "size": 33863,
       "iconUrl": "https://raw.githubusercontent.com/Darkshado4321/endlesssea-extensions/main/icons/movix.png",
       "languages": [
         "fr"

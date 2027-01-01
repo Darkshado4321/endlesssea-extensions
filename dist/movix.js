@@ -813,25 +813,33 @@ async function loadLinks(payloadJson) {
   }
 
   const out = [];
-  for (const embed of embeds) {
-    let links = [];
-    try {
-      links = (await ES.resolveAll(embed, SITE + "/")) || [];
-    } catch (e) {
-      links = [];
+  // §vitesse : les lecteurs etaient resolus L'UN APRES L'AUTRE (l'API en rend
+  // jusqu'a 8). Par paquets de quatre, et on s'arrete des qu'on a de quoi lire.
+  for (let debut = 0; debut < embeds.length; debut += 4) {
+    const lot = embeds.slice(debut, debut + 4);
+    const resultats = await Promise.all(lot.map(async function (embed) {
+      try {
+        return { embed: embed, links: (await ES.resolveAll(embed, SITE + "/")) || [] };
+      } catch (e) {
+        return { embed: embed, links: [] };
+      }
+    }));
+    for (const resultat of resultats) {
+      const embed = resultat.embed;
+      for (const l of resultat.links) {
+        if (!l || !l.url) continue;
+        out.push({
+          url: l.url,
+          streamType: l.streamType || "HLS",
+          quality: l.quality || "UNKNOWN",
+          server: l.server || ES.http.hostOf(embed) || "Movix",
+          headers: l.headers || { Referer: SITE + "/" },
+          subtitles: l.subtitles || [],
+          audioLang: "VF",
+        });
+      }
     }
-    for (const l of links) {
-      if (!l || !l.url) continue;
-      out.push({
-        url: l.url,
-        streamType: l.streamType || "HLS",
-        quality: l.quality || "UNKNOWN",
-        server: l.server || ES.http.hostOf(embed) || "Movix",
-        headers: l.headers || { Referer: SITE + "/" },
-        subtitles: l.subtitles || [],
-        audioLang: "VF",
-      });
-    }
+    if (out.length >= 3) break;
   }
   return out;
 }

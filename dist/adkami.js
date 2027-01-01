@@ -882,25 +882,34 @@ async function loadLinks(payloadJson) {
   }
 
   const out = [];
-  for (const p of players) {
-    let links = [];
-    try {
-      links = (await ES.resolveAll(p, target)) || [];
-    } catch (e) {
-      links = [];
+  // §vitesse : les lecteurs etaient resolus L'UN APRES L'AUTRE. Par paquets de
+  // quatre, et on s'arrete des qu'on a de quoi lire : un hebergeur muet ne
+  // retarde plus les autres. Mesure sur adkami le 2026-12-29.
+  for (let debut = 0; debut < players.length; debut += 4) {
+    const lot = players.slice(debut, debut + 4);
+    const resultats = await Promise.all(lot.map(async function (p) {
+      try {
+        return { p: p, links: (await ES.resolveAll(p, target)) || [] };
+      } catch (e) {
+        return { p: p, links: [] };
+      }
+    }));
+    for (const resultat of resultats) {
+      const p = resultat.p;
+      for (const l of resultat.links) {
+        if (!l || !l.url) continue;
+        out.push({
+          url: l.url,
+          streamType: l.streamType || "HLS",
+          quality: l.quality || "UNKNOWN",
+          server: l.server || ES.http.hostOf(p) || "ADKami",
+          headers: l.headers || { Referer: target },
+          subtitles: l.subtitles || [],
+          audioLang: lang,
+        });
+      }
     }
-    for (const l of links) {
-      if (!l || !l.url) continue;
-      out.push({
-        url: l.url,
-        streamType: l.streamType || "HLS",
-        quality: l.quality || "UNKNOWN",
-        server: l.server || ES.http.hostOf(p) || "ADKami",
-        headers: l.headers || { Referer: target },
-        subtitles: l.subtitles || [],
-        audioLang: lang,
-      });
-    }
+    if (out.length >= 3) break;   // de quoi lire et choisir
   }
   return out;
 }

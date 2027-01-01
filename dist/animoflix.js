@@ -827,13 +827,15 @@ async function loadLinks(payloadJson) {
   if (pages.length === 0) return [];
 
   const out = [];
-  for (const page of pages) {
+  // §vitesse : VOSTFR et VF etaient demandees L'UNE APRES L'AUTRE. Les deux
+  // pages se chargent maintenant ensemble : deux langues pour le prix d'une.
+  const parLangue = await Promise.all(pages.map(async function (page) {
     let body = "";
     try {
       body = await ES.http.get(page.url, animeUrl(info.slug || ""));
     } catch (e) {
       ES.log("page d'episode illisible : " + e);
-      continue;
+      return [];
     }
 
     const d = ES.doc(body, BASE);
@@ -860,18 +862,19 @@ async function loadLinks(payloadJson) {
 
     if (embeds.length === 0) {
       ES.log("aucun lecteur trouvé sur " + page.url);
-      continue;
+      return [];
     }
 
     const urls = [...new Set(embeds.map((e) => e.url))];
     const links = await ES.resolveAll(urls, page.url);
-    for (const link of links) {
-      out.push(
-        Object.assign({}, link, {
-          audioLang: page.lang === "VF" ? "VF" : "VOSTFR",
-        })
-      );
-    }
+    return links.map((link) =>
+      Object.assign({}, link, {
+        audioLang: page.lang === "VF" ? "VF" : "VOSTFR",
+      })
+    );
+  }));
+  for (const liens of parLangue) {
+    for (const link of liens || []) out.push(link);
   }
 
   return out;

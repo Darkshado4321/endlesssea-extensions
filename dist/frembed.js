@@ -951,32 +951,45 @@ async function loadLinks(payloadJson) {
   const out = [];
   const seenHosts = new Set();
 
-  for (const [field, lang] of SERVER_FIELDS) {
-    const rel = meta[field];
-    if (!rel) continue;
-
-    // /api/stream ne rend pas d'adresse : il redirige vers l'hebergeur.
-    // getFull nous donne finalUrl apres redirection.
-    let finalUrl = "";
-    try {
-      const res = await ES.http.getFull(ES.absUrl(BASE, String(rel)), referer);
-      finalUrl = String((res && res.finalUrl) || "");
-    } catch (e) {
-      ES.log("serveur " + field + " injoignable : " + e);
-      continue;
+  // §vitesse : les serveurs etaient suivis L'UN APRES L'AUTRE — une redirection
+  // (~0,9 s) puis l'hebergeur (~0,5 s) pour chacun. Par paquets de quatre, et on
+  // s'arrete des qu'on a de quoi lire. Mesure le 2026-12-29 : c'etait le plus
+  // gros poste de temps des fiches francaises.
+  const champs = SERVER_FIELDS.filter(function (paire) { return meta[paire[0]]; });
+  for (let debut = 0; debut < champs.length; debut += 4) {
+    const lot = champs.slice(debut, debut + 4);
+    const resultats = await Promise.all(lot.map(async function (paire) {
+      const field = paire[0];
+      const lang = paire[1];
+      // /api/stream ne rend pas d'adresse : il redirige vers l'hebergeur.
+      // getFull nous donne finalUrl apres redirection.
+      let finalUrl = "";
+      try {
+        const res = await ES.http.getFull(ES.absUrl(BASE, String(meta[field])), referer);
+        finalUrl = String((res && res.finalUrl) || "");
+      } catch (e) {
+        ES.log("serveur " + field + " injoignable : " + e);
+        return { lang: lang, finalUrl: "", links: [] };
+      }
+      if (!finalUrl.startsWith("http")) return { lang: lang, finalUrl: "", links: [] };
+      if (finalUrl.indexOf("frembed") !== -1 && finalUrl.indexOf("/e/") === -1) {
+        // Rien ne s'est passe : on est reste sur Frembed.
+        return { lang: lang, finalUrl: "", links: [] };
+      }
+      try {
+        return { lang: lang, finalUrl: finalUrl, links: await ES.resolveAll([finalUrl], referer) };
+      } catch (e) {
+        return { lang: lang, finalUrl: finalUrl, links: [] };
+      }
+    }));
+    for (const resultat of resultats) {
+      if (!resultat.finalUrl || seenHosts.has(resultat.finalUrl)) continue;
+      seenHosts.add(resultat.finalUrl);
+      for (const l of resultat.links || []) {
+        out.push(Object.assign({}, l, { audioLang: resultat.lang }));
+      }
     }
-    if (!finalUrl.startsWith("http")) continue;
-    if (finalUrl.indexOf("frembed") !== -1 && finalUrl.indexOf("/e/") === -1) {
-      // Rien ne s'est passe : on est reste sur Frembed.
-      continue;
-    }
-    if (seenHosts.has(finalUrl)) continue;
-    seenHosts.add(finalUrl);
-
-    const links = await ES.resolveAll([finalUrl], referer);
-    for (const l of links) {
-      out.push(Object.assign({}, l, { audioLang: lang }));
-    }
+    if (out.length >= 3) break;
   }
 
   if (out.length === 0) ES.log("aucun serveur exploitable pour " + info.tmdb);
