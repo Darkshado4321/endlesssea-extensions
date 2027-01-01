@@ -44,7 +44,7 @@ function assert(condition, message) {
 }
 
 (async () => {
-  assert(declared.length === 44, `44 extractors expected, got ${declared.length}`);
+  assert(declared.length === 45, `45 extractors expected, got ${declared.length}`);
   assert(manifest.capabilities.downloads === true, "extractor pack must advertise download support");
   assert(typeof context.resolveExtractor === "function", "shared resolver is not exported");
   assert(hostsOf("Uqload").includes("uqload.vc"), "Uqload .vc alias missing");

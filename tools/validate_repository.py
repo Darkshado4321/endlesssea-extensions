@@ -172,8 +172,8 @@ if pack.is_file():
             descriptors = []
         names = [item.get("name") for item in descriptors if isinstance(item, dict)]
         hosts = [host for item in descriptors if isinstance(item, dict) for host in item.get("hosts", [])]
-        if len(descriptors) != 44:
-            fail(f"extractors-pack.js: 44 extracteurs attendus, {len(descriptors)} trouvés")
+        if len(descriptors) != 45:
+            fail(f"extractors-pack.js: 45 extracteurs attendus, {len(descriptors)} trouvés")
         if len(names) != len(set(names)):
             fail("extractors-pack.js: noms d'extracteurs dupliqués")
         if len(hosts) != len(set(hosts)):
